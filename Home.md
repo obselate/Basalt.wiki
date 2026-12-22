@@ -1,7 +1,5 @@
 # Basalt API directory
 
-Browse 11,036 documented declarations across 16 assemblies. The two kernel builds have separate entries.
-
 ## Browse by component
 
 | Area | Contents |
