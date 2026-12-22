@@ -1,0 +1,103 @@
+[Home](https://github.com/obselate/Basalt/wiki/Home) / [Kernel](https://github.com/obselate/Basalt/wiki/Kernel)
+
+# Basalt.ZeroCore
+
+## Public types
+
+| Type | Members |
+| --- | --- |
+| [`QrCodeV4`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-QrCodeV4) | 18 |
+| [`QrMatrix33`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-QrMatrix33) | 2 |
+| [`Internal.Runtime.CompilerHelpers.ClassConstructorRunner`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-Internal-Runtime-CompilerHelpers-ClassConstructorRunner) | 4 |
+| [`Internal.Runtime.CompilerHelpers.ThrowHelpers`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-Internal-Runtime-CompilerHelpers-ThrowHelpers) | 17 |
+| [`Internal.Runtime.DispatchMap`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-Internal-Runtime-DispatchMap) | 4 |
+| [`Internal.Runtime.DispatchMapEntry`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-Internal-Runtime-DispatchMapEntry) | 3 |
+| [`Internal.Runtime.MethodTable`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-Internal-Runtime-MethodTable) | 19 |
+| [`Internal.TypeSystem.ExceptionStringID`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-Internal-TypeSystem-ExceptionStringID) | 1 |
+| [`System.Array`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Array) | 3 |
+| [`System.Attribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Attribute) | 1 |
+| [`System.AttributeTargets`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-AttributeTargets) | 16 |
+| [`System.AttributeUsageAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-AttributeUsageAttribute) | 4 |
+| [`System.Boolean`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Boolean) | 0 |
+| [`System.Buffer`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Buffer) | 3 |
+| [`System.Byte`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Byte) | 0 |
+| [`System.CLSCompliantAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-CLSCompliantAttribute) | 1 |
+| [`System.Char`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Char) | 0 |
+| [`System.Delegate`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Delegate) | 1 |
+| [`System.Double`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Double) | 0 |
+| [`System.Enum`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Enum) | 1 |
+| [`System.Exception`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Exception) | 1 |
+| [`System.FlagsAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-FlagsAttribute) | 1 |
+| [`System.IDisposable`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-IDisposable) | 1 |
+| [`System.Int16`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Int16) | 0 |
+| [`System.Int32`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Int32) | 0 |
+| [`System.Int64`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Int64) | 0 |
+| [`System.IntPtr`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-IntPtr) | 4 |
+| [`System.MulticastDelegate`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-MulticastDelegate) | 1 |
+| [`System.Object`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Object) | 7 |
+| [`System.ObsoleteAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-ObsoleteAttribute) | 3 |
+| [`System.ParamArrayAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-ParamArrayAttribute) | 1 |
+| [`System.ReadOnlySpan<T>`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-ReadOnlySpan-1) | 9 |
+| [`System.Reflection.DefaultMemberAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Reflection-DefaultMemberAttribute) | 2 |
+| [`System.Runtime.CompilerServices.CallConvCdecl`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-CallConvCdecl) | 1 |
+| [`System.Runtime.CompilerServices.CallConvStdcall`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-CallConvStdcall) | 1 |
+| [`System.Runtime.CompilerServices.CallConvSuppressGCTransition`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-CallConvSuppressGCTransition) | 1 |
+| [`System.Runtime.CompilerServices.CompilerGeneratedAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-CompilerGeneratedAttribute) | 1 |
+| [`System.Runtime.CompilerServices.FixedBufferAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-FixedBufferAttribute) | 3 |
+| [`System.Runtime.CompilerServices.IndexerNameAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-IndexerNameAttribute) | 1 |
+| [`System.Runtime.CompilerServices.InlineArrayAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-InlineArrayAttribute) | 2 |
+| [`System.Runtime.CompilerServices.IntrinsicAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-IntrinsicAttribute) | 1 |
+| [`System.Runtime.CompilerServices.IsByRefLikeAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-IsByRefLikeAttribute) | 1 |
+| [`System.Runtime.CompilerServices.IsUnmanagedAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-IsUnmanagedAttribute) | 1 |
+| [`System.Runtime.CompilerServices.IsVolatile`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-IsVolatile) | 0 |
+| [`System.Runtime.CompilerServices.MethodImplAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-MethodImplAttribute) | 2 |
+| [`System.Runtime.CompilerServices.MethodImplOptions`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-MethodImplOptions) | 6 |
+| [`System.Runtime.CompilerServices.RefSafetyRulesAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-RefSafetyRulesAttribute) | 2 |
+| [`System.Runtime.CompilerServices.RuntimeCompatibilityAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-RuntimeCompatibilityAttribute) | 2 |
+| [`System.Runtime.CompilerServices.RuntimeFeature`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-RuntimeFeature) | 1 |
+| [`System.Runtime.CompilerServices.RuntimeHelpers`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-RuntimeHelpers) | 2 |
+| [`System.Runtime.CompilerServices.ScopedRefAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-ScopedRefAttribute) | 1 |
+| [`System.Runtime.CompilerServices.SkipLocalsInitAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-SkipLocalsInitAttribute) | 1 |
+| [`System.Runtime.CompilerServices.StaticClassConstructionContext`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-StaticClassConstructionContext) | 1 |
+| [`System.Runtime.CompilerServices.TypeForwardedToAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-TypeForwardedToAttribute) | 2 |
+| [`System.Runtime.CompilerServices.Unsafe`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-Unsafe) | 5 |
+| [`System.Runtime.DispatchResolve`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-DispatchResolve) | 7 |
+| [`System.Runtime.InteropServices.CallingConvention`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-CallingConvention) | 5 |
+| [`System.Runtime.InteropServices.CharSet`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-CharSet) | 4 |
+| [`System.Runtime.InteropServices.DllImportAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-DllImportAttribute) | 7 |
+| [`System.Runtime.InteropServices.FieldOffsetAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-FieldOffsetAttribute) | 2 |
+| [`System.Runtime.InteropServices.InAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-InAttribute) | 1 |
+| [`System.Runtime.InteropServices.LayoutKind`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-LayoutKind) | 3 |
+| [`System.Runtime.InteropServices.OutAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-OutAttribute) | 1 |
+| [`System.Runtime.InteropServices.StructLayoutAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-StructLayoutAttribute) | 5 |
+| [`System.Runtime.InteropServices.SuppressGCTransitionAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-SuppressGCTransitionAttribute) | 1 |
+| [`System.Runtime.InteropServices.UnmanagedCallersOnlyAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-UnmanagedCallersOnlyAttribute) | 3 |
+| [`System.Runtime.InteropServices.UnmanagedType`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-UnmanagedType) | 11 |
+| [`System.Runtime.RuntimeExportAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-RuntimeExportAttribute) | 2 |
+| [`System.Runtime.TypeCast`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-TypeCast) | 14 |
+| [`System.RuntimeFieldHandle`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-RuntimeFieldHandle) | 0 |
+| [`System.RuntimeMethodHandle`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-RuntimeMethodHandle) | 0 |
+| [`System.RuntimeTypeHandle`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-RuntimeTypeHandle) | 0 |
+| [`System.SByte`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-SByte) | 0 |
+| [`System.Single`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Single) | 0 |
+| [`System.Span<T>`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Span-1) | 11 |
+| [`System.String`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-String) | 6 |
+| [`System.Type`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Type) | 1 |
+| [`System.TypedReference`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-TypedReference) | 0 |
+| [`System.UInt16`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-UInt16) | 0 |
+| [`System.UInt32`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-UInt32) | 0 |
+| [`System.UInt64`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-UInt64) | 0 |
+| [`System.UIntPtr`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-UIntPtr) | 4 |
+| [`System.ValueType`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-ValueType) | 1 |
+| [`System.Void`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Void) | 0 |
+
+## Internal types
+
+| Type | Members |
+| --- | --- |
+| [`RuntimeExports`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-RuntimeExports) | 6 |
+| [`Internal.Runtime.CompilerHelpers.StartupCodeHelpers`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-Internal-Runtime-CompilerHelpers-StartupCodeHelpers) | 1 |
+| [`System.Array<T>`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Array-1) | 1 |
+| [`System.RawArrayData`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-RawArrayData) | 4 |
+| [`System.RuntimeType`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-RuntimeType) | 1 |
+| [`System.SpanHelpers`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-SpanHelpers) | 4 |

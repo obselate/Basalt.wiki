@@ -1,0 +1,22 @@
+[Home](https://github.com/obselate/Basalt/wiki/Home) / [Private](https://github.com/obselate/Basalt/wiki/Private-API)
+
+# Private declarations beginning with X
+
+[A](https://github.com/obselate/Basalt/wiki/Private-API-A) / [B](https://github.com/obselate/Basalt/wiki/Private-API-B) / [C](https://github.com/obselate/Basalt/wiki/Private-API-C) / [D](https://github.com/obselate/Basalt/wiki/Private-API-D) / [E](https://github.com/obselate/Basalt/wiki/Private-API-E) / [F](https://github.com/obselate/Basalt/wiki/Private-API-F) / [G](https://github.com/obselate/Basalt/wiki/Private-API-G) / [H](https://github.com/obselate/Basalt/wiki/Private-API-H) / [I](https://github.com/obselate/Basalt/wiki/Private-API-I) / [J](https://github.com/obselate/Basalt/wiki/Private-API-J) / [K](https://github.com/obselate/Basalt/wiki/Private-API-K) / [L](https://github.com/obselate/Basalt/wiki/Private-API-L) / [M](https://github.com/obselate/Basalt/wiki/Private-API-M) / [N](https://github.com/obselate/Basalt/wiki/Private-API-N) / [O](https://github.com/obselate/Basalt/wiki/Private-API-O) / [P](https://github.com/obselate/Basalt/wiki/Private-API-P) / [Q](https://github.com/obselate/Basalt/wiki/Private-API-Q) / [R](https://github.com/obselate/Basalt/wiki/Private-API-R) / [S](https://github.com/obselate/Basalt/wiki/Private-API-S) / [T](https://github.com/obselate/Basalt/wiki/Private-API-T) / [U](https://github.com/obselate/Basalt/wiki/Private-API-U) / [V](https://github.com/obselate/Basalt/wiki/Private-API-V) / [W](https://github.com/obselate/Basalt/wiki/Private-API-W) / [X](https://github.com/obselate/Basalt/wiki/Private-API-X) / [Y](https://github.com/obselate/Basalt/wiki/Private-API-Y) / [Z](https://github.com/obselate/Basalt/wiki/Private-API-Z)
+
+| Name | Kind | Type | Assembly |
+| --- | --- | --- | --- |
+| [`_xA`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Curve25519AndEd25519#private-members) | Field | `Basalt.Sip.Network.Curve25519AndEd25519` | Basalt.Sip.Network |
+| [`_xB`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Curve25519AndEd25519#private-members) | Field | `Basalt.Sip.Network.Curve25519AndEd25519` | Basalt.Sip.Network |
+| [`_xBasePt`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Curve25519AndEd25519#private-members) | Field | `Basalt.Sip.Network.Curve25519AndEd25519` | Basalt.Sip.Network |
+| [`_xC`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Curve25519AndEd25519#private-members) | Field | `Basalt.Sip.Network.Curve25519AndEd25519` | Basalt.Sip.Network |
+| [`_xD`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Curve25519AndEd25519#private-members) | Field | `Basalt.Sip.Network.Curve25519AndEd25519` | Basalt.Sip.Network |
+| [`_xE`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Curve25519AndEd25519#private-members) | Field | `Basalt.Sip.Network.Curve25519AndEd25519` | Basalt.Sip.Network |
+| [`_xF`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Curve25519AndEd25519#private-members) | Field | `Basalt.Sip.Network.Curve25519AndEd25519` | Basalt.Sip.Network |
+| [`_xhciBar0Sizes`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-IoServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.IoServiceHost` | Basalt.Sip.Supervisor |
+| [`_xhciCount`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-IoServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.IoServiceHost` | Basalt.Sip.Supervisor |
+| [`_xhciRootDevCaps`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-IoServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.IoServiceHost` | Basalt.Sip.Supervisor |
+| [`_xX`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Curve25519AndEd25519#private-members) | Field | `Basalt.Sip.Network.Curve25519AndEd25519` | Basalt.Sip.Network |
+| [`_xZ`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Curve25519AndEd25519#private-members) | Field | `Basalt.Sip.Network.Curve25519AndEd25519` | Basalt.Sip.Network |
+| [`XorKeystream(byte[], uint, byte[], ulong, ulong, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-ChaCha20Poly1305#xorkeystream) | Method | `Basalt.Sip.Network.ChaCha20Poly1305` | Basalt.Sip.Network |
+| [`XtimeCt(uint)`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-Shake256AndCrypto#xtimect) | Method | `Basalt.Sip.Common.Shake256AndCrypto` | Basalt.BaseInternal |

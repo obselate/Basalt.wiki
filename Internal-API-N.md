@@ -1,0 +1,64 @@
+[Home](https://github.com/obselate/Basalt/wiki/Home) / [Internal](https://github.com/obselate/Basalt/wiki/Internal-API)
+
+# Internal declarations beginning with N
+
+[A](https://github.com/obselate/Basalt/wiki/Internal-API-A) / [B](https://github.com/obselate/Basalt/wiki/Internal-API-B) / [C](https://github.com/obselate/Basalt/wiki/Internal-API-C) / [D](https://github.com/obselate/Basalt/wiki/Internal-API-D) / [E](https://github.com/obselate/Basalt/wiki/Internal-API-E) / [F](https://github.com/obselate/Basalt/wiki/Internal-API-F) / [G](https://github.com/obselate/Basalt/wiki/Internal-API-G) / [H](https://github.com/obselate/Basalt/wiki/Internal-API-H) / [I](https://github.com/obselate/Basalt/wiki/Internal-API-I) / [J](https://github.com/obselate/Basalt/wiki/Internal-API-J) / [K](https://github.com/obselate/Basalt/wiki/Internal-API-K) / [L](https://github.com/obselate/Basalt/wiki/Internal-API-L) / [M](https://github.com/obselate/Basalt/wiki/Internal-API-M) / [N](https://github.com/obselate/Basalt/wiki/Internal-API-N) / [O](https://github.com/obselate/Basalt/wiki/Internal-API-O) / [P](https://github.com/obselate/Basalt/wiki/Internal-API-P) / [Q](https://github.com/obselate/Basalt/wiki/Internal-API-Q) / [R](https://github.com/obselate/Basalt/wiki/Internal-API-R) / [S](https://github.com/obselate/Basalt/wiki/Internal-API-S) / [T](https://github.com/obselate/Basalt/wiki/Internal-API-T) / [U](https://github.com/obselate/Basalt/wiki/Internal-API-U) / [V](https://github.com/obselate/Basalt/wiki/Internal-API-V) / [W](https://github.com/obselate/Basalt/wiki/Internal-API-W) / [X](https://github.com/obselate/Basalt/wiki/Internal-API-X) / [Y](https://github.com/obselate/Basalt/wiki/Internal-API-Y) / [Z](https://github.com/obselate/Basalt/wiki/Internal-API-Z)
+
+| Name | Kind | Type | Assembly |
+| --- | --- | --- | --- |
+| [`NameTag`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Capabilities-BasaltBootImageEntry#internal-members) | Field | `Basalt.Kernel.Capabilities.BasaltBootImageEntry` | Basalt.Kernel (ARM64) |
+| [`NameTag`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Capabilities-BasaltBootImageEntry#internal-members) | Field | `Basalt.Kernel.Capabilities.BasaltBootImageEntry` | Basalt.Kernel (x64) |
+| [`NameTag`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-StagedBootImage#internal-members) | Field | `Basalt.Kernel.Uefi.StagedBootImage` | Basalt.Kernel (ARM64) |
+| [`NameTag`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-StagedBootImage#internal-members) | Field | `Basalt.Kernel.Uefi.StagedBootImage` | Basalt.Kernel (x64) |
+| [`Nanosecond`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-EfiTime#internal-members) | Field | `Basalt.Kernel.Uefi.EfiTime` | Basalt.Kernel (ARM64) |
+| [`Nanosecond`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-EfiTime#internal-members) | Field | `Basalt.Kernel.Uefi.EfiTime` | Basalt.Kernel (x64) |
+| [`NeedsKpti`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-X86-64-CpuIdFloor#internal-members) | Field | `Basalt.Kernel.Arch.X86_64.CpuIdFloor` | Basalt.Kernel (x64) |
+| [`NextBlockPhys`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Memory-VmoDerivedBlock#internal-members) | Field | `Basalt.Kernel.Memory.VmoDerivedBlock` | Basalt.Kernel (ARM64) |
+| [`NextBlockPhys`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Memory-VmoDerivedBlock#internal-members) | Field | `Basalt.Kernel.Memory.VmoDerivedBlock` | Basalt.Kernel (x64) |
+| [`NextBlockPhys`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Memory-VmoMappingBlock#internal-members) | Field | `Basalt.Kernel.Memory.VmoMappingBlock` | Basalt.Kernel (ARM64) |
+| [`NextBlockPhys`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Memory-VmoMappingBlock#internal-members) | Field | `Basalt.Kernel.Memory.VmoMappingBlock` | Basalt.Kernel (x64) |
+| [`NextFrozenTokenLocked()`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-TaskManager#nextfrozentokenlocked) | Method | `Basalt.Kernel.Tasks.TaskManager` | Basalt.Kernel (ARM64) |
+| [`NextFrozenTokenLocked()`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-TaskManager#nextfrozentokenlocked) | Method | `Basalt.Kernel.Tasks.TaskManager` | Basalt.Kernel (x64) |
+| [`NextOnObject`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Ipc-PortBinding#internal-members) | Field | `Basalt.Kernel.Ipc.PortBinding` | Basalt.Kernel (ARM64) |
+| [`NextOnObject`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Ipc-PortBinding#internal-members) | Field | `Basalt.Kernel.Ipc.PortBinding` | Basalt.Kernel (x64) |
+| [`NextOnPort`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Ipc-PortBinding#internal-members) | Field | `Basalt.Kernel.Ipc.PortBinding` | Basalt.Kernel (ARM64) |
+| [`NextOnPort`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Ipc-PortBinding#internal-members) | Field | `Basalt.Kernel.Ipc.PortBinding` | Basalt.Kernel (x64) |
+| [`NextThreadId`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Sched-RunQueueNode#internal-members) | Field | `Basalt.Kernel.Sched.RunQueueNode` | Basalt.Kernel (ARM64) |
+| [`NextThreadId`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Sched-RunQueueNode#internal-members) | Field | `Basalt.Kernel.Sched.RunQueueNode` | Basalt.Kernel (x64) |
+| [`NextTicket`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Sync-TicketSpinLock#internal-members) | Field | `Basalt.Kernel.Sync.TicketSpinLock` | Basalt.Kernel (ARM64) |
+| [`NextTicket`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Sync-TicketSpinLock#internal-members) | Field | `Basalt.Kernel.Sync.TicketSpinLock` | Basalt.Kernel (x64) |
+| [`NextVectorIrqId`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Io-IrqEventEntry#internal-members) | Field | `Basalt.Kernel.Io.IrqEventEntry` | Basalt.Kernel (ARM64) |
+| [`NextVectorIrqId`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Io-IrqEventEntry#internal-members) | Field | `Basalt.Kernel.Io.IrqEventEntry` | Basalt.Kernel (x64) |
+| [`NmiCount`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-X86-64-TrapDispatcher#internal-members) | Field | `Basalt.Kernel.Arch.X86_64.TrapDispatcher` | Basalt.Kernel (x64) |
+| [`NoBitmapStackSlot`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-ThreadManager#internal-members) | Field | `Basalt.Kernel.Tasks.ThreadManager` | Basalt.Kernel (ARM64) |
+| [`NoBitmapStackSlot`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-ThreadManager#internal-members) | Field | `Basalt.Kernel.Tasks.ThreadManager` | Basalt.Kernel (x64) |
+| [`NoDeadline`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Sched-TicklessPolicy#internal-members) | Field | `Basalt.Kernel.Sched.TicklessPolicy` | Basalt.Kernel (ARM64) |
+| [`NoDeadline`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Sched-TicklessPolicy#internal-members) | Field | `Basalt.Kernel.Sched.TicklessPolicy` | Basalt.Kernel (x64) |
+| [`NodeOffset`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Io-IortSmmuV3Unit#internal-members) | Field | `Basalt.Kernel.Io.IortSmmuV3Unit` | Basalt.Kernel (ARM64) |
+| [`NodeOffset`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Io-IortSmmuV3Unit#internal-members) | Field | `Basalt.Kernel.Io.IortSmmuV3Unit` | Basalt.Kernel (x64) |
+| [`NoStackVmo`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-ThreadManager#internal-members) | Field | `Basalt.Kernel.Tasks.ThreadManager` | Basalt.Kernel (ARM64) |
+| [`NoStackVmo`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-ThreadManager#internal-members) | Field | `Basalt.Kernel.Tasks.ThreadManager` | Basalt.Kernel (x64) |
+| [`NotifyBspIfSystemCommandPending(TaskControlBlock*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-RootBootHandoff#notifybspifsystemcommandpending) | Method | `Basalt.Kernel.Tasks.RootBootHandoff` | Basalt.Kernel (ARM64) |
+| [`NotifyBspIfSystemCommandPending(TaskControlBlock*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-RootBootHandoff#notifybspifsystemcommandpending) | Method | `Basalt.Kernel.Tasks.RootBootHandoff` | Basalt.Kernel (x64) |
+| [`NotifyEndpointEventLocked(uint, PortEvents, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Ipc-EventPortStore#notifyendpointeventlocked) | Method | `Basalt.Kernel.Ipc.EventPortStore` | Basalt.Kernel (ARM64) |
+| [`NotifyEndpointEventLocked(uint, PortEvents, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Ipc-EventPortStore#notifyendpointeventlocked) | Method | `Basalt.Kernel.Ipc.EventPortStore` | Basalt.Kernel (x64) |
+| [`NotifyEndpointEventVmoHeldLocked(uint, PortEvents)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Ipc-EventPortStore#notifyendpointeventvmoheldlocked) | Method | `Basalt.Kernel.Ipc.EventPortStore` | Basalt.Kernel (ARM64) |
+| [`NotifyEndpointEventVmoHeldLocked(uint, PortEvents)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Ipc-EventPortStore#notifyendpointeventvmoheldlocked) | Method | `Basalt.Kernel.Ipc.EventPortStore` | Basalt.Kernel (x64) |
+| [`NotifyIrqEventLocked(uint, out bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Ipc-EventPortStore#notifyirqeventlocked) | Method | `Basalt.Kernel.Ipc.EventPortStore` | Basalt.Kernel (ARM64) |
+| [`NotifyIrqEventLocked(uint, out bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Ipc-EventPortStore#notifyirqeventlocked) | Method | `Basalt.Kernel.Ipc.EventPortStore` | Basalt.Kernel (x64) |
+| [`NotifyThreadExited(uint, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Ipc-ChannelStore#notifythreadexited) | Method | `Basalt.Kernel.Ipc.ChannelStore` | Basalt.Kernel (ARM64) |
+| [`NotifyThreadExited(uint, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Ipc-ChannelStore#notifythreadexited) | Method | `Basalt.Kernel.Ipc.ChannelStore` | Basalt.Kernel (x64) |
+| [`NotifyThreadExitedLocked(uint, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Ipc-EventPortStore#notifythreadexitedlocked) | Method | `Basalt.Kernel.Ipc.EventPortStore` | Basalt.Kernel (ARM64) |
+| [`NotifyThreadExitedLocked(uint, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Ipc-EventPortStore#notifythreadexitedlocked) | Method | `Basalt.Kernel.Ipc.EventPortStore` | Basalt.Kernel (x64) |
+| [`NotifyThreadExitedVmoHeldLocked(uint, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Ipc-EventPortStore#notifythreadexitedvmoheldlocked) | Method | `Basalt.Kernel.Ipc.EventPortStore` | Basalt.Kernel (ARM64) |
+| [`NotifyThreadExitedVmoHeldLocked(uint, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Ipc-EventPortStore#notifythreadexitedvmoheldlocked) | Method | `Basalt.Kernel.Ipc.EventPortStore` | Basalt.Kernel (x64) |
+| [`NowServing`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Sync-TicketSpinLock#internal-members) | Field | `Basalt.Kernel.Sync.TicketSpinLock` | Basalt.Kernel (ARM64) |
+| [`NowServing`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Sync-TicketSpinLock#internal-members) | Field | `Basalt.Kernel.Sync.TicketSpinLock` | Basalt.Kernel (x64) |
+| [`NullGuardEnd`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Arch-PageTables#internal-members) | Field | `Basalt.Kernel.Arch.PageTables` | Basalt.Kernel (ARM64) |
+| [`NullGuardEnd`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-PageTables#internal-members) | Field | `Basalt.Kernel.Arch.PageTables` | Basalt.Kernel (x64) |
+| [`NumberOfPages`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-EfiMemoryDescriptor#internal-members) | Field | `Basalt.Kernel.Uefi.EfiMemoryDescriptor` | Basalt.Kernel (ARM64) |
+| [`NumberOfPages`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-EfiMemoryDescriptor#internal-members) | Field | `Basalt.Kernel.Uefi.EfiMemoryDescriptor` | Basalt.Kernel (x64) |
+| [`NumberOfTableEntries`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-EfiSystemTable#internal-members) | Field | `Basalt.Kernel.Uefi.EfiSystemTable` | Basalt.Kernel (ARM64) |
+| [`NumberOfTableEntries`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-EfiSystemTable#internal-members) | Field | `Basalt.Kernel.Uefi.EfiSystemTable` | Basalt.Kernel (x64) |
+| [`NvramBootRegistered`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiBootVariables#internal-members) | Field | `Basalt.Kernel.Uefi.UefiBootVariables` | Basalt.Kernel (ARM64) |
+| [`NvramBootRegistered`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-UefiBootVariables#internal-members) | Field | `Basalt.Kernel.Uefi.UefiBootVariables` | Basalt.Kernel (x64) |

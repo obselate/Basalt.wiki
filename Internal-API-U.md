@@ -1,0 +1,88 @@
+[Home](https://github.com/obselate/Basalt/wiki/Home) / [Internal](https://github.com/obselate/Basalt/wiki/Internal-API)
+
+# Internal declarations beginning with U
+
+[A](https://github.com/obselate/Basalt/wiki/Internal-API-A) / [B](https://github.com/obselate/Basalt/wiki/Internal-API-B) / [C](https://github.com/obselate/Basalt/wiki/Internal-API-C) / [D](https://github.com/obselate/Basalt/wiki/Internal-API-D) / [E](https://github.com/obselate/Basalt/wiki/Internal-API-E) / [F](https://github.com/obselate/Basalt/wiki/Internal-API-F) / [G](https://github.com/obselate/Basalt/wiki/Internal-API-G) / [H](https://github.com/obselate/Basalt/wiki/Internal-API-H) / [I](https://github.com/obselate/Basalt/wiki/Internal-API-I) / [J](https://github.com/obselate/Basalt/wiki/Internal-API-J) / [K](https://github.com/obselate/Basalt/wiki/Internal-API-K) / [L](https://github.com/obselate/Basalt/wiki/Internal-API-L) / [M](https://github.com/obselate/Basalt/wiki/Internal-API-M) / [N](https://github.com/obselate/Basalt/wiki/Internal-API-N) / [O](https://github.com/obselate/Basalt/wiki/Internal-API-O) / [P](https://github.com/obselate/Basalt/wiki/Internal-API-P) / [Q](https://github.com/obselate/Basalt/wiki/Internal-API-Q) / [R](https://github.com/obselate/Basalt/wiki/Internal-API-R) / [S](https://github.com/obselate/Basalt/wiki/Internal-API-S) / [T](https://github.com/obselate/Basalt/wiki/Internal-API-T) / [U](https://github.com/obselate/Basalt/wiki/Internal-API-U) / [V](https://github.com/obselate/Basalt/wiki/Internal-API-V) / [W](https://github.com/obselate/Basalt/wiki/Internal-API-W) / [X](https://github.com/obselate/Basalt/wiki/Internal-API-X) / [Y](https://github.com/obselate/Basalt/wiki/Internal-API-Y) / [Z](https://github.com/obselate/Basalt/wiki/Internal-API-Z)
+
+| Name | Kind | Type | Assembly |
+| --- | --- | --- | --- |
+| [`UartBasePhys`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Arch-Arm64-SerialPl011#internal-members) | Field | `Basalt.Kernel.Arch.Arm64.SerialPl011` | Basalt.Kernel (ARM64) |
+| [`UefiBootOptionsReader`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiBootOptionsReader) | Type | `Basalt.Kernel.Uefi.UefiBootOptionsReader` | Basalt.Kernel (ARM64) |
+| [`UefiBootOptionsReader`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-UefiBootOptionsReader) | Type | `Basalt.Kernel.Uefi.UefiBootOptionsReader` | Basalt.Kernel (x64) |
+| [`UefiBootVariables`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiBootVariables) | Type | `Basalt.Kernel.Uefi.UefiBootVariables` | Basalt.Kernel (ARM64) |
+| [`UefiBootVariables`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-UefiBootVariables) | Type | `Basalt.Kernel.Uefi.UefiBootVariables` | Basalt.Kernel (x64) |
+| [`UefiEntropyAndTime`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiEntropyAndTime) | Type | `Basalt.Kernel.Uefi.UefiEntropyAndTime` | Basalt.Kernel (ARM64) |
+| [`UefiEntropyAndTime`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-UefiEntropyAndTime) | Type | `Basalt.Kernel.Uefi.UefiEntropyAndTime` | Basalt.Kernel (x64) |
+| [`UefiSipImageReader`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiSipImageReader) | Type | `Basalt.Kernel.Uefi.UefiSipImageReader` | Basalt.Kernel (ARM64) |
+| [`UefiSipImageReader`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-UefiSipImageReader) | Type | `Basalt.Kernel.Uefi.UefiSipImageReader` | Basalt.Kernel (x64) |
+| [`UnbindSingleVmoIovaLocked(TaskControlBlock*, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Io-IommuDomainStore#unbindsinglevmoiovalocked) | Method | `Basalt.Kernel.Io.IommuDomainStore` | Basalt.Kernel (ARM64) |
+| [`UnbindSingleVmoIovaLocked(TaskControlBlock*, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Io-IommuDomainStore#unbindsinglevmoiovalocked) | Method | `Basalt.Kernel.Io.IommuDomainStore` | Basalt.Kernel (x64) |
+| [`UnbindVmoDmaLocked(uint, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Io-IommuDomainStore#unbindvmodmalocked) | Method | `Basalt.Kernel.Io.IommuDomainStore` | Basalt.Kernel (ARM64) |
+| [`UnbindVmoDmaLocked(uint, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Io-IommuDomainStore#unbindvmodmalocked) | Method | `Basalt.Kernel.Io.IommuDomainStore` | Basalt.Kernel (x64) |
+| [`UnbindVmoDmaLocked(uint, bool, bool, out uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Io-IommuDomainStore#unbindvmodmalocked-2) | Method | `Basalt.Kernel.Io.IommuDomainStore` | Basalt.Kernel (ARM64) |
+| [`UnbindVmoDmaLocked(uint, bool, bool, out uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Io-IommuDomainStore#unbindvmodmalocked-2) | Method | `Basalt.Kernel.Io.IommuDomainStore` | Basalt.Kernel (x64) |
+| [`UnconfirmedDma`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Memory-VmoObject#internal-members) | Field | `Basalt.Kernel.Memory.VmoObject` | Basalt.Kernel (ARM64) |
+| [`UnconfirmedDma`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Memory-VmoObject#internal-members) | Field | `Basalt.Kernel.Memory.VmoObject` | Basalt.Kernel (x64) |
+| [`UnitIndex`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Io-DeviceDescriptor#internal-members) | Field | `Basalt.Kernel.Io.DeviceDescriptor` | Basalt.Kernel (ARM64) |
+| [`UnitIndex`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Io-DeviceDescriptor#internal-members) | Field | `Basalt.Kernel.Io.DeviceDescriptor` | Basalt.Kernel (x64) |
+| [`UnlinkEmptyUserTablesInRange(ulong, ulong, ulong, uint*, ulong*, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Arch-PageTables#unlinkemptyusertablesinrange) | Method | `Basalt.Kernel.Arch.PageTables` | Basalt.Kernel (ARM64) |
+| [`UnlinkEmptyUserTablesInRange(ulong, ulong, ulong, uint*, ulong*, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-PageTables#unlinkemptyusertablesinrange) | Method | `Basalt.Kernel.Arch.PageTables` | Basalt.Kernel (x64) |
+| [`UnloadImage`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-EfiBootServices#internal-members) | Field | `Basalt.Kernel.Uefi.EfiBootServices` | Basalt.Kernel (ARM64) |
+| [`UnloadImage`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-EfiBootServices#internal-members) | Field | `Basalt.Kernel.Uefi.EfiBootServices` | Basalt.Kernel (x64) |
+| [`UnmapSlpt4K(ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Io-IommuDomainStore#unmapslpt4k) | Method | `Basalt.Kernel.Io.IommuDomainStore` | Basalt.Kernel (ARM64) |
+| [`UnmapSlpt4K(ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Io-IommuDomainStore#unmapslpt4k) | Method | `Basalt.Kernel.Io.IommuDomainStore` | Basalt.Kernel (x64) |
+| [`UnmapSlptRange(ulong, ulong, uint, uint*, uint, out bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Io-IommuDomainStore#unmapslptrange) | Method | `Basalt.Kernel.Io.IommuDomainStore` | Basalt.Kernel (ARM64) |
+| [`UnmapSlptRange(ulong, ulong, uint, uint*, uint, out bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Io-IommuDomainStore#unmapslptrange) | Method | `Basalt.Kernel.Io.IommuDomainStore` | Basalt.Kernel (x64) |
+| [`UnmapUser2M(ulong, ulong, bool, ulong*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Arch-PageTables#unmapuser2m) | Method | `Basalt.Kernel.Arch.PageTables` | Basalt.Kernel (ARM64) |
+| [`UnmapUser2M(ulong, ulong, bool, ulong*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-PageTables#unmapuser2m) | Method | `Basalt.Kernel.Arch.PageTables` | Basalt.Kernel (x64) |
+| [`UnmapUser4K(ulong, ulong, bool, ulong*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Arch-PageTables#unmapuser4k) | Method | `Basalt.Kernel.Arch.PageTables` | Basalt.Kernel (ARM64) |
+| [`UnmapUser4K(ulong, ulong, bool, ulong*, uint*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-PageTables#unmapuser4k) | Method | `Basalt.Kernel.Arch.PageTables` | Basalt.Kernel (x64) |
+| [`UpdateCommandFlags(ulong, ref ushort, bool, bool, bool, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Io-PciConfig#updatecommandflags) | Method | `Basalt.Kernel.Io.PciConfig` | Basalt.Kernel (ARM64) |
+| [`UpdateCommandFlags(ulong, ref ushort, bool, bool, bool, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Io-PciConfig#updatecommandflags) | Method | `Basalt.Kernel.Io.PciConfig` | Basalt.Kernel (x64) |
+| [`UpdatePlatformState(byte, byte, byte, byte, uint, ulong, byte, byte, ushort)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Audit-FlightRecorder#updateplatformstate) | Method | `Basalt.Kernel.Audit.FlightRecorder` | Basalt.Kernel (ARM64) |
+| [`UpdatePlatformState(byte, byte, byte, byte, uint, ulong, byte, byte, ushort)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Audit-FlightRecorder#updateplatformstate) | Method | `Basalt.Kernel.Audit.FlightRecorder` | Basalt.Kernel (x64) |
+| [`UsedFrames`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-TaskQuotaGroup#internal-members) | Field | `Basalt.Kernel.Tasks.TaskQuotaGroup` | Basalt.Kernel (ARM64) |
+| [`UsedFrames`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-TaskQuotaGroup#internal-members) | Field | `Basalt.Kernel.Tasks.TaskQuotaGroup` | Basalt.Kernel (x64) |
+| [`UsedHandles`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-TaskQuotaGroup#internal-members) | Field | `Basalt.Kernel.Tasks.TaskQuotaGroup` | Basalt.Kernel (ARM64) |
+| [`UsedHandles`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-TaskQuotaGroup#internal-members) | Field | `Basalt.Kernel.Tasks.TaskQuotaGroup` | Basalt.Kernel (x64) |
+| [`UsedThreads`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-TaskQuotaGroup#internal-members) | Field | `Basalt.Kernel.Tasks.TaskQuotaGroup` | Basalt.Kernel (ARM64) |
+| [`UsedThreads`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-TaskQuotaGroup#internal-members) | Field | `Basalt.Kernel.Tasks.TaskQuotaGroup` | Basalt.Kernel (x64) |
+| [`UseEim`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-X86-64-HardwareIommuUnitState#internal-members) | Field | `Basalt.Kernel.Arch.X86_64.HardwareIommuUnitState` | Basalt.Kernel (x64) |
+| [`UserCodeSelector`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-X86-64-DescriptorTables#internal-members) | Field | `Basalt.Kernel.Arch.X86_64.DescriptorTables` | Basalt.Kernel (x64) |
+| [`UserCodeVirtAddr`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-TaskManager#internal-members) | Field | `Basalt.Kernel.Tasks.TaskManager` | Basalt.Kernel (ARM64) |
+| [`UserCodeVirtAddr`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-TaskManager#internal-members) | Field | `Basalt.Kernel.Tasks.TaskManager` | Basalt.Kernel (x64) |
+| [`UserDataSelector`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-X86-64-DescriptorTables#internal-members) | Field | `Basalt.Kernel.Arch.X86_64.DescriptorTables` | Basalt.Kernel (x64) |
+| [`UserFsBase`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-ThreadControlBlock#internal-members) | Field | `Basalt.Kernel.Tasks.ThreadControlBlock` | Basalt.Kernel (ARM64) |
+| [`UserFsBase`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-ThreadControlBlock#internal-members) | Field | `Basalt.Kernel.Tasks.ThreadControlBlock` | Basalt.Kernel (x64) |
+| [`UserGsBase`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-ThreadControlBlock#internal-members) | Field | `Basalt.Kernel.Tasks.ThreadControlBlock` | Basalt.Kernel (ARM64) |
+| [`UserGsBase`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-ThreadControlBlock#internal-members) | Field | `Basalt.Kernel.Tasks.ThreadControlBlock` | Basalt.Kernel (x64) |
+| [`UserKey`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Ipc-EventPortPacket#internal-members) | Field | `Basalt.Kernel.Ipc.EventPortPacket` | Basalt.Kernel (ARM64) |
+| [`UserKey`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Ipc-EventPortPacket#internal-members) | Field | `Basalt.Kernel.Ipc.EventPortPacket` | Basalt.Kernel (x64) |
+| [`UserKey`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Ipc-PortBinding#internal-members) | Field | `Basalt.Kernel.Ipc.PortBinding` | Basalt.Kernel (ARM64) |
+| [`UserKey`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Ipc-PortBinding#internal-members) | Field | `Basalt.Kernel.Ipc.PortBinding` | Basalt.Kernel (x64) |
+| [`UserMapMax`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Memory-VmoStore#internal-members) | Field | `Basalt.Kernel.Memory.VmoStore` | Basalt.Kernel (ARM64) |
+| [`UserMapMax`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Memory-VmoStore#internal-members) | Field | `Basalt.Kernel.Memory.VmoStore` | Basalt.Kernel (x64) |
+| [`UserRflags`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-SyscallFrame#internal-members) | Field | `Basalt.Kernel.Tasks.SyscallFrame` | Basalt.Kernel (ARM64) |
+| [`UserRflags`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-SyscallFrame#internal-members) | Field | `Basalt.Kernel.Tasks.SyscallFrame` | Basalt.Kernel (x64) |
+| [`UserRip`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-SyscallFrame#internal-members) | Field | `Basalt.Kernel.Tasks.SyscallFrame` | Basalt.Kernel (ARM64) |
+| [`UserRip`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-SyscallFrame#internal-members) | Field | `Basalt.Kernel.Tasks.SyscallFrame` | Basalt.Kernel (x64) |
+| [`UserRsp`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-SyscallFrame#internal-members) | Field | `Basalt.Kernel.Tasks.SyscallFrame` | Basalt.Kernel (ARM64) |
+| [`UserRsp`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-SyscallFrame#internal-members) | Field | `Basalt.Kernel.Tasks.SyscallFrame` | Basalt.Kernel (x64) |
+| [`UserTableFrameCount`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-TaskControlBlock#internal-members) | Field | `Basalt.Kernel.Tasks.TaskControlBlock` | Basalt.Kernel (ARM64) |
+| [`UserTableFrameCount`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-TaskControlBlock#internal-members) | Field | `Basalt.Kernel.Tasks.TaskControlBlock` | Basalt.Kernel (x64) |
+| [`UserTablePruneThreshold`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Arch-PageTables#internal-members) | Field | `Basalt.Kernel.Arch.PageTables` | Basalt.Kernel (ARM64) |
+| [`UserTablePruneThreshold`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-PageTables#internal-members) | Field | `Basalt.Kernel.Arch.PageTables` | Basalt.Kernel (x64) |
+| [`UserVirt`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Memory-VmoMappingEntry#internal-members) | Field | `Basalt.Kernel.Memory.VmoMappingEntry` | Basalt.Kernel (ARM64) |
+| [`UserVirt`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Memory-VmoMappingEntry#internal-members) | Field | `Basalt.Kernel.Memory.VmoMappingEntry` | Basalt.Kernel (x64) |
+| [`UserVirtMax`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Arch-PageTables#internal-members) | Field | `Basalt.Kernel.Arch.PageTables` | Basalt.Kernel (ARM64) |
+| [`UserVirtMax`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-PageTables#internal-members) | Field | `Basalt.Kernel.Arch.PageTables` | Basalt.Kernel (x64) |
+| [`UserVirtMin`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Arch-PageTables#internal-members) | Field | `Basalt.Kernel.Arch.PageTables` | Basalt.Kernel (ARM64) |
+| [`UserVirtMin`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-PageTables#internal-members) | Field | `Basalt.Kernel.Arch.PageTables` | Basalt.Kernel (x64) |
+| [`UseTscDeadline`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-X86-64-LocalApic#internal-members) | Field | `Basalt.Kernel.Arch.X86_64.LocalApic` | Basalt.Kernel (x64) |
+| [`UseX2Apic`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-X86-64-LocalApic#internal-members) | Field | `Basalt.Kernel.Arch.X86_64.LocalApic` | Basalt.Kernel (x64) |
+| [`UtcSourceFlags`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Capabilities-BasaltBootPlatformExt#internal-members) | Field | `Basalt.Kernel.Capabilities.BasaltBootPlatformExt` | Basalt.Kernel (ARM64) |
+| [`UtcSourceFlags`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Capabilities-BasaltBootPlatformExt#internal-members) | Field | `Basalt.Kernel.Capabilities.BasaltBootPlatformExt` | Basalt.Kernel (x64) |
+| [`UtcSourceFlags`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiEntropyAndTime#internal-members) | Field | `Basalt.Kernel.Uefi.UefiEntropyAndTime` | Basalt.Kernel (ARM64) |
+| [`UtcSourceFlags`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-UefiEntropyAndTime#internal-members) | Field | `Basalt.Kernel.Uefi.UefiEntropyAndTime` | Basalt.Kernel (x64) |
+| [`UtcSourceUefiRtc`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiEntropyAndTime#internal-members) | Field | `Basalt.Kernel.Uefi.UefiEntropyAndTime` | Basalt.Kernel (ARM64) |
+| [`UtcSourceUefiRtc`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-UefiEntropyAndTime#internal-members) | Field | `Basalt.Kernel.Uefi.UefiEntropyAndTime` | Basalt.Kernel (x64) |
