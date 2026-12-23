@@ -46,6 +46,24 @@ Automatically promotes a healthy `TrialBooting` or `Promoting``\EFI\BASALT.NEXT`
 
 **Returns** True when a pending trial or promotion was confirmed cleanly.
 
+### TryDetectBlankInstallTarget
+
+```csharp
+public static bool TryDetectBlankInstallTarget(
+    CommandExecutor exec,
+    out string hint
+)
+```
+
+Probes for a completely blank NVMe or SATA disk when booted from RAMDisk and returns a concise first-boot install hint.
+
+| Parameter | Description |
+| --- | --- |
+| `exec` | Owning CommandExecutor. |
+| `hint` | Receives the first-boot console notice when a blank install target is found, or empty string otherwise. |
+
+**Returns** True when booted on RAMDisk and an unpartitioned blank NVMe or SATA target disk is available.
+
 ## Private members
 
 | Field | Type | Description |
@@ -69,7 +87,27 @@ Automatically promotes a healthy `TrialBooting` or `Promoting``\EFI\BASALT.NEXT`
 | `_shaActual` | `byte[]` | Reusable 32-byte readback SHA-256 digest buffer for ESP readback verification. |
 | `_shaExpected` | `byte[]` | Reusable 32-byte expected SHA-256 digest buffer for ESP readback verification. |
 
-[AppendKvRow](#appendkvrow) / [AppendKvU64Row](#appendkvu64row) / [BaseImageFileName](#baseimagefilename) / [CloseAdminBlockSession](#closeadminblocksession) / [ConfirmTrialOnTarget](#confirmtrialontarget) / [CopySlotFiles](#copyslotfiles) / [ExecuteInspect](#executeinspect) / [ExecuteInstallConfirm](#executeinstallconfirm) / [ExecuteInstallRollback](#executeinstallrollback) / [ExecuteInstallRun](#executeinstallrun) / [ExecuteInstallUpdate](#executeinstallupdate) / [ExecuteOtaBundleUpdate](#executeotabundleupdate) / [ExecuteStatus](#executestatus) / [FetchBootImageVmo](#fetchbootimagevmo) / [FindKvOption](#findkvoption) / [GetBaseImageTags](#getbaseimagetags) / [HasBootSetMarker](#hasbootsetmarker) / [InspectOneBlockTarget](#inspectoneblocktarget) / [KernelFileNameForArch](#kernelfilenameforarch) / [OpenAdminBlockSession](#openadminblocksession) / [ReadEspSlotState](#readespslotstate) / [ReadOtaStampSec](#readotastampsec) / [ResolveInstallTarget](#resolveinstalltarget) / [SyncFsVolumeOnExec](#syncfsvolumeonexec) / [VerifyAllStagedBaseImages](#verifyallstagedbaseimages) / [VerifyMappedBootImageVmo](#verifymappedbootimagevmo) / [WriteAndVerifyEspFile](#writeandverifyespfile) / [WriteDefaultBootConfig](#writedefaultbootconfig) / [WriteDefaultBootConfigVerified](#writedefaultbootconfigverified) / [WriteEspSlotState](#writeespslotstate) / [WriteNvramRequestFile](#writenvramrequestfile) / [WriteOtaStampSec](#writeotastampsec) / [WriteVerifiedBaseImagesToEsp](#writeverifiedbaseimagestoesp) / [WriteVerifiedBaseImagesToEspSlotOnly](#writeverifiedbaseimagestoespslotonly)
+[AppendDiskSerial](#appenddiskserial) / [AppendKvRow](#appendkvrow) / [AppendKvU64Row](#appendkvu64row) / [BaseImageFileName](#baseimagefilename) / [CloseAdminBlockSession](#closeadminblocksession) / [ConfirmTrialOnTarget](#confirmtrialontarget) / [CopySlotFiles](#copyslotfiles) / [ExecuteInspect](#executeinspect) / [ExecuteInstallConfirm](#executeinstallconfirm) / [ExecuteInstallRollback](#executeinstallrollback) / [ExecuteInstallRun](#executeinstallrun) / [ExecuteInstallUpdate](#executeinstallupdate) / [ExecuteOtaBundleUpdate](#executeotabundleupdate) / [ExecuteStatus](#executestatus) / [FetchBootImageVmo](#fetchbootimagevmo) / [FindKvOption](#findkvoption) / [GetBaseImageTags](#getbaseimagetags) / [HasBootSetMarker](#hasbootsetmarker) / [InspectOneBlockTarget](#inspectoneblocktarget) / [IsFallbackLoaderOurs](#isfallbackloaderours) / [KernelFileNameForArch](#kernelfilenameforarch) / [LayoutStateName](#layoutstatename) / [MatchesSlotKernelBytes](#matchesslotkernelbytes) / [OpenAdminBlockSession](#openadminblocksession) / [ProbeBlankTarget](#probeblanktarget) / [ReadEspSlotState](#readespslotstate) / [ReadOtaStampSec](#readotastampsec) / [ResolveInstallTarget](#resolveinstalltarget) / [SetDiskRefusalError](#setdiskrefusalerror) / [SyncFsVolumeOnExec](#syncfsvolumeonexec) / [VerifyAllStagedBaseImages](#verifyallstagedbaseimages) / [VerifyMappedBootImageVmo](#verifymappedbootimagevmo) / [WriteAndVerifyEspFile](#writeandverifyespfile) / [WriteDefaultBootConfig](#writedefaultbootconfig) / [WriteDefaultBootConfigVerified](#writedefaultbootconfigverified) / [WriteEspSlotState](#writeespslotstate) / [WriteNvramRequestFile](#writenvramrequestfile) / [WriteOtaStampSec](#writeotastampsec) / [WriteVerifiedBaseImagesToEsp](#writeverifiedbaseimagestoesp) / [WriteVerifiedBaseImagesToEspSlotOnly](#writeverifiedbaseimagestoespslotonly)
+
+### AppendDiskSerial
+
+```csharp
+private static void AppendDiskSerial(
+    byte[] dst,
+    ref int len,
+    int cap,
+    ulong serialWord
+)
+```
+
+Appends printable trimmed ASCII characters from an 8-byte little-endian serial word, or `"unknown"` when empty.
+
+| Parameter | Description |
+| --- | --- |
+| `dst` | Destination ASCII byte buffer. |
+| `len` | Current valid byte count updated in place. |
+| `cap` | Maximum capacity of &lt;paramref name="dst"/&gt;. |
+| `serialWord` | Packed 8-byte little-endian serial prefix. |
 
 ### AppendKvRow
 
@@ -184,7 +222,7 @@ Copies all Base OS images and BOOT.CFG between slot directories using &lt;see cr
 private static void ExecuteInspect(CommandExecutor exec, ConsoleTable result)
 ```
 
-Executes `install inspect` enumerating candidate physical block devices, foreign partition protection counts, ESP geometry, and free unallocated space.
+Executes `install inspect` enumerating candidate physical block devices, serial prefixes, layout states, foreign partition protection counts, ESP geometry, and free unallocated space.
 
 | Parameter | Description |
 | --- | --- |
@@ -242,7 +280,7 @@ private static void ExecuteInstallRun(
 )
 ```
 
-Executes `install run [target:nvme\|ahci]` verifying all 8 PE32+ images, carving GPT non-destructively, installing Base OS + BOOT.CFG + NVRAM.REQ, and initializing BasaltFS v2.
+Executes `install run [target:nvme\|ahci] [confirm:erase]` verifying all 8 PE32+ images, enforcing disk-layout safety, preserving existing BasaltFS data and foreign fallback loaders, and writing Base OS + BOOT.CFG + NVRAM.REQ.
 
 | Parameter | Description |
 | --- | --- |
@@ -285,7 +323,7 @@ private static void ExecuteOtaBundleUpdate(
 )
 ```
 
-Executes `install update https://... [target:nvme\|ahci]` streaming a Tier-1 signed Base OS OTA `.bpkg`, verifying hybrid `BSLTSIG2` + per-image Authenticode, backing up `\EFI\BASALT\` to `\EFI\BASALT.PREV\`, and atomically writing all 8 updated images.
+Executes `install update https://... [target:nvme\|ahci]` streaming a Tier-1 signed Base OS OTA `.bpkg`, verifying hybrid `BSLTSIG1` + per-image Authenticode, backing up `\EFI\BASALT\` to `\EFI\BASALT.PREV\`, and atomically writing all 8 updated images.
 
 | Parameter | Description |
 | --- | --- |
@@ -397,7 +435,7 @@ private static void InspectOneBlockTarget(
 )
 ```
 
-Connects an admin inspection session to one block service tag and appends its GPT layout row to &lt;paramref name="result"/&gt;.
+Connects an admin inspection session to one block service tag and appends its disk layout row to &lt;paramref name="result"/&gt;.
 
 | Parameter | Description |
 | --- | --- |
@@ -406,6 +444,32 @@ Connects an admin inspection session to one block service tag and appends its GP
 | `label` | Display target name (nvme, ahci, or usb). |
 | `writableTarget` | True when the target supports installation writes (nvme or ahci). |
 | `result` | Destination inspection table. |
+
+### IsFallbackLoaderOurs
+
+```csharp
+private static bool IsFallbackLoaderOurs(
+    Fat32EspProvisioner prov,
+    uint bootCl,
+    uint basaltCl,
+    uint prevCl,
+    string kernName,
+    out bool outExists
+)
+```
+
+Checks whether an existing `\EFI\BOOT` fallback loader is ours by Authenticode verification or exact comparison against `\EFI\BASALT` or `\EFI\BASALT.PREV`.
+
+| Parameter | Description |
+| --- | --- |
+| `prov` | Mounted FAT32 ESP provisioner. |
+| `bootCl` | Starting cluster of `\EFI\BOOT`. |
+| `basaltCl` | Starting cluster of `\EFI\BASALT`. |
+| `prevCl` | Starting cluster of `\EFI\BASALT.PREV`. |
+| `kernName` | Architecture loader filename (`BOOTX64.EFI` or `BOOTAA64.EFI`). |
+| `outExists` | Receives true when a fallback loader currently exists in `\EFI\BOOT`. |
+
+**Returns** True when no fallback loader exists or the existing fallback loader is recognized as ours.
 
 ### KernelFileNameForArch
 
@@ -421,6 +485,42 @@ Returns the UEFI filename for the running kernel EFI binary matching &lt;paramre
 
 **Returns** `"BOOTAA64.EFI"` for ARM64 or `"BOOTX64.EFI"` for x86_64.
 
+### LayoutStateName
+
+```csharp
+private static string LayoutStateName(uint layoutState)
+```
+
+Maps a SipServiceProtocol.DiskLayout\* numeric constant to its concise display token.
+
+| Parameter | Description |
+| --- | --- |
+| `layoutState` | Driver layout classification constant. |
+
+**Returns** Display token (`blank`, `gpt`, `mbr`, `gpt-bad`, `data`, or `unreadable`).
+
+### MatchesSlotKernelBytes
+
+```csharp
+private static bool MatchesSlotKernelBytes(
+    Fat32EspProvisioner prov,
+    uint slotCl,
+    string kernName,
+    uint expectedSize
+)
+```
+
+Compares &lt;paramref name="expectedSize"/&gt; bytes loaded at &lt;see cref="CopyStagingBase"/&gt; against &lt;paramref name="kernName"/&gt; inside &lt;paramref name="slotCl"/&gt;.
+
+| Parameter | Description |
+| --- | --- |
+| `prov` | Mounted FAT32 ESP provisioner. |
+| `slotCl` | Slot directory starting cluster (`\EFI\BASALT` or `\EFI\BASALT.PREV`). |
+| `kernName` | Architecture loader filename. |
+| `expectedSize` | Expected file byte length already loaded at &lt;see cref="CopyStagingBase"/&gt;. |
+
+**Returns** True when the slot file exists with the exact same size and content.
+
 ### OpenAdminBlockSession
 
 ```csharp
@@ -433,7 +533,9 @@ private static bool OpenAdminBlockSession(
     out ulong outBufSlot,
     out ulong outTotalSectors,
     out uint outForeignCount,
-    out ulong outBasaltVisible
+    out ulong outBasaltVisible,
+    out uint outLayoutState,
+    out ulong outSerialWord
 )
 ```
 
@@ -450,8 +552,25 @@ Opens an admin provisioning block session over DirOpConnectAdminBlock, registers
 | `outTotalSectors` | Receives total physical 512-byte disk sectors. |
 | `outForeignCount` | Receives driver-reported pre-existing foreign partition count. |
 | `outBasaltVisible` | Receives current BasaltFS visible sector count. |
+| `outLayoutState` | Receives driver-classified SipServiceProtocol.DiskLayout\* state. |
+| `outSerialWord` | Receives packed 8-byte little-endian ASCII serial prefix. |
 
 **Returns** True when the admin block session and DMA staging buffer are ready.
+
+### ProbeBlankTarget
+
+```csharp
+private static bool ProbeBlankTarget(CommandExecutor exec, ulong serviceTag)
+```
+
+Opens a transient admin inspection session on one block service and reports whether the driver classified it as a blank disk with zero foreign partitions.
+
+| Parameter | Description |
+| --- | --- |
+| `exec` | Owning CommandExecutor. |
+| `serviceTag` | Target block service tag (`BLK.NVME` or `BLK.AHCI`). |
+
+**Returns** True when the driver reported DiskLayoutBlank, total size is at least 128 MB, and zero foreign partitions are locked.
 
 ### ReadEspSlotState
 
@@ -517,13 +636,37 @@ Resolves the optional `target:<nvme\|ahci>` option from &lt;paramref name="st"/&
 
 **Returns** True when the target argument is valid.
 
+### SetDiskRefusalError
+
+```csharp
+private static void SetDiskRefusalError(
+    ConsoleTable result,
+    string diskKindName,
+    ulong diskMb,
+    ulong serialWord,
+    string reasonSuffix,
+    string eraseTargetLabel
+)
+```
+
+Formats a standardized disk refusal message naming the bus, size in MB, and serial into &lt;paramref name="result"/&gt;.
+
+| Parameter | Description |
+| --- | --- |
+| `result` | Destination console table receiving the error text. |
+| `diskKindName` | Bus display label (`NVMe` or `SATA`). |
+| `diskMb` | Disk capacity in MB. |
+| `serialWord` | Little-endian 8-byte ASCII serial prefix from the block driver. |
+| `reasonSuffix` | Descriptive refusal sentence following the disk identity. |
+| `eraseTargetLabel` | Non-empty target label (`nvme` or `ahci`) when appending ` confirm:erase'`. |
+
 ### SyncFsVolumeOnExec
 
 ```csharp
 private static bool SyncFsVolumeOnExec(CommandExecutor exec)
 ```
 
-Commits a durable BasaltFS v2 volume sync through the active FS.ROOT session.
+Commits a durable BasaltFS volume sync through the active FS.ROOT session.
 
 | Parameter | Description |
 | --- | --- |
@@ -699,11 +842,13 @@ private static bool WriteVerifiedBaseImagesToEsp(
     Fat32EspProvisioner prov,
     uint basaltCl,
     uint bootCl,
-    ulong archKind
+    ulong archKind,
+    bool fallbackIsOurs,
+    out uint outFallbackResult
 )
 ```
 
-Fetches, Authenticode-verifies, and writes the kernel EFI binary plus all 7 Base OS SIPs into `\EFI\BASALT` and `\EFI\BOOT`.
+Fetches, Authenticode-verifies, and writes the kernel EFI binary plus all 7 Base OS SIPs into `\EFI\BASALT` and `\EFI\BOOT`, preserving any foreign fallback loader as `.OLD`.
 
 | Parameter | Description |
 | --- | --- |
@@ -712,6 +857,8 @@ Fetches, Authenticode-verifies, and writes the kernel EFI binary plus all 7 Base
 | `basaltCl` | Starting cluster of `\EFI\BASALT`. |
 | `bootCl` | Starting cluster of `\EFI\BOOT`. |
 | `archKind` | Target architecture identifier (1=x64, 2=arm64). |
+| `fallbackIsOurs` | True when an existing `\EFI\BOOT` loader was verified as ours prior to overwriting `\EFI\BASALT`. |
+| `outFallbackResult` | Receives Fat32EspProvisioner.Fallback\* status for `\EFI\BOOT`. |
 
 **Returns** True when all 8 verified binaries were written cleanly.
 

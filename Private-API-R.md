@@ -91,7 +91,6 @@
 | [`RangesOverlap(ulong, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Memory-PhysicalAllocatorUefiInit#rangesoverlap) | Method | `Basalt.Kernel.Memory.PhysicalAllocatorUefiInit` | Basalt.Kernel (ARM64) |
 | [`RangesOverlap(ulong, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Memory-PhysicalAllocatorUefiInit#rangesoverlap) | Method | `Basalt.Kernel.Memory.PhysicalAllocatorUefiInit` | Basalt.Kernel (x64) |
 | [`RawArrayData()`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-RawArrayData#constructor) | Constructor | `System.RawArrayData` | Basalt.ZeroCore |
-| [`RawPicoBase`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#private-members) | Field | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
 | [`ReadBe24Addr(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Tls13Client#readbe24addr) | Method | `Basalt.Sip.Network.Tls13Client` | Basalt.Sip.Network |
 | [`ReadBe24Addr(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-X509WebPkiVerifier#readbe24addr) | Method | `Basalt.Sip.Network.X509WebPkiVerifier` | Basalt.Sip.Network |
 | [`ReadBe32(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbMassStorage#readbe32) | Method | `Basalt.Sip.UsbInput.UsbMassStorage` | Basalt.Sip.UsbInput |
@@ -151,7 +150,6 @@
 | [`ReadySpinLimit`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-NvmeDriver-NvmeDriverProgram#private-members) | Field | `Basalt.Sip.NvmeDriver.NvmeDriverProgram` | Basalt.Sip.NvmeDriver |
 | [`ReadyToRunMagic`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Runtime-SipRuntime#private-members) | Field | `Basalt.Sip.Runtime.SipRuntime` | Basalt.Sip.Runtime |
 | [`ReapClosedClients(BasaltFsVolume, VolumeMountTable, int, ulong[], ulong[], uint[], uint[])`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-FsProgram#reapclosedclients) | Method | `Basalt.Sip.Fs.FsProgram` | Basalt.Sip.Fs |
-| [`ReapExitedTasks()`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandExecutor#reapexitedtasks) | Method | `Basalt.Sip.Shell.CommandExecutor` | Basalt.ConsoleCore |
 | [`ReapSlot(int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-DetachedAppHost#reapslot) | Method | `Basalt.Sip.Supervisor.DetachedAppHost` | Basalt.Sip.Supervisor |
 | [`ReapThreadSlotLocked(ThreadControlBlock*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-ThreadManager#reapthreadslotlocked) | Method | `Basalt.Kernel.Tasks.ThreadManager` | Basalt.Kernel (ARM64) |
 | [`ReapThreadSlotLocked(ThreadControlBlock*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-ThreadManager#reapthreadslotlocked) | Method | `Basalt.Kernel.Tasks.ThreadManager` | Basalt.Kernel (x64) |
@@ -258,12 +256,12 @@
 | [`ResolveInstallTarget(byte[], ParsedCommandStage, out ulong, out string)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-InstallCommandHandler#resolveinstalltarget) | Method | `Basalt.Sip.Shell.InstallCommandHandler` | Basalt.ConsoleCore |
 | [`ResolveNativeArrayEntry(byte*, uint, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Runtime-SipRuntime#resolvenativearrayentry) | Method | `Basalt.Sip.Runtime.SipRuntime` | Basalt.Sip.Runtime |
 | [`ResolveOverTcp53(uint, ulong, uint, ushort, ushort, ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-DnsResolver#resolveovertcp53) | Method | `Basalt.Sip.Network.DnsResolver` | Basalt.Sip.Network |
+| [`ResolveRuntimeArch()`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandExecutor#resolveruntimearch) | Method | `Basalt.Sip.Shell.CommandExecutor` | Basalt.ConsoleCore |
 | [`RestoreThreadExtendedState(ThreadControlBlock*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-ThreadManager#restorethreadextendedstate) | Method | `Basalt.Kernel.Tasks.ThreadManager` | Basalt.Kernel (ARM64) |
 | [`RestoreThreadExtendedState(ThreadControlBlock*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-ThreadManager#restorethreadextendedstate) | Method | `Basalt.Kernel.Tasks.ThreadManager` | Basalt.Kernel (x64) |
 | [`ResultBase`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Console-ConsoleProgram#private-members) | Field | `Basalt.Sip.Console.ConsoleProgram` | Basalt.Sip.Console |
 | [`ReturnFrameToBitmapLocked(ulong*, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Memory-PhysicalAllocator#returnframetobitmaplocked) | Method | `Basalt.Kernel.Memory.PhysicalAllocator` | Basalt.Kernel (ARM64) |
 | [`ReturnFrameToBitmapLocked(ulong*, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Memory-PhysicalAllocator#returnframetobitmaplocked) | Method | `Basalt.Kernel.Memory.PhysicalAllocator` | Basalt.Kernel (x64) |
-| [`RevokeOptionalPair(ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#revokeoptionalpair) | Method | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
 | [`RevokeSingleMappingEntryLocked(VmoObject*, VmoMappingBlock*, VmoMappingEntry*, uint, CpuMask*, int)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Memory-VmoStore#revokesinglemappingentrylocked) | Method | `Basalt.Kernel.Memory.VmoStore` | Basalt.Kernel (ARM64) |
 | [`RevokeSingleMappingEntryLocked(VmoObject*, VmoMappingBlock*, VmoMappingEntry*, uint, CpuMask*, int)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Memory-VmoStore#revokesinglemappingentrylocked) | Method | `Basalt.Kernel.Memory.VmoStore` | Basalt.Kernel (x64) |
 | [`RingMask`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-IntelE1000eDevice#private-members) | Field | `Basalt.Sip.Network.IntelE1000eDevice` | Basalt.Sip.Network |
@@ -295,7 +293,6 @@
 | [`RtoMs`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-TcpConnection#private-members) | Field | `Basalt.Sip.Network.TcpConnection` | Basalt.Sip.Network |
 | [`RunAutonomousBootstrapMode(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-NvmeDriver-NvmeDriverProgram#runautonomousbootstrapmode) | Method | `Basalt.Sip.NvmeDriver.NvmeDriverProgram` | Basalt.Sip.NvmeDriver |
 | [`RunBlockAndErase(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-HardwareCsprng#runblockanderase) | Method | `Basalt.Sip.Common.HardwareCsprng` | Basalt.Sdk |
-| [`RunBootDiagnostics(ulong, ulong, out ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-SupervisorProgram#runbootdiagnostics) | Method | `Basalt.Sip.Supervisor.SupervisorProgram` | Basalt.Sip.Supervisor |
 | [`RunBootSelfCheck(ulong, ulong, ulong, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-SupervisorProgram#runbootselfcheck) | Method | `Basalt.Sip.Supervisor.SupervisorProgram` | Basalt.Sip.Supervisor |
 | [`RunClassConstructor(ref StaticClassConstructionContext)`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-Internal-Runtime-CompilerHelpers-ClassConstructorRunner#runclassconstructor) | Method | `Internal.Runtime.CompilerHelpers.ClassConstructorRunner` | Basalt.ZeroCore |
 | [`RunCommand(ulong, uint, uint, out uint, out uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-XhciController#runcommand) | Method | `Basalt.Sip.UsbInput.XhciController` | Basalt.Sip.UsbInput |

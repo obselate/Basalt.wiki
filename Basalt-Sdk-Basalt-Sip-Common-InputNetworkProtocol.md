@@ -94,10 +94,6 @@ Shared session-ring RPC opcodes, image tags, service tags, and networking consta
 | `Ipv6AddrRingOffset` | `ulong` | Byte offset inside a 4 KB client session ring storing an optional 16-byte IPv6 destination address (hi64 at +0, lo64 at +8). |
 | `UrlPathRingOffset` | `ulong` | Byte offset inside a 4 KB client session ring storing up to 512 bytes of UTF-8 HTTPS request path. |
 | `UrlPathMaxBytes` | `uint` | Maximum byte length of a UTF-8 HTTPS request path stored at UrlPathRingOffset. |
-| `DefaultRootCaPub0` | `ulong` | Deterministic Ed25519 Root CA public key word 0 derived from SHA-512("Basalt-Root-CA-Ed25519-v1"). |
-| `DefaultRootCaPub1` | `ulong` | Deterministic Ed25519 Root CA public key word 1 derived from SHA-512("Basalt-Root-CA-Ed25519-v1"). |
-| `DefaultRootCaPub2` | `ulong` | Deterministic Ed25519 Root CA public key word 2 derived from SHA-512("Basalt-Root-CA-Ed25519-v1"). |
-| `DefaultRootCaPub3` | `ulong` | Deterministic Ed25519 Root CA public key word 3 derived from SHA-512("Basalt-Root-CA-Ed25519-v1"). |
 | `UsbNetRingVmoBytes` | `ulong` | Byte size of the shared NET.USB SPSC Ethernet packet ring VMO (128 KB). |
 | `UsbNetRingMagic` | `ulong` | Magic signature validating an initialized NET.USB 128 KB packet ring VMO header. |
 | `UsbNetSlotCount` | `uint` | Slot count for both RX and TX Ethernet frame rings inside the NET.USB shared VMO. |
@@ -107,9 +103,6 @@ Shared session-ring RPC opcodes, image tags, service tags, and networking consta
 | `UsbNetTxRingOffset` | `ulong` | Byte offset to the 16-slot TX Ethernet ring (NET.EXE producer, XHCI.EXE consumer) inside NET.USB VMO. |
 | `GuestIpv4` | `uint` | Default static guest IPv4 address (10.0.2.15) packed in big-endian host order. |
 | `GatewayIpv4` | `uint` | Default static gateway/peer IPv4 address (10.0.2.2) packed in big-endian host order. |
-| `ExpectedTcpRespFnv` | `ulong` | Expected deterministic 64-bit FNV-1a digest of the 34-byte TCP HTTP response payload. |
-| `ExpectedUsbKeyAscii` | `ulong` | Expected packed 3-byte ASCII command received via hardware USB HID keyboard ("ls\\n"). |
-| `ExpectedIoDigest` | `ulong` | Combined deterministic 64-bit interactive I/O verification digest validated by QemuStageRunner. |
 
 ### IsHidKeyRelease
 

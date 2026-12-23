@@ -14,15 +14,13 @@ Shared zero-copy IPC session ring layouts, service tags, RPC opcodes, and capabi
 | `ImageTagNvme` | `ulong` | 8-byte little-endian ASCII image tag for NVME.EXE. |
 | `ImageTagAhci` | `ulong` | 8-byte little-endian ASCII image tag for AHCI.EXE. |
 | `ImageTagFs` | `ulong` | 8-byte little-endian ASCII image tag for FS.EXE. |
-| `ImageTagShell` | `ulong` | 8-byte little-endian ASCII image tag for SHELL.EXE. |
 | `ImageTagConsole` | `ulong` | 8-byte little-endian ASCII image tag for CONSOLE.EXE. |
-| `ImageTagSysQual` | `ulong` | 8-byte little-endian ASCII image tag for SYSQUAL.EXE. |
 | `ServiceTagSupDir` | `ulong` | 8-byte little-endian ASCII service tag for Supervisor capability directory (SUP.DIR). |
 | `ServiceTagBlockNvme` | `ulong` | 8-byte little-endian ASCII service tag for the Ring-3 NVMe block driver (BLK.NVME). |
 | `ServiceTagBlockAhci` | `ulong` | 8-byte little-endian ASCII service tag for the Ring-3 PCIe AHCI SATA block driver (BLK.AHCI). |
 | `ServiceTagBlockUsb` | `ulong` | 8-byte little-endian ASCII service tag for the Ring-3 USB Mass Storage block driver (BLK.USB). |
 | `ServiceTagNetUsb` | `ulong` | 8-byte little-endian ASCII service tag for the Ring-3 USB Ethernet packet bridge (NET.USB). |
-| `ServiceTagFsRoot` | `ulong` | 8-byte little-endian ASCII service tag for the root BasaltFS v2 service (FS.ROOT). |
+| `ServiceTagFsRoot` | `ulong` | 8-byte little-endian ASCII service tag for the root BasaltFS service (FS.ROOT). |
 | `SessionRingMagic` | `ulong` | Magic signature validating an initialized 4 KB SPSC session ring VMO. |
 | `RingSlotMask` | `uint` | Ring slot mask for 16-entry power-of-two request and response rings. |
 | `ReqSlotsOffset` | `ulong` | Byte offset to the 16-slot 64-byte request ring inside a 4 KB session ring VMO. |
@@ -86,50 +84,58 @@ Shared zero-copy IPC session ring layouts, service tags, RPC opcodes, and capabi
 | `BlkOpReadDiskRaw` | `uint` | Admin provisioning block opcode reading raw physical disk sectors into a registered client DMA buffer. |
 | `BlkOpWriteDiskProvision` | `uint` | Admin provisioning block opcode writing raw physical sectors strictly outside pre-existing foreign GPT partitions. |
 | `BlkOpFlushDiskRaw` | `uint` | Admin provisioning block opcode flushing raw physical disk caches after provisioning writes. |
-| `BlkOpRebindBasaltPartition` | `uint` | Admin provisioning block opcode rescanning the disk GPT to bind a newly created BasaltFS v2 partition extent. |
+| `BlkOpRebindBasaltPartition` | `uint` | Admin provisioning block opcode rescanning the disk GPT to bind a newly created BasaltFS partition extent. |
+| `BlkOpAuthorizeErase` | `uint` | Admin provisioning block opcode explicitly authorizing whole-disk erase when Arg0 matches EraseDiskConfirmMagic and Arg1 matches total sectors. |
+| `EraseDiskConfirmMagic` | `ulong` | Guard magic required in Arg0 of BlkOpAuthorizeErase to unlock partition table writes on non-blank non-GPT disks. |
+| `DiskLayoutUnreadable` | `uint` | Driver layout classification indicating a read failure or unsupported logical sector size. |
+| `DiskLayoutBlank` | `uint` | Driver layout classification indicating both the first 1 MB and last 1 MB are entirely zero. |
+| `DiskLayoutGpt` | `uint` | Driver layout classification indicating a valid protective MBR and verified GPT with safe trailing metadata. |
+| `DiskLayoutMbr` | `uint` | Driver layout classification indicating an MBR partition table without a protective 0xEE entry. |
+| `DiskLayoutGptBad` | `uint` | Driver layout classification indicating a damaged, unsupported, or unsafe GPT layout. |
+| `DiskLayoutData` | `uint` | Driver layout classification indicating non-zero unpartitioned data or whole-disk filesystem contents. |
 | `BlkOpInjectCrashForTest` | `uint` | Controlled fault-injection opcode triggering deterministic driver crash for supervised respawn verification. |
 | `CrashInjectMagic` | `ulong` | Guard magic required in Arg0 of BlkOpInjectCrashForTest to authorize controlled crash injection. |
 | `EspPartitionGuidLow` | `ulong` | Low 64 bits of the standard UEFI EFI System Partition GPT type GUID. |
 | `EspPartitionGuidHigh` | `ulong` | High 64 bits of the standard UEFI EFI System Partition GPT type GUID. |
-| `BasaltFsPartitionGuidLow` | `ulong` | Low 64 bits of the dedicated BasaltFS v2 GPT partition type GUID. |
-| `BasaltFsPartitionGuidHigh` | `ulong` | High 64 bits of the dedicated BasaltFS v2 GPT partition type GUID. |
+| `BasaltFsPartitionGuidLow` | `ulong` | Low 64 bits of the dedicated BasaltFS GPT partition type GUID. |
+| `BasaltFsPartitionGuidHigh` | `ulong` | High 64 bits of the dedicated BasaltFS GPT partition type GUID. |
 | `GptHeaderMagic` | `ulong` | Standard 8-byte UEFI GPT header signature ("EFI PART"). |
-| `QemuNvmeSerialMagic` | `ulong` | Deterministic QEMU verification NVMe serial prefix ("deadbeef"). |
-| `BasaltFsSuperblockMagic` | `ulong` | BasaltFS v2 committed superblock magic identifying a dedicated Basalt volume on LBA 0 or LBA 8. |
+| `BasaltFsSuperblockMagic` | `ulong` | BasaltFS committed superblock magic identifying a dedicated Basalt volume on block 0 or block 1. |
 | `RamDiskBytes` | `ulong` | Byte size of the persistent supervisor-owned RAM-disk fallback VMO (64 MB). |
 | `RamDiskSerialMagic` | `ulong` | Default 8-byte ASCII serial identifier reported when NVME.EXE runs on the RAM-disk fallback ("BRAMDISK"). |
-| `FsOpStatVolume` | `uint` | BasaltFS v2 opcode querying volume block counts, live inode count, and committed superblock generation. |
-| `FsOpMkdir` | `uint` | BasaltFS v2 opcode creating a subdirectory under a parent directory inode. |
-| `FsOpWriteFile` | `uint` | BasaltFS v2 opcode creating or overwriting a file from a caller-transferred read-only VMO grant. |
-| `FsOpReadFileRoVmo` | `uint` | BasaltFS v2 opcode opening a file and returning a zero-copy attenuated read-only page-cache VMO grant. |
-| `FsOpListDir` | `uint` | BasaltFS v2 opcode listing typed 96-byte directory entry records into a caller-transferred output VMO grant. |
-| `FsOpRemountFromDisk` | `uint` | BasaltFS v2 opcode dropping cached page VMOs and remounting volume metadata from block storage. |
-| `FsOpUnlink` | `uint` | BasaltFS v2 opcode deleting a regular file under a parent directory inode and freeing its disk blocks. |
-| `FsOpRmdir` | `uint` | BasaltFS v2 opcode deleting an empty directory under a parent directory inode. |
-| `FsOpRename` | `uint` | BasaltFS v2 opcode atomically renaming or moving a file or directory inode to a new parent and name. |
-| `FsOpFormatVolume` | `uint` | BasaltFS v2 opcode formatting a fresh BasaltFS v2 volume on the active block backend when authorized with FormatConfirmMagic. |
-| `FsOpQueryBackend` | `uint` | BasaltFS v2 opcode querying the active block backend service tag, capacity, used blocks, and hardware serial word. |
+| `HeldVolumeSerialMagic` | `ulong` | 8-byte ASCII serial identifier reported by FS.EXE when an unrecognized physical BasaltFS volume was left untouched and temporary memory storage is active ("HELDDISK"). |
+| `FsOpStatVolume` | `uint` | BasaltFS opcode querying volume block counts, live inode count, and committed superblock generation. |
+| `FsOpMkdir` | `uint` | BasaltFS opcode creating a subdirectory under a parent directory inode. |
+| `FsOpWriteFile` | `uint` | BasaltFS opcode creating or overwriting a file from a caller-transferred read-only VMO grant. |
+| `FsOpReadFileRoVmo` | `uint` | BasaltFS opcode opening a file and returning a zero-copy attenuated read-only page-cache VMO grant. |
+| `FsOpListDir` | `uint` | BasaltFS opcode listing typed 96-byte directory entry records into a caller-transferred output VMO grant. |
+| `FsOpRemountFromDisk` | `uint` | BasaltFS opcode dropping cached page VMOs and remounting volume metadata from block storage. |
+| `FsOpUnlink` | `uint` | BasaltFS opcode deleting a regular file under a parent directory inode and freeing its disk blocks. |
+| `FsOpRmdir` | `uint` | BasaltFS opcode deleting an empty directory under a parent directory inode. |
+| `FsOpRename` | `uint` | BasaltFS opcode atomically renaming or moving a file or directory inode to a new parent and name. |
+| `FsOpFormatVolume` | `uint` | BasaltFS opcode formatting a fresh BasaltFS volume on the active block backend when authorized with FormatConfirmMagic. |
+| `FsOpQueryBackend` | `uint` | BasaltFS opcode querying the active block backend service tag, capacity, used blocks, and hardware serial word. |
 | `FormatConfirmMagic` | `ulong` | Confirmation guard magic required in Arg0 of FsOpFormatVolume ("FORMATOK"). |
-| `FsOpOpenScopedSession` | `uint` | BasaltFS v2 opcode minting a subtree-locked attenuated client session over transferred (serverEp, serverRingGrant). |
-| `FsOpLookupPath` | `uint` | BasaltFS v2 opcode resolving a relative or absolute UTF-8 path against a base directory inode inside FS.EXE. |
-| `FsOpStatEntry` | `uint` | BasaltFS v2 opcode querying inode kind, byte length, content hash, and parent inode identifier. |
-| `FsOpListDirUtf8` | `uint` | BasaltFS v2 opcode listing variable-length 8-byte-aligned UTF-8 directory entries with pagination cursor into an output VMO. |
-| `FsOpOpenWriteStream` | `uint` | BasaltFS v2 opcode opening a chunked multi-GB write stream under a parent directory for a leaf UTF-8 filename. |
-| `FsOpWriteStreamChunk` | `uint` | BasaltFS v2 opcode appending up to 4 MB of chunk bytes from a caller VMO grant to an active write stream. |
-| `FsOpCommitWriteStream` | `uint` | BasaltFS v2 opcode atomically committing a write stream to its directory entry and persisting A/B CoW metadata. |
-| `FsOpReadRange` | `uint` | BasaltFS v2 opcode reading up to 4 MB from an arbitrary byte offset of a regular file into a caller writable VMO grant. |
-| `FsOpSyncVolume` | `uint` | BasaltFS v2 opcode flushing any pending deferred-sync Copy-on-Write transaction atomically to disk. |
-| `FsOpSetAllocGroupHint` | `uint` | Admin-only BasaltFS v2 opcode setting the allocation group rover hint and returning the mounted allocation group count. |
-| `FsOpQueryTimestamps` | `uint` | BasaltFS v2 opcode querying 40-bit createdUtcSec and modifiedUtcSec timestamps for an inode inside the caller subtree. |
-| `FsOpSetUtcClock` | `uint` | Admin-only BasaltFS v2 opcode updating the resident FS.EXE UTC wall clock anchor after an SNTP network sync. |
-| `FsOpMountVolume` | `uint` | Admin-only FS.ROOT opcode mounting a secondary BasaltFS v2, read-only FAT32, or external KindFsDriver volume at `/volumes/<label>`. |
+| `FsOpOpenScopedSession` | `uint` | BasaltFS opcode minting a subtree-locked attenuated client session over transferred (serverEp, serverRingGrant). |
+| `FsOpLookupPath` | `uint` | BasaltFS opcode resolving a relative or absolute UTF-8 path against a base directory inode inside FS.EXE. |
+| `FsOpStatEntry` | `uint` | BasaltFS opcode querying inode kind, byte length, content hash, and parent inode identifier. |
+| `FsOpListDirUtf8` | `uint` | BasaltFS opcode listing variable-length 8-byte-aligned UTF-8 directory entries with pagination cursor into an output VMO. |
+| `FsOpOpenWriteStream` | `uint` | BasaltFS opcode opening a chunked multi-GB write stream under a parent directory for a leaf UTF-8 filename. |
+| `FsOpWriteStreamChunk` | `uint` | BasaltFS opcode appending up to 4 MB of chunk bytes from a caller VMO grant to an active write stream. |
+| `FsOpCommitWriteStream` | `uint` | BasaltFS opcode atomically committing a write stream to its directory entry and persisting A/B CoW metadata. |
+| `FsOpReadRange` | `uint` | BasaltFS opcode reading up to 4 MB from an arbitrary byte offset of a regular file into a caller writable VMO grant. |
+| `FsOpSyncVolume` | `uint` | BasaltFS opcode flushing any pending deferred-sync Copy-on-Write transaction atomically to disk. |
+| `FsOpSetAllocGroupHint` | `uint` | Admin-only BasaltFS opcode setting the allocation group rover hint and returning the mounted allocation group count. |
+| `FsOpQueryTimestamps` | `uint` | BasaltFS opcode querying 40-bit createdUtcSec and modifiedUtcSec timestamps for an inode inside the caller subtree. |
+| `FsOpSetUtcClock` | `uint` | Admin-only BasaltFS opcode updating the resident FS.EXE UTC wall clock anchor after an SNTP network sync. |
+| `FsOpMountVolume` | `uint` | Admin-only FS.ROOT opcode mounting a secondary BasaltFS, read-only FAT32, or external KindFsDriver volume at `/volumes/<label>`. |
 | `FsOpUnmountVolume` | `uint` | Admin-only FS.ROOT opcode flushing and unmounting a previously mounted volume at `/volumes/<label>`. |
 | `FsOpListMounts` | `uint` | FS.ROOT opcode enumerating active mounted volumes under `/volumes/<label>` into a caller-transferred output VMO grant. |
-| `FsOpAbortWriteStream` | `uint` | BasaltFS v2 opcode aborting an uncommitted chunked write stream and reclaiming its deferred extents. |
+| `FsOpAbortWriteStream` | `uint` | BasaltFS opcode aborting an uncommitted chunked write stream and reclaiming its deferred extents. |
 | `FsFlagMountReadOnly` | `uint` | Request flag requesting a read-only mount on `FsOpMountVolume`. |
 | `FsFlagMountRamVmo` | `uint` | Request flag indicating `FsOpMountVolume` carries a caller-transferred RAM block device VMO. |
 | `MountFsKindAuto` | `uint` | Mount filesystem kind selector requesting automatic superblock/BPB probing. |
-| `MountFsKindBasaltFs` | `uint` | Mount filesystem kind selector for a secondary `BasaltFS v2` volume. |
+| `MountFsKindBasaltFs` | `uint` | Mount filesystem kind selector for a secondary `BasaltFS` volume. |
 | `MountFsKindFat32` | `uint` | Mount filesystem kind selector for a read-only `FAT32` volume. |
 | `MountFsKindExternal` | `uint` | Mount filesystem kind selector for an external Ring-3 `KindFsDriver` session endpoint. |
 | `MountedInodeBit` | `uint` | Bit 30 set on synthetic inode identifiers routed to a secondary mounted volume slot under `/volumes/<label>`. |
@@ -142,7 +148,7 @@ Shared zero-copy IPC session ring layouts, service tags, RPC opcodes, and capabi
 | `FsFlagReplaceExisting` | `uint` | Request flag permitting atomic regular-file replacement during FsOpRename when destination is an existing regular file. |
 | `RingPathOffset` | `ulong` | Byte offset inside each 4 KB SPSC session ring VMO reserved for zero-extra-VMO UTF-8 path arguments (+0x840..+0xFFF). |
 | `RingPathMaxBytes` | `uint` | Maximum byte length of a UTF-8 path stored inside the upper region of a 4 KB session ring VMO. |
-| `MaxUtf8NameBytes` | `uint` | Maximum byte length of one validated UTF-8 filename component in BasaltFS v2. |
+| `MaxUtf8NameBytes` | `uint` | Maximum byte length of one validated UTF-8 filename component in BasaltFS. |
 | `FsSessionRightRead` | `uint` | Scoped FS session right permitting read, lookup, stat, and directory listing inside the session subtree. |
 | `FsSessionRightWrite` | `uint` | Scoped FS session right permitting file creation, mutation, rename, unlink, and mkdir inside the session subtree. |
 | `FsSessionRightAdmin` | `uint` | Scoped FS session right permitting volume format, remount, protected system writes, and admin fault-injection gates. |
@@ -573,14 +579,14 @@ Copies a UTF-8 path from mapped Ring-3 memory into the upper path area of a 4 KB
 public static bool IsValidUtf8Name(ulong vaddr, uint byteLen)
 ```
 
-Validates one BasaltFS v2 UTF-8 filename component (1..255 bytes, no NUL, no '/', not '.' or '..', and strictly well-formed UTF-8).
+Validates one BasaltFS UTF-8 filename component (1..255 bytes, no NUL, no '/', not '.' or '..', and strictly well-formed UTF-8).
 
 | Parameter | Description |
 | --- | --- |
 | `vaddr` | Mapped readable virtual base address of the filename bytes. |
 | `byteLen` | Exact byte length of the filename component. |
 
-**Returns** True when the byte sequence is a legal BasaltFS v2 component name.
+**Returns** True when the byte sequence is a legal BasaltFS component name.
 
 ### WriteInlineName16
 

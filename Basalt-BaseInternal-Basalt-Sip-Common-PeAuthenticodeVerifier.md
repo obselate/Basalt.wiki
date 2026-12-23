@@ -57,7 +57,7 @@ Verifies a mapped PE32+ executable's Microsoft Authenticode SHA-256 digest and R
 | `_sigBytes` | `byte[]` | Static 256-byte signature byte staging buffer. |
 | `_spcHash` | `byte[]` | Static 32-byte SHA-256 digest of SpcIndirectDataContent value octets. |
 
-[CompareLimbs](#comparelimbs) / [ComputeAuthenticodeSha256](#computeauthenticodesha256) / [ComputeMontInv32](#computemontinv32) / [ComputeMontR2](#computemontr2) / [CopyLimbs](#copylimbs) / [LoadBigEndianToLimbs](#loadbigendiantolimbs) / [MatchesOidMessageDigest](#matchesoidmessagedigest) / [MatchesOidSignedData](#matchesoidsigneddata) / [MatchesOidSpcIndirectData](#matchesoidspcindirectdata) / [MontMul](#montmul) / [PopulateDbModulusBytes](#populatedbmodulusbytes) / [PopulateSha256Prefix](#populatesha256prefix) / [ReadDerTlv](#readdertlv) / [StoreLimbsToBigEndian](#storelimbstobigendian) / [VerifyAuthenticatedAttributes](#verifyauthenticatedattributes) / [VerifyPkcs7SignedData](#verifypkcs7signeddata) / [VerifyRsa2048Pkcs1Sha256](#verifyrsa2048pkcs1sha256) / [VerifySpcIndirectData](#verifyspcindirectdata) / [WriteMod16](#writemod16)
+[CompareLimbs](#comparelimbs) / [ComputeAuthenticodeSha256](#computeauthenticodesha256) / [ComputeMontInv32](#computemontinv32) / [ComputeMontR2](#computemontr2) / [CopyLimbs](#copylimbs) / [LoadBigEndianToLimbs](#loadbigendiantolimbs) / [MatchesOidMessageDigest](#matchesoidmessagedigest) / [MatchesOidSignedData](#matchesoidsigneddata) / [MatchesOidSpcIndirectData](#matchesoidspcindirectdata) / [MontMul](#montmul) / [PopulateSha256Prefix](#populatesha256prefix) / [ReadDerTlv](#readdertlv) / [StoreLimbsToBigEndian](#storelimbstobigendian) / [VerifyAuthenticatedAttributes](#verifyauthenticatedattributes) / [VerifyPkcs7SignedData](#verifypkcs7signeddata) / [VerifyRsa2048Pkcs1Sha256](#verifyrsa2048pkcs1sha256) / [VerifySpcIndirectData](#verifyspcindirectdata)
 
 ### CompareLimbs
 
@@ -210,14 +210,6 @@ Computes CIOS Montgomery multiplication `dst = (a * b * R^(-1)) mod N` on 64-lim
 | `b` | Second 64-limb Montgomery-domain operand. |
 | `dst` | Output 64-limb result buffer. |
 
-### PopulateDbModulusBytes
-
-```csharp
-private static void PopulateDbModulusBytes()
-```
-
-Populates the 256-byte big-endian RSA-2048 modulus N pinned to Basalt OS Release DB 2026.
-
 ### PopulateSha256Prefix
 
 ```csharp
@@ -332,17 +324,3 @@ Parses EncapsulatedContentInfo (SPC_INDIRECT_DATA_CONTENT), checks embedded SHA-
 | `end` | Exclusive end offset. |
 
 **Returns** True when the embedded Authenticode digest matches &lt;see cref="_peDigest"/&gt;.
-
-### WriteMod16
-
-```csharp
-private static void WriteMod16(int off, ulong hi, ulong lo)
-```
-
-Writes 16 big-endian bytes into &lt;see cref="_dbModBytes"/&gt; starting at &lt;paramref name="off"/&gt;.
-
-| Parameter | Description |
-| --- | --- |
-| `off` | Starting byte index (0..240, multiple of 16). |
-| `hi` | First 8 big-endian bytes packed as a 64-bit word. |
-| `lo` | Next 8 big-endian bytes packed as a 64-bit word. |

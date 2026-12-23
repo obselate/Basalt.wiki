@@ -14,6 +14,7 @@
 | [`ScratchVaddr`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ShellContext#public-members) | Field | `Basalt.Sip.Shell.ShellContext` | Basalt.ConsoleCore |
 | [`SecondaryBarPhysicalBase`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-PcieDevice#public-members) | Property | `Basalt.Sdk.Driver.PcieDevice` | Basalt.Sdk |
 | [`SectionScratchBase`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-Ring3PeChildLauncher#public-members) | Field | `Basalt.Sip.Supervisor.Ring3PeChildLauncher` | Basalt.Sip.Supervisor |
+| [`SectorSizeOk`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-DiskProvisionGuard#public-members) | Field | `Basalt.Sip.Common.DiskProvisionGuard` | Basalt.BaseInternal |
 | [`SeedDefaultVolumeIfEmpty()`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandExecutor#seeddefaultvolumeifempty) | Method | `Basalt.Sip.Shell.CommandExecutor` | Basalt.ConsoleCore |
 | [`SeedFromPlatformExt(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-HardwareCsprng#seedfromplatformext) | Method | `Basalt.Sip.Common.HardwareCsprng` | Basalt.Sdk |
 | [`SelectSourceIpv6(ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-IpStackState#selectsourceipv6) | Method | `Basalt.Sip.Network.IpStackState` | Basalt.Sip.Network |
@@ -31,8 +32,6 @@
 | [`SerialWord`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbMassStorage#public-members) | Field | `Basalt.Sip.UsbInput.UsbMassStorage` | Basalt.Sip.UsbInput |
 | [`ServiceBus`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus) | Type | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
 | [`ServiceOnline`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltPackageSummary#public-members) | Field | `Basalt.Sdk.BasaltPackageSummary` | Basalt.Sdk |
-| [`ServiceRecordObject`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ServiceRecordObject) | Type | `Basalt.Sip.Shell.ServiceRecordObject` | Basalt.ConsoleCore |
-| [`ServiceRecordObject(ulong, ulong, uint, uint, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ServiceRecordObject#constructor) | Constructor | `Basalt.Sip.Shell.ServiceRecordObject` | Basalt.ConsoleCore |
 | [`ServiceRequest`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-ServiceRequest) | Type | `Basalt.Sdk.ServiceRequest` | Basalt.Sdk |
 | [`ServiceRequest(int, ulong, ulong, uint, uint, ulong, ulong, ulong, ulong, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-ServiceRequest#constructor) | Constructor | `Basalt.Sdk.ServiceRequest` | Basalt.Sdk |
 | [`ServiceRequest(int, ulong, ulong, uint, uint, ulong, ulong, ulong, ulong, ulong, ulong, ulong, PackageCapability, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-ServiceRequest#constructor-2) | Constructor | `Basalt.Sdk.ServiceRequest` | Basalt.Sdk |
@@ -40,21 +39,16 @@
 | [`ServiceTag`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltPackageSummary#public-members) | Field | `Basalt.Sdk.BasaltPackageSummary` | Basalt.Sdk |
 | [`ServiceTag`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltServiceEntry#public-members) | Field | `Basalt.Sdk.BasaltServiceEntry` | Basalt.Sdk |
 | [`ServiceTag`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgParsedManifest#public-members) | Field | `Basalt.Sip.Common.BpkgParsedManifest` | Basalt.BaseInternal |
-| [`ServiceTag`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ServiceRecordObject#public-members) | Field | `Basalt.Sip.Shell.ServiceRecordObject` | Basalt.ConsoleCore |
 | [`ServiceTagBlockAhci`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`ServiceTagBlockNvme`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`ServiceTagBlockUsb`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`ServiceTagFsRoot`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
-| [`ServiceTagGpuVk`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
 | [`ServiceTagHidIn`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-InputNetworkProtocol#public-members) | Field | `Basalt.Sip.Common.InputNetworkProtocol` | Basalt.Sdk |
 | [`ServiceTagNetIp`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-InputNetworkProtocol#public-members) | Field | `Basalt.Sip.Common.InputNetworkProtocol` | Basalt.Sdk |
 | [`ServiceTagNetUsb`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`ServiceTags`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-ServiceTags) | Type | `Basalt.Sdk.Abi.ServiceTags` | Basalt.Sdk.Abi |
 | [`ServiceTagSupDir`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
-| [`ServiceTagSvcKv`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#public-members) | Field | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |
 | [`ServiceTagSvcWifi`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-InputNetworkProtocol#public-members) | Field | `Basalt.Sip.Common.InputNetworkProtocol` | Basalt.Sdk |
-| [`ServiceTagUiComp`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`ServiceTagUiShell`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
 | [`Session`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltFs#public-members) | Property | `Basalt.Sdk.BasaltFs` | Basalt.Sdk |
 | [`Session`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltNet#public-members) | Property | `Basalt.Sdk.BasaltNet` | Basalt.Sdk |
 | [`SessionRingMagic`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
@@ -106,27 +100,8 @@
 | [`ShakeInit(int)`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-Shake256AndCrypto#shakeinit) | Method | `Basalt.Sip.Common.Shake256AndCrypto` | Basalt.BaseInternal |
 | [`ShakeSqueeze(byte[], int, int)`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-Shake256AndCrypto#shakesqueeze) | Method | `Basalt.Sip.Common.Shake256AndCrypto` | Basalt.BaseInternal |
 | [`ShakeSqueezeByte()`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-Shake256AndCrypto#shakesqueezebyte) | Method | `Basalt.Sip.Common.Shake256AndCrypto` | Basalt.BaseInternal |
-| [`ShellActionAttentionChanged`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`ShellActionFullscreenRecovery`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`ShellActionRevealOpenEdge`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`ShellActionSwitcherCancel`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`ShellActionSwitcherCommit`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`ShellActionSwitcherOpen`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`ShellActionSwitcherPinJump`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`ShellActionSwitcherStep`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`ShellActionToggleStart`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`ShellActionWindowListChanged`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`ShellActionWorkspaceChanged`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`ShellActionWorkspaceOverview`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
 | [`ShellContext`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ShellContext) | Type | `Basalt.Sip.Shell.ShellContext` | Basalt.ConsoleCore |
 | [`ShellContext(ulong, ulong, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ShellContext#constructor) | Constructor | `Basalt.Sip.Shell.ShellContext` | Basalt.ConsoleCore |
-| [`ShellObject`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ShellObject) | Type | `Basalt.Sip.Shell.ShellObject` | Basalt.ConsoleCore |
-| [`ShellObject(uint)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ShellObject#constructor) | Constructor | `Basalt.Sip.Shell.ShellObject` | Basalt.ConsoleCore |
-| [`ShellOpQueryStatus`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`ShellOpSetTheme`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`ShellOpToggleWindow`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`ShellOpVerifyDesktopV1`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`ShellPipeline`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ShellPipeline) | Type | `Basalt.Sip.Shell.ShellPipeline` | Basalt.ConsoleCore |
 | [`ShellServiceConnector`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ShellServiceConnector) | Type | `Basalt.Sip.Shell.ShellServiceConnector` | Basalt.ConsoleCore |
 | [`Shutdown()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#shutdown) | Method | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
 | [`Shutdown()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-Fat32MountedVolume#shutdown) | Method | `Basalt.Sip.Fs.Fat32MountedVolume` | Basalt.Sip.Fs |
@@ -146,7 +121,6 @@
 | [`ShutdownAll()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-DetachedAppHost#shutdownall) | Method | `Basalt.Sip.Supervisor.DetachedAppHost` | Basalt.Sip.Supervisor |
 | [`ShutdownAll()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-PackageServiceHost#shutdownall) | Method | `Basalt.Sip.Supervisor.PackageServiceHost` | Basalt.Sip.Supervisor |
 | [`ShutdownAllServices()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#shutdownallservices) | Method | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
-| [`ShutdownGraphicsStack()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#shutdowngraphicsstack) | Method | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
 | [`ShutdownIoStack()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-IoServiceHost#shutdowniostack) | Method | `Basalt.Sip.Supervisor.IoServiceHost` | Basalt.Sip.Supervisor |
 | [`SigEntryIdx`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgParsedManifest#public-members) | Field | `Basalt.Sip.Common.BpkgParsedManifest` | Basalt.BaseInternal |
 | [`SigFileOffset`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgParsedManifest#public-members) | Field | `Basalt.Sip.Common.BpkgParsedManifest` | Basalt.BaseInternal |
@@ -202,7 +176,6 @@
 | [`SourceCpuRdSeed`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-HardwareCsprng#public-members) | Field | `Basalt.Sip.Common.HardwareCsprng` | Basalt.Sdk |
 | [`SourceCpuRng`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-HardwareCsprng#public-members) | Field | `Basalt.Sip.Common.HardwareCsprng` | Basalt.Sdk |
 | [`SourceFlags`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-UtcWallClock#public-members) | Field | `Basalt.Sip.Common.UtcWallClock` | Basalt.Sdk |
-| [`SourceInodeId`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-VmoCapabilityObject#public-members) | Field | `Basalt.Sip.Shell.VmoCapabilityObject` | Basalt.ConsoleCore |
 | [`SourceSntpSync`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-UtcWallClock#public-members) | Field | `Basalt.Sip.Common.UtcWallClock` | Basalt.Sdk |
 | [`SourceUefiRng`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-HardwareCsprng#public-members) | Field | `Basalt.Sip.Common.HardwareCsprng` | Basalt.Sdk |
 | [`SourceUefiRtc`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-UtcWallClock#public-members) | Field | `Basalt.Sip.Common.UtcWallClock` | Basalt.Sdk |
@@ -216,8 +189,7 @@
 | [`StandardEntryCount`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-Internal-Runtime-DispatchMap#public-members) | Field | `Internal.Runtime.DispatchMap` | Basalt.ZeroCore |
 | [`StandardStaticEntryCount`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-Internal-Runtime-DispatchMap#public-members) | Field | `Internal.Runtime.DispatchMap` | Basalt.ZeroCore |
 | [`StartAhciStack(ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-AhciServiceHost#startahcistack) | Method | `Basalt.Sip.Supervisor.AhciServiceHost` | Basalt.Sip.Supervisor |
-| [`StartGraphicsStack(ulong, ulong, ulong, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#startgraphicsstack) | Method | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`StartInteractiveDesktopServices(ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#startinteractivedesktopservices) | Method | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
+| [`StartInteractiveDesktopServices(ulong, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#startinteractivedesktopservices) | Method | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
 | [`StartIoStack(ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-IoServiceHost#startiostack) | Method | `Basalt.Sip.Supervisor.IoServiceHost` | Basalt.Sip.Supervisor |
 | [`StartStagingPage`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-MetadataBlockCache#public-members) | Field | `Basalt.Sip.Fs.MetadataBlockCache` | Basalt.Sip.Fs |
 | [`Stat(uint, out BasaltFsStat)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltFs#stat) | Method | `Basalt.Sdk.BasaltFs` | Basalt.Sdk |
@@ -257,13 +229,11 @@
 | [`SubmitBulkOnController(int, uint, uint, bool, ulong, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbInputProgram#submitbulkoncontroller) | Method | `Basalt.Sip.UsbInput.UsbInputProgram` | Basalt.Sip.UsbInput |
 | [`SubmitBulkTransfer(uint, uint, bool, ulong, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-XhciController#submitbulktransfer) | Method | `Basalt.Sip.UsbInput.XhciController` | Basalt.Sip.UsbInput |
 | [`SubmitDmaExt(ulong, ulong, uint, ulong, ulong, bool, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-AhciDriver-AhciController#submitdmaext) | Method | `Basalt.Sip.AhciDriver.AhciController` | Basalt.Sip.AhciDriver |
-| [`SubmitFlagSkipHash`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
 | [`SubmitFlushExt(ulong, ulong, uint, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-AhciDriver-AhciController#submitflushext) | Method | `Basalt.Sip.AhciDriver.AhciController` | Basalt.Sip.AhciDriver |
 | [`SubmitNetTxOnController(int, uint, uint, ulong, uint, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbInputProgram#submitnettxoncontroller) | Method | `Basalt.Sip.UsbInput.UsbInputProgram` | Basalt.Sip.UsbInput |
 | [`SubmitNetTxTransfer(uint, uint, ulong, uint, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-XhciController#submitnettxtransfer) | Method | `Basalt.Sip.UsbInput.XhciController` | Basalt.Sip.UsbInput |
 | [`SubnetMask`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-IpStackState#public-members) | Field | `Basalt.Sip.Network.IpStackState` | Basalt.Sip.Network |
 | [`SuggestSuffix(byte[], int, byte[], int)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandCompleter#suggestsuffix) | Method | `Basalt.Sip.Shell.CommandCompleter` | Basalt.ConsoleCore |
-| [`SuggestSuffixWithMode(byte[], int, bool, byte[], int)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandCompleter#suggestsuffixwithmode) | Method | `Basalt.Sip.Shell.CommandCompleter` | Basalt.ConsoleCore |
 | [`SupDir`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-ServiceTags#public-members) | Field | `Basalt.Sdk.Abi.ServiceTags` | Basalt.Sdk.Abi |
 | [`SuperblockMagic`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#public-members) | Field | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
 | [`SupervisorProgram`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-SupervisorProgram) | Type | `Basalt.Sip.Supervisor.SupervisorProgram` | Basalt.Sip.Supervisor |

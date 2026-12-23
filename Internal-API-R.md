@@ -99,8 +99,6 @@
 | [`Rdx`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-PicoTrapFrame#internal-members) | Field | `Basalt.Kernel.Tasks.PicoTrapFrame` | Basalt.Kernel (x64) |
 | [`Read`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-EfiFileProtocol#internal-members) | Field | `Basalt.Kernel.Uefi.EfiFileProtocol` | Basalt.Kernel (ARM64) |
 | [`Read`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-EfiFileProtocol#internal-members) | Field | `Basalt.Kernel.Uefi.EfiFileProtocol` | Basalt.Kernel (x64) |
-| [`Read(void*, EfiSystemTable*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiBootOptionsReader#read) | Method | `Basalt.Kernel.Uefi.UefiBootOptionsReader` | Basalt.Kernel (ARM64) |
-| [`Read(void*, EfiSystemTable*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-UefiBootOptionsReader#read) | Method | `Basalt.Kernel.Uefi.UefiBootOptionsReader` | Basalt.Kernel (x64) |
 | [`ReadBytes(TaskControlBlock*, ulong, ulong, byte*, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Memory-VmoStore#readbytes) | Method | `Basalt.Kernel.Memory.VmoStore` | Basalt.Kernel (ARM64) |
 | [`ReadBytes(TaskControlBlock*, ulong, ulong, byte*, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Memory-VmoStore#readbytes) | Method | `Basalt.Kernel.Memory.VmoStore` | Basalt.Kernel (x64) |
 | [`ReadBytesById(uint, ulong, byte*, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Memory-VmoStore#readbytesbyid) | Method | `Basalt.Kernel.Memory.VmoStore` | Basalt.Kernel (ARM64) |
@@ -242,6 +240,8 @@
 | [`RenderHardwareCompatCard(uint, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Audit-DiagnosticQrCard#renderhardwarecompatcard) | Method | `Basalt.Kernel.Audit.DiagnosticQrCard` | Basalt.Kernel (x64) |
 | [`RequiredBaseSipCount`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-BootSetAuthenticator#internal-members) | Field | `Basalt.Kernel.Uefi.BootSetAuthenticator` | Basalt.Kernel (ARM64) |
 | [`RequiredBaseSipCount`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-BootSetAuthenticator#internal-members) | Field | `Basalt.Kernel.Uefi.BootSetAuthenticator` | Basalt.Kernel (x64) |
+| [`RequireStrictBootSetAuth`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-BootTrustAnchor#internal-members) | Field | `Basalt.Kernel.Uefi.BootTrustAnchor` | Basalt.Kernel (ARM64) |
+| [`RequireStrictBootSetAuth`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-BootTrustAnchor#internal-members) | Field | `Basalt.Kernel.Uefi.BootTrustAnchor` | Basalt.Kernel (x64) |
 | [`RequireWbf`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-X86-64-HardwareIommuUnitState#internal-members) | Field | `Basalt.Kernel.Arch.X86_64.HardwareIommuUnitState` | Basalt.Kernel (x64) |
 | [`ReschedPending`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Arch-CpuLocalData#internal-members) | Field | `Basalt.Kernel.Arch.CpuLocalData` | Basalt.Kernel (ARM64) |
 | [`ReschedPending`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-CpuLocalData#internal-members) | Field | `Basalt.Kernel.Arch.CpuLocalData` | Basalt.Kernel (x64) |

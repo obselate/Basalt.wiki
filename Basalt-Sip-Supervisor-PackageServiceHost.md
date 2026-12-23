@@ -4,7 +4,7 @@
 
 **Declared access** `public`
 
-Dynamic `.bpkg` v2 package installer, hybrid cofactored Ed448 + ML-DSA-87 (`BSLTSIG2`) trust-store manager, and Ring-3 service host for Supervisor.
+Dynamic `.bpkg` package installer, hybrid cofactored Ed448 + ML-DSA-87 (`BSLTSIG1`) trust-store manager, and Ring-3 service host for Supervisor.
 
 ## Public members
 
@@ -169,7 +169,7 @@ public static int HandlePkgInstall(
 )
 ```
 
-Handles `DirOpPkgInstall`, copying the caller `.bpkg` v2 VMO into a private read-only snapshot before verifying integrity, hybrid Ed448 + ML-DSA-87 trust chain, capability-diff gate, single-folder extraction, and service activation.
+Handles `DirOpPkgInstall`, copying the caller `.bpkg` VMO into a private read-only snapshot before verifying integrity, hybrid Ed448 + ML-DSA-87 trust chain, capability-diff gate, single-folder extraction, and service activation.
 
 | Parameter | Description |
 | --- | --- |
@@ -495,7 +495,7 @@ Linearly forwards a brokered client session to a running dynamic packaged servic
 public static bool TryHandleServiceFault(ulong faultingTag)
 ```
 
-Handles a Ring-0 fault notification for a dynamic packaged service by tearing it down and respawning from `/pkgs/<id>/` on BasaltFS v2.
+Handles a Ring-0 fault notification for a dynamic packaged service by tearing it down and respawning from `/pkgs/<id>/` on BasaltFS.
 
 | Parameter | Description |
 | --- | --- |
@@ -524,8 +524,8 @@ Handles a Ring-0 fault notification for a dynamic packaged service by tearing it
 | `MaxLeasedDevsPerSvc` | `int` | Maximum PCIe DeviceCap leases concurrently held by one dynamic packaged service. |
 | `PkgArchiveSrcMapBase` | `ulong` | Virtual base address for temporary one-shot read-only mapping of untrusted caller VMOs during private snapshot copying (up to 32 MB). |
 | `PkgScratchSmallBase` | `ulong` | Virtual base address for temporary small file and directory-list scratch mappings (up to 64 KB). |
-| `PkgStreamChunkBase` | `ulong` | Virtual base address for 256 KB streamed BasaltFS v2 extraction chunk VMO mappings. |
-| `StreamExtractChunkBytes` | `ulong` | Chunk byte size for streaming large extracted `.bpkg` files (&gt; 256 KB) directly into BasaltFS v2 write streams. |
+| `PkgStreamChunkBase` | `ulong` | Virtual base address for 256 KB streamed BasaltFS extraction chunk VMO mappings. |
+| `StreamExtractChunkBytes` | `ulong` | Chunk byte size for streaming large extracted `.bpkg` files (&gt; 256 KB) directly into BasaltFS write streams. |
 | `SupFsClientRingBase` | `ulong` | Virtual base address for Supervisor's dedicated 4 KB FS.ROOT client session ring. |
 | `_appRunInProgress` | `bool` | True while a foreground `KindApp` launch holds the shared `HandlePkgRunApp` scratch mappings. |
 | `_bundleManBuf` | `byte[]` | Reusable 4,096-byte buffer for reading installed `/pkgs/<id>/manifest.json` files. |
@@ -598,7 +598,7 @@ Handles a Ring-0 fault notification for a dynamic packaged service by tearing it
 | `_svcThread` | `ulong[]` | Per-dynamic-service primary thread capability handle. |
 | `_svcTrackedCount` | `ulong[]` | Per-dynamic-service count of tracked PE32+ section VMO handles. |
 
-[AppendLiteral](#appendliteral) / [AppendPool](#appendpool) / [AppendSlice](#appendslice) / [ApplyPendingPackageTransaction](#applypendingpackagetransaction) / [BuildPackageTxRecord](#buildpackagetxrecord) / [CleanupAppRunResources](#cleanupapprunresources) / [CleanupPartialDynamicResources](#cleanuppartialdynamicresources) / [CleanupStageArtifacts](#cleanupstageartifacts) / [CleanupStrayDirEntries](#cleanupstraydirentries) / [ClearDirectoryRecursive](#cleardirectoryrecursive) / [CloseFsClientSession](#closefsclientsession) / [ComputeCrc32Arr](#computecrc32arr) / [CopyFromPool](#copyfrompool) / [CopySliceToPool](#copyslicetopool) / [CopyToPool](#copytopool) / [DeriveLocalDevPublicKey](#derivelocaldevpublickey) / [DeserializeGrantIntoSlot](#deserializegrantintoslot) / [DetectHostMachine](#detecthostmachine) / [DiscoverInstalledPackagesOnFs](#discoverinstalledpackagesonfs) / [DrainFilteredDirectorySlot](#drainfiltereddirectoryslot) / [DynCtrlRingVaddr](#dynctrlringvaddr) / [DynDirRingVaddr](#dyndirringvaddr) / [EndsWithGrantExt](#endswithgrantext) / [EnsureAppDirTree](#ensureappdirtree) / [EnsureChildDir](#ensurechilddir) / [EnsureChildDirLiteral](#ensurechilddirliteral) / [EnsureSystemKeysOnFs](#ensuresystemkeysonfs) / [EnsureTrackedVmo](#ensuretrackedvmo) / [ExtractArchiveToStageDir](#extractarchivetostagedir) / [FindDynamicServiceByPkgAndComp](#finddynamicservicebypkgandcomp) / [FindDynamicServiceByPkgIdx](#finddynamicservicebypkgidx) / [FindDynamicServiceByTag](#finddynamicservicebytag) / [FindFreeDynamicServiceSlot](#findfreedynamicserviceslot) / [FindFreePackageSlot](#findfreepackageslot) / [FindInstalledPackageSlot](#findinstalledpackageslot) / [FindPackageByServiceTag](#findpackagebyservicetag) / [FsReadFileRoVmoByInode](#fsreadfilerovmobyinode) / [FsReadSmallFileByInode](#fsreadsmallfilebyinode) / [FsRenameSlice](#fsrenameslice) / [FsRmdirSlice](#fsrmdirslice) / [FsUnlinkSlice](#fsunlinkslice) / [FsWriteBytesFile](#fswritebytesfile) / [FsWriteBytesFileSlice](#fswritebytesfileslice) / [FsWriteFromMappedMem](#fswritefrommappedmem) / [FsWriteStreamedFromMappedMem](#fswritestreamedfrommappedmem) / [GrowDynamicServiceTable](#growdynamicservicetable) / [GrowI32Array](#growi32array) / [GrowPackageTable](#growpackagetable) / [GrowU32Array](#growu32array) / [GrowU64Array](#growu64array) / [GrowU8Array](#growu8array) / [HandleDynamicAcquirePciDevice](#handledynamicacquirepcidevice) / [HandleDynamicAttachNetLink](#handledynamicattachnetlink) / [HandleDynamicOpenPkgRoot](#handledynamicopenpkgroot) / [HandleDynamicQueryPciDeviceBars](#handledynamicquerypcidevicebars) / [HandleOpenPkgRootForPkgSlot](#handleopenpkgrootforpkgslot) / [HandlePkgRunAppCore](#handlepkgrunappcore) / [HasDuplicateActivePackageSlot](#hasduplicateactivepackageslot) / [IsDynamicServiceTagActive](#isdynamicservicetagactive) / [IsLegacyDeterministicDevSeed](#islegacydeterministicdevseed) / [IsPackageReferencedByActiveService](#ispackagereferencedbyactiveservice) / [IsPciClassFilterAllowedByCaps](#ispciclassfilterallowedbycaps) / [IsRootDevCapLeasedToDynamic](#isrootdevcapleasedtodynamic) / [IsRootDevCapLeasedToSlot](#isrootdevcapleasedtoslot) / [IsServiceConnectAllowedByCaps](#isserviceconnectallowedbycaps) / [LoadInstalledBundleManifest](#loadinstalledbundlemanifest) / [LookupBundleComponentEntryInode](#lookupbundlecomponententryinode) / [LookupChildLiteral](#lookupchildliteral) / [LookupChildSlice](#lookupchildslice) / [LookupInstalledEntryInode](#lookupinstalledentryinode) / [LookupPathLiteral](#lookuppathliteral) / [LookupPathSlice](#lookuppathslice) / [LookupPathSliceDetailed](#lookuppathslicedetailed) / [NextFsReqId](#nextfsreqid) / [OpenSupervisorFsClientSession](#opensupervisorfsclientsession) / [ReadPublisherKeyOnFs](#readpublisherkeyonfs) / [ReadTier1StampOnFs](#readtier1stamponfs) / [ReadU16LeArr](#readu16learr) / [ReadU32LeArr](#readu32learr) / [RecoverPendingPackageTransactionOnFs](#recoverpendingpackagetransactiononfs) / [RemovePackageFilesOnFs](#removepackagefilesonfs) / [ResolveHostEntryIndex](#resolvehostentryindex) / [SerializeGrantFromParsed](#serializegrantfromparsed) / [SerializeGrantFromSlot](#serializegrantfromslot) / [SnapshotCallerVmoToPrivate](#snapshotcallervmotoprivate) / [StartBundleComponentForPkg](#startbundlecomponentforpkg) / [StartBundleComponentFromParsed](#startbundlecomponentfromparsed) / [StartDynamicServiceForPkg](#startdynamicserviceforpkg) / [StartDynamicServiceWithParams](#startdynamicservicewithparams) / [StartDynamicServicesForPkg](#startdynamicservicesforpkg) / [StopAllDynamicServicesForPkg](#stopalldynamicservicesforpkg) / [StopDynamicServiceSlot](#stopdynamicserviceslot) / [StoreParsedManifestInSlot](#storeparsedmanifestinslot) / [SyncFsVolume](#syncfsvolume) / [TryLoadVerifiedGrantAtBoot](#tryloadverifiedgrantatboot) / [ValidateBundleComponentEntries](#validatebundlecomponententries) / [ValidateEntryPeHeader](#validateentrypeheader) / [VerifyAndInstallMappedArchive](#verifyandinstallmappedarchive) / [VerifyInstalledPackageSignatureOnFs](#verifyinstalledpackagesignatureonfs) / [VerifyRequiresInstalled](#verifyrequiresinstalled) / [WriteGrantRecordOnFs](#writegrantrecordonfs) / [WriteMemFromPool](#writememfrompool) / [WritePkgTxJournal](#writepkgtxjournal) / [WritePublisherKeyOnFs](#writepublisherkeyonfs) / [WriteTier1StampOnFs](#writetier1stamponfs) / [WriteU16LeArr](#writeu16learr) / [WriteU32LeArr](#writeu32learr)
+[AppendLiteral](#appendliteral) / [AppendPool](#appendpool) / [AppendSlice](#appendslice) / [ApplyPendingPackageTransaction](#applypendingpackagetransaction) / [BuildPackageTxRecord](#buildpackagetxrecord) / [CleanupAppRunResources](#cleanupapprunresources) / [CleanupPartialDynamicResources](#cleanuppartialdynamicresources) / [CleanupStageArtifacts](#cleanupstageartifacts) / [CleanupStrayDirEntries](#cleanupstraydirentries) / [ClearDirectoryRecursive](#cleardirectoryrecursive) / [CloseFsClientSession](#closefsclientsession) / [ComputeCrc32Arr](#computecrc32arr) / [CopyFromPool](#copyfrompool) / [CopySliceToPool](#copyslicetopool) / [CopyToPool](#copytopool) / [DeriveLocalDevPublicKey](#derivelocaldevpublickey) / [DeserializeGrantIntoSlot](#deserializegrantintoslot) / [DetectHostMachine](#detecthostmachine) / [DiscoverInstalledPackagesOnFs](#discoverinstalledpackagesonfs) / [DrainFilteredDirectorySlot](#drainfiltereddirectoryslot) / [DynCtrlRingVaddr](#dynctrlringvaddr) / [DynDirRingVaddr](#dyndirringvaddr) / [EndsWithGrantExt](#endswithgrantext) / [EnsureAppDirTree](#ensureappdirtree) / [EnsureChildDir](#ensurechilddir) / [EnsureChildDirLiteral](#ensurechilddirliteral) / [EnsureSystemKeysOnFs](#ensuresystemkeysonfs) / [EnsureTrackedVmo](#ensuretrackedvmo) / [EqualsIdLiteral](#equalsidliteral) / [ExtractArchiveToStageDir](#extractarchivetostagedir) / [FindDynamicServiceByPkgAndComp](#finddynamicservicebypkgandcomp) / [FindDynamicServiceByPkgIdx](#finddynamicservicebypkgidx) / [FindDynamicServiceByTag](#finddynamicservicebytag) / [FindFreeDynamicServiceSlot](#findfreedynamicserviceslot) / [FindFreePackageSlot](#findfreepackageslot) / [FindInstalledPackageSlot](#findinstalledpackageslot) / [FindPackageByServiceTag](#findpackagebyservicetag) / [FsReadFileRoVmoByInode](#fsreadfilerovmobyinode) / [FsReadSmallFileByInode](#fsreadsmallfilebyinode) / [FsRenameSlice](#fsrenameslice) / [FsRmdirSlice](#fsrmdirslice) / [FsUnlinkSlice](#fsunlinkslice) / [FsWriteBytesFile](#fswritebytesfile) / [FsWriteBytesFileSlice](#fswritebytesfileslice) / [FsWriteFromMappedMem](#fswritefrommappedmem) / [FsWriteStreamedFromMappedMem](#fswritestreamedfrommappedmem) / [GrowDynamicServiceTable](#growdynamicservicetable) / [GrowI32Array](#growi32array) / [GrowPackageTable](#growpackagetable) / [GrowU32Array](#growu32array) / [GrowU64Array](#growu64array) / [GrowU8Array](#growu8array) / [HandleDynamicAcquirePciDevice](#handledynamicacquirepcidevice) / [HandleDynamicAttachNetLink](#handledynamicattachnetlink) / [HandleDynamicOpenPkgRoot](#handledynamicopenpkgroot) / [HandleDynamicQueryPciDeviceBars](#handledynamicquerypcidevicebars) / [HandleOpenPkgRootForPkgSlot](#handleopenpkgrootforpkgslot) / [HandlePkgRunAppCore](#handlepkgrunappcore) / [HasDuplicateActivePackageSlot](#hasduplicateactivepackageslot) / [IsDynamicServiceTagActive](#isdynamicservicetagactive) / [IsLegacyDeterministicDevSeed](#islegacydeterministicdevseed) / [IsPackageReferencedByActiveService](#ispackagereferencedbyactiveservice) / [IsPciClassFilterAllowedByCaps](#ispciclassfilterallowedbycaps) / [IsRootDevCapLeasedToDynamic](#isrootdevcapleasedtodynamic) / [IsRootDevCapLeasedToSlot](#isrootdevcapleasedtoslot) / [IsServiceConnectAllowedByCaps](#isserviceconnectallowedbycaps) / [LoadInstalledBundleManifest](#loadinstalledbundlemanifest) / [LookupBundleComponentEntryInode](#lookupbundlecomponententryinode) / [LookupChildLiteral](#lookupchildliteral) / [LookupChildSlice](#lookupchildslice) / [LookupInstalledEntryInode](#lookupinstalledentryinode) / [LookupPathLiteral](#lookuppathliteral) / [LookupPathSlice](#lookuppathslice) / [LookupPathSliceDetailed](#lookuppathslicedetailed) / [NextFsReqId](#nextfsreqid) / [OpenSupervisorFsClientSession](#opensupervisorfsclientsession) / [ReadPublisherKeyOnFs](#readpublisherkeyonfs) / [ReadTier1StampOnFs](#readtier1stamponfs) / [ReadU16LeArr](#readu16learr) / [ReadU32LeArr](#readu32learr) / [RecoverPendingPackageTransactionOnFs](#recoverpendingpackagetransactiononfs) / [RemovePackageFilesOnFs](#removepackagefilesonfs) / [ResolveHostEntryIndex](#resolvehostentryindex) / [SerializeGrantFromParsed](#serializegrantfromparsed) / [SerializeGrantFromSlot](#serializegrantfromslot) / [SnapshotCallerVmoToPrivate](#snapshotcallervmotoprivate) / [StartBundleComponentForPkg](#startbundlecomponentforpkg) / [StartBundleComponentFromParsed](#startbundlecomponentfromparsed) / [StartDynamicServiceForPkg](#startdynamicserviceforpkg) / [StartDynamicServiceWithParams](#startdynamicservicewithparams) / [StartDynamicServicesForPkg](#startdynamicservicesforpkg) / [StopAllDynamicServicesForPkg](#stopalldynamicservicesforpkg) / [StopDynamicServiceSlot](#stopdynamicserviceslot) / [StoreParsedManifestInSlot](#storeparsedmanifestinslot) / [SyncFsVolume](#syncfsvolume) / [TryLoadVerifiedGrantAtBoot](#tryloadverifiedgrantatboot) / [ValidateBundleComponentEntries](#validatebundlecomponententries) / [ValidateEntryPeHeader](#validateentrypeheader) / [VerifyAndInstallMappedArchive](#verifyandinstallmappedarchive) / [VerifyInstalledPackageSignatureOnFs](#verifyinstalledpackagesignatureonfs) / [VerifyRequiresInstalled](#verifyrequiresinstalled) / [WriteGrantRecordOnFs](#writegrantrecordonfs) / [WriteMemFromPool](#writememfrompool) / [WritePkgTxJournal](#writepkgtxjournal) / [WritePublisherKeyOnFs](#writepublisherkeyonfs) / [WriteTier1StampOnFs](#writetier1stamponfs) / [WriteU16LeArr](#writeu16learr) / [WriteU32LeArr](#writeu32learr)
 
 ### AppendLiteral
 
@@ -1088,7 +1088,7 @@ Ensures a child subdirectory by literal name exists under &lt;paramref name="par
 private static void EnsureSystemKeysOnFs()
 ```
 
-Ensures `/system/keys/root.pub`, `/system/keys/tier1.stamp`, and unique hardware-entropy `/system/keys/local-dev.{seed,pub}` exist on BasaltFS v2.
+Ensures `/system/keys/root.pub`, `/system/keys/tier1.stamp`, and unique hardware-entropy `/system/keys/local-dev.{seed,pub}` exist on BasaltFS.
 
 ### EnsureTrackedVmo
 
@@ -1100,6 +1100,22 @@ Ensures the 32 KB VMO backing &lt;see cref="DynTrackedHandlesBase"/&gt; is alloc
 
 **Returns** True when &lt;see cref="_dynTrackedVmo"/&gt; is ready.
 
+### EqualsIdLiteral
+
+```csharp
+private static bool EqualsIdLiteral(byte[] buf, int len, string lit)
+```
+
+Returns true when bytes `buf[0..len]` exactly match ASCII literal &lt;paramref name="lit"/&gt;.
+
+| Parameter | Description |
+| --- | --- |
+| `buf` | Source ASCII byte array. |
+| `len` | Valid byte length inside &lt;paramref name="buf"/&gt;. |
+| `lit` | Expected ASCII string literal. |
+
+**Returns** True on exact length and byte match.
+
 ### ExtractArchiveToStageDir
 
 ```csharp
@@ -1109,14 +1125,14 @@ private static bool ExtractArchiveToStageDir(
 )
 ```
 
-Extracts the validated package into `/pkgs/.stage.<id>/` without replacing the active installation.
+Extracts &lt;paramref name="parsed"/&gt; into staging directory `/pkgs/.stage.<id>/`, verifies manifest and signature files, and leaves any active `/pkgs/<id>/` untouched.
 
 | Parameter | Description |
 | --- | --- |
-| `baseAddr` | Base address of the mapped `.bpkg` archive. |
-| `parsed` | Validated package manifest. |
+| `baseAddr` | Mapped `.bpkg` archive base address. |
+| `parsed` | Validated archive manifest header. |
 
-**Returns** True if extraction succeeded, the manifest and signature files exist and the application directories are ready.
+**Returns** True when all archive files and `/apps/<id>/` were staged cleanly.
 
 ### FindDynamicServiceByPkgAndComp
 
@@ -1373,7 +1389,7 @@ private static bool FsWriteFromMappedMem(
 )
 ```
 
-Writes a file directly from mapped virtual memory (streaming via BasaltFS v2 write streams for files &gt; 256 KB, supporting up to 32 MB) into &lt;paramref name="parentInode"/&gt;.
+Writes a file directly from mapped virtual memory (streaming via BasaltFS write streams for files &gt; 256 KB, supporting up to 32 MB) into &lt;paramref name="parentInode"/&gt;.
 
 | Parameter | Description |
 | --- | --- |
@@ -1399,7 +1415,7 @@ private static bool FsWriteStreamedFromMappedMem(
 )
 ```
 
-Streams a large file (&gt; 256 KB, up to 32 MB) from mapped archive memory into BasaltFS v2 using bounded 256 KB `FsOpWriteStreamChunk` batches.
+Streams a large file (&gt; 256 KB, up to 32 MB) from mapped archive memory into BasaltFS using bounded 256 KB `FsOpWriteStreamChunk` batches.
 
 | Parameter | Description |
 | --- | --- |
@@ -2024,7 +2040,7 @@ private static void RemovePackageFilesOnFs(
 )
 ```
 
-Removes `/pkgs/<id>/`, `/system/services/<id>.grant`, and optionally `/apps/<id>/` from BasaltFS v2.
+Removes `/pkgs/<id>/`, `/system/services/<id>.grant`, and optionally `/apps/<id>/` from BasaltFS.
 
 | Parameter | Description |
 | --- | --- |
@@ -2147,7 +2163,7 @@ Launches component &lt;paramref name="compIdx"/&gt; using the already loaded &lt
 private static bool StartDynamicServiceForPkg(int pkgSlot, uint initialRestarts)
 ```
 
-Launches a dynamic Ring-3 PE32+ service directly from `/pkgs/<id>/<host_entry>` on BasaltFS v2 with filtered SUP.DIR and optional scoped `/apps/<id>` storage session.
+Launches a dynamic Ring-3 PE32+ service directly from `/pkgs/<id>/<host_entry>` on BasaltFS with filtered SUP.DIR and optional scoped `/apps/<id>` storage session.
 
 | Parameter | Description |
 | --- | --- |
@@ -2243,7 +2259,7 @@ Copies parsed manifest fields into installed package table &lt;paramref name="sl
 private static bool SyncFsVolume()
 ```
 
-Flushes any pending BasaltFS v2 Copy-on-Write package transaction cleanly to disk.
+Flushes any pending BasaltFS Copy-on-Write package transaction cleanly to disk.
 
 **Returns** True when FsOpSyncVolume succeeded.
 
@@ -2368,7 +2384,7 @@ Persists a 256-byte grant record to `/system/services/<id>.grant` (or `.tmp` whe
 | `grant256` | 256-byte serialized grant record. |
 | `isTmp` | True to write `<id>.grant.tmp` prior to transactional commit. |
 
-**Returns** True when written to BasaltFS v2.
+**Returns** True when written to BasaltFS.
 
 ### WriteMemFromPool
 
@@ -2425,7 +2441,7 @@ Persists a pinned or rotated 2,649-byte publisher hybrid public key into `/syste
 | `key2649` | 2,649-byte hybrid public key bytes. |
 | `isTmp` | True to write `pub-<publisher>.key.tmp` prior to transactional commit. |
 
-**Returns** True when written to BasaltFS v2.
+**Returns** True when written to BasaltFS.
 
 ### WriteTier1StampOnFs
 
@@ -2440,7 +2456,7 @@ Persists the updated Tier-1 anti-rollback snapshot timestamp into `/system/keys/
 | `stamp` | New monotonic UNIX timestamp. |
 | `isTmp` | True to write `tier1.stamp.tmp` prior to transactional commit. |
 
-**Returns** True when written to BasaltFS v2.
+**Returns** True when written to BasaltFS.
 
 ### WriteU16LeArr
 

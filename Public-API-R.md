@@ -117,7 +117,6 @@
 | [`RefreshStatusTelemetry()`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandExecutor#refreshstatustelemetry) | Method | `Basalt.Sip.Shell.CommandExecutor` | Basalt.ConsoleCore |
 | [`RefSafetyRulesAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-RefSafetyRulesAttribute) | Type | `System.Runtime.CompilerServices.RefSafetyRulesAttribute` | Basalt.ZeroCore |
 | [`RefSafetyRulesAttribute(int)`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-RefSafetyRulesAttribute#constructor) | Constructor | `System.Runtime.CompilerServices.RefSafetyRulesAttribute` | Basalt.ZeroCore |
-| [`RegisterStagedBinary(int, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandExecutor#registerstagedbinary) | Method | `Basalt.Sip.Shell.CommandExecutor` | Basalt.ConsoleCore |
 | [`RelatedType`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-Internal-Runtime-MethodTable#public-members) | Field | `Internal.Runtime.MethodTable` | Basalt.ZeroCore |
 | [`Release()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-AllocationGroupAllocator#release) | Method | `Basalt.Sip.Fs.AllocationGroupAllocator` | Basalt.Sip.Fs |
 | [`Release()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-DirectoryTree#release) | Method | `Basalt.Sip.Fs.DirectoryTree` | Basalt.Sip.Fs |
@@ -126,8 +125,6 @@
 | [`Release()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-MetadataBlockCache#release) | Method | `Basalt.Sip.Fs.MetadataBlockCache` | Basalt.Sip.Fs |
 | [`Release(object)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Heap-Basalt-Sip-Common-SipHeap#release) | Method | `Basalt.Sip.Common.SipHeap` | Basalt.Sip.Heap |
 | [`Release(ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltVaAllocator#release) | Method | `Basalt.Sdk.BasaltVaAllocator` | Basalt.Sdk |
-| [`ReleaseItems(ShellObject[], int)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ShellPipeline#releaseitems) | Method | `Basalt.Sip.Shell.ShellPipeline` | Basalt.ConsoleCore |
-| [`ReleaseSharedPicoHostTemplate(ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#releasesharedpicohosttemplate) | Method | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
 | [`RemountFromDisk()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#remountfromdisk) | Method | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
 | [`RemoveChild(ref ulong, ulong, uint, out uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-DirectoryTree#removechild) | Method | `Basalt.Sip.Fs.DirectoryTree` | Basalt.Sip.Fs |
 | [`RemoveChildByInode(ref ulong, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-DirectoryTree#removechildbyinode) | Method | `Basalt.Sip.Fs.DirectoryTree` | Basalt.Sip.Fs |
@@ -141,6 +138,7 @@
 | [`Replace`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Capabilities-MapProt#public-members) | Field | `Basalt.Kernel.Capabilities.MapProt` | Basalt.Kernel (ARM64) |
 | [`Replace`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Capabilities-MapProt#public-members) | Field | `Basalt.Kernel.Capabilities.MapProt` | Basalt.Kernel (x64) |
 | [`Replace`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-MapProt#public-members) | Field | `Basalt.Sdk.Abi.MapProt` | Basalt.Sdk.Abi |
+| [`ReplaceFileKeepingBackup(uint, string, string, bool, ulong, uint, out uint)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#replacefilekeepingbackup) | Method | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
 | [`ReportId`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-HidPipeFormat#public-members) | Field | `Basalt.Sip.UsbInput.HidPipeFormat` | Basalt.Sip.UsbInput |
 | [`ReqSlotsOffset`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`RequestAudit()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-RootSystemConsole#requestaudit) | Method | `Basalt.Sip.Supervisor.RootSystemConsole` | Basalt.Sip.Supervisor |
@@ -186,12 +184,10 @@
 | [`ResourceQuota`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Capabilities-TaskFlags#public-members) | Field | `Basalt.Kernel.Capabilities.TaskFlags` | Basalt.Kernel (x64) |
 | [`ResourceQuota`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-TaskFlags#public-members) | Field | `Basalt.Sdk.Abi.TaskFlags` | Basalt.Sdk.Abi |
 | [`RespawnAhciDriver()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-AhciServiceHost#respawnahcidriver) | Method | `Basalt.Sip.Supervisor.AhciServiceHost` | Basalt.Sip.Supervisor |
-| [`RespawnGpuDriver()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#respawngpudriver) | Method | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
 | [`RespawnNetDriver()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-IoServiceHost#respawnnetdriver) | Method | `Basalt.Sip.Supervisor.IoServiceHost` | Basalt.Sip.Supervisor |
 | [`RespawnUsbDriver()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-IoServiceHost#respawnusbdriver) | Method | `Basalt.Sip.Supervisor.IoServiceHost` | Basalt.Sip.Supervisor |
 | [`RespSlotsOffset`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`RestartCount`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltServiceEntry#public-members) | Field | `Basalt.Sdk.BasaltServiceEntry` | Basalt.Sdk |
-| [`RestartCount`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ServiceRecordObject#public-members) | Field | `Basalt.Sip.Shell.ServiceRecordObject` | Basalt.ConsoleCore |
 | [`ReturnValue`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-AttributeTargets#public-members) | Field | `System.AttributeTargets` | Basalt.ZeroCore |
 | [`Revoked`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Capabilities-KernelStatus#public-members) | Field | `Basalt.Kernel.Capabilities.KernelStatus` | Basalt.Kernel (ARM64) |
 | [`Revoked`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Capabilities-KernelStatus#public-members) | Field | `Basalt.Kernel.Capabilities.KernelStatus` | Basalt.Kernel (x64) |
@@ -223,6 +219,7 @@
 | [`RootAnchorBytes`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#public-members) | Field | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |
 | [`RootBlk`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-InodeTree#public-members) | Field | `Basalt.Sip.Fs.InodeTree` | Basalt.Sip.Fs |
 | [`RootCaCount`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-X509WebPkiVerifier#public-members) | Field | `Basalt.Sip.Network.X509WebPkiVerifier` | Basalt.Sip.Network |
+| [`RootCount`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-BuiltInWebPkiRoots#public-members) | Field | `Basalt.Sip.Network.BuiltInWebPkiRoots` | Basalt.Sip.Network |
 | [`RootMagic`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-DirectoryTree#public-members) | Field | `Basalt.Sip.Fs.DirectoryTree` | Basalt.Sip.Fs |
 | [`RootSystemConsole`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-RootSystemConsole) | Type | `Basalt.Sip.Supervisor.RootSystemConsole` | Basalt.Sip.Supervisor |
 | [`RowCount`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsoleTable#public-members) | Field | `Basalt.Sip.Shell.ConsoleTable` | Basalt.ConsoleCore |
@@ -262,8 +259,6 @@
 | [`Run(ulong, ulong, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-NvmeDriver-NvmeBlockService#run) | Method | `Basalt.Sip.NvmeDriver.NvmeBlockService` | Basalt.Sip.NvmeDriver |
 | [`RunAll(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-CryptoSelfTests#runall) | Method | `Basalt.Sip.Network.CryptoSelfTests` | Basalt.Sip.Network |
 | [`RunApp(ServiceSession, string, out int, out ulong, out int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltSystemDirectory#runapp) | Method | `Basalt.Sdk.BasaltSystemDirectory` | Basalt.Sdk |
-| [`RunChain(ShellContext, IShellStage[], int, ShellObject[], out int)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ShellPipeline#runchain) | Method | `Basalt.Sip.Shell.ShellPipeline` | Basalt.ConsoleCore |
-| [`RunGuestBinary(byte[], int, int, bool, ConsoleTable)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandExecutor#runguestbinary) | Method | `Basalt.Sip.Shell.CommandExecutor` | Basalt.ConsoleCore |
 | [`RunInteractiveSupervisorLoop(ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#runinteractivesupervisorloop) | Method | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
 | [`Running`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-TaskState#public-members) | Field | `Basalt.Kernel.Tasks.TaskState` | Basalt.Kernel (ARM64) |
 | [`Running`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-TaskState#public-members) | Field | `Basalt.Kernel.Tasks.TaskState` | Basalt.Kernel (x64) |

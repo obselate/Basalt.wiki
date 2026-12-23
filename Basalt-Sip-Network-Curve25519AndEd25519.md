@@ -4,7 +4,7 @@
 
 **Declared access** `public`
 
-Pure-G# RFC 7748 X25519 key exchange and RFC 8032 Ed25519 signature verification over GF(2^255 - 19) using 16-limb signed integer arithmetic.
+RFC 7748 X25519 key exchange and RFC 8032 Ed25519 signature verification over GF(2^255 - 19) using 16-limb signed integer arithmetic. Field and curve arithmetic follows TweetNaCl (public domain). See THIRD-PARTY-NOTICES.txt.
 
 ## Public members
 

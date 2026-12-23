@@ -30,40 +30,6 @@ Computes the remaining ghost-text suffix for the current prompt line and writes 
 
 **Returns** Byte length written into &lt;paramref name="outSuffix"/&gt;, or 0 when no suggestion matches.
 
-### SuggestSuffixWithMode
-
-```csharp
-public static int SuggestSuffixWithMode(
-    byte[] line,
-    int len,
-    bool includeWindow,
-    byte[] outSuffix,
-    int outCap
-)
-```
-
-Computes the remaining ghost-text suffix for the current prompt line, gating `window` completions on live UI.COMP availability.
-
-| Parameter | Description |
-| --- | --- |
-| `line` | Current input ASCII line buffer. |
-| `len` | Current valid byte length of &lt;paramref name="line"/&gt;. |
-| `includeWindow` | True when UI.COMP compositor is connected and `window` commands are active. |
-| `outSuffix` | Destination byte array receiving the inline completion suffix. |
-| `outCap` | Capacity of &lt;paramref name="outSuffix"/&gt;. |
-
-**Returns** Byte length written into &lt;paramref name="outSuffix"/&gt;, or 0 when no suggestion matches.
-
-### VerifyGrammarAndPipes
-
-```csharp
-public static bool VerifyGrammarAndPipes()
-```
-
-Runs deterministic self-verification of `<noun> <verb>` parsing, unit suffixes, completion, and 4-verb Table pipe chains.
-
-**Returns** True when all grammar, completion, and pipe assertions pass.
-
 ## Private members
 
 [MatchLiteralPrefix](#matchliteralprefix) / [MatchOptionForCommand](#matchoptionforcommand) / [MatchPipeVerb](#matchpipeverb) / [MatchPrimaryNoun](#matchprimarynoun) / [MatchVerbForNoun](#matchverbfornoun)
@@ -157,20 +123,18 @@ private static int MatchPrimaryNoun(
     byte[] buf,
     int off,
     int len,
-    bool includeWindow,
     byte[] dst,
     int cap
 )
 ```
 
-Matches a prefix against the top-level Basalt nouns plus `help` and `clear`, gating `window` on UI.COMP availability.
+Matches a prefix against the top-level Basalt nouns plus `help` and `clear`.
 
 | Parameter | Description |
 | --- | --- |
 | `buf` | Source line buffer. |
 | `off` | Token starting offset. |
 | `len` | Token byte length. |
-| `includeWindow` | True when UI.COMP compositor is online. |
 | `dst` | Output suffix buffer. |
 | `cap` | Output suffix capacity. |
 
@@ -185,7 +149,6 @@ private static int MatchVerbForNoun(
     int nLen,
     int vOff,
     int vLen,
-    bool includeWindow,
     byte[] dst,
     int cap
 )
@@ -200,7 +163,6 @@ Matches a verb prefix against the valid verbs for the parsed noun.
 | `nLen` | Noun length. |
 | `vOff` | Verb prefix offset. |
 | `vLen` | Verb prefix length. |
-| `includeWindow` | True when UI.COMP compositor is online. |
 | `dst` | Output suffix buffer. |
 | `cap` | Output suffix capacity. |
 

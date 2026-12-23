@@ -89,10 +89,6 @@
 | [`_pG`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-Ed448#private-members) | Field | `Basalt.Sip.Common.Ed448` | Basalt.BaseInternal |
 | [`_pH`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-Ed448#private-members) | Field | `Basalt.Sip.Common.Ed448` | Basalt.BaseInternal |
 | [`_pi`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-Shake256AndCrypto#private-members) | Field | `Basalt.Sip.Common.Shake256AndCrypto` | Basalt.BaseInternal |
-| [`_picoEntryRip`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#private-members) | Field | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
-| [`_picoHostBytes`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandExecutor#private-members) | Field | `Basalt.Sip.Shell.CommandExecutor` | Basalt.ConsoleCore |
-| [`_picoHostVmo`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandExecutor#private-members) | Field | `Basalt.Sip.Shell.CommandExecutor` | Basalt.ConsoleCore |
-| [`_picoReady`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandExecutor#private-members) | Field | `Basalt.Sip.Shell.CommandExecutor` | Basalt.ConsoleCore |
 | [`_pinnedPub`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-PackageServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.PackageServiceHost` | Basalt.Sip.Supervisor |
 | [`_pipeCycle`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-XhciController#private-members) | Field | `Basalt.Sip.UsbInput.XhciController` | Basalt.Sip.UsbInput |
 | [`_pipeDci`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-XhciController#private-members) | Field | `Basalt.Sip.UsbInput.XhciController` | Basalt.Sip.UsbInput |
@@ -152,12 +148,7 @@
 | [`_prefetchOff`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-HttpsClient#private-members) | Field | `Basalt.Sip.Network.HttpsClient` | Basalt.Sip.Network |
 | [`_prevModBits`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-HidInputState#private-members) | Field | `Basalt.Sip.UsbInput.HidInputState` | Basalt.Sip.UsbInput |
 | [`_prewarmed`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-PackageServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.PackageServiceHost` | Basalt.Sip.Supervisor |
-| [`_privCopyBytes`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#private-members) | Field | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
-| [`_privCount`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#private-members) | Field | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
 | [`_privilegedShellDirEp`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#private-members) | Field | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
-| [`_privMapBytes`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#private-members) | Field | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
-| [`_privRawOffs`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#private-members) | Field | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
-| [`_privVirts`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#private-members) | Field | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
 | [`_prodBytes`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-Ed448#private-members) | Field | `Basalt.Sip.Common.Ed448` | Basalt.BaseInternal |
 | [`_promptTmp`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Console-ConsoleProgram#private-members) | Field | `Basalt.Sip.Console.ConsoleProgram` | Basalt.Sip.Console |
 | [`_pssDb`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-WebPkiEcdsaAndRsa#private-members) | Field | `Basalt.Sip.Network.WebPkiEcdsaAndRsa` | Basalt.Sip.Network |
@@ -236,7 +227,6 @@
 | [`PersistCatalogIndexAndStamp(CommandExecutor, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PkgCommandHandler#persistcatalogindexandstamp) | Method | `Basalt.Sip.Shell.PkgCommandHandler` | Basalt.ConsoleCore |
 | [`PeSignature`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-PeImageLoader#private-members) | Field | `Basalt.Kernel.Tasks.PeImageLoader` | Basalt.Kernel (ARM64) |
 | [`PeSignature`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-PeImageLoader#private-members) | Field | `Basalt.Kernel.Tasks.PeImageLoader` | Basalt.Kernel (x64) |
-| [`PicoCtrlBase`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandExecutor#private-members) | Field | `Basalt.Sip.Shell.CommandExecutor` | Basalt.ConsoleCore |
 | [`PipeRingCount`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-XhciController#private-members) | Field | `Basalt.Sip.UsbInput.XhciController` | Basalt.Sip.UsbInput |
 | [`PkgArchiveSrcMapBase`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-PackageServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.PackageServiceHost` | Basalt.Sip.Supervisor |
 | [`PkgDlDestMapBase`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PkgCommandHandler#private-members) | Field | `Basalt.Sip.Shell.PkgCommandHandler` | Basalt.ConsoleCore |
@@ -261,9 +251,6 @@
 | [`PopHeadLocked(CoreRunQueue*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Sched-TicklessPolicy#popheadlocked) | Method | `Basalt.Kernel.Sched.TicklessPolicy` | Basalt.Kernel (ARM64) |
 | [`PopHeadLocked(CoreRunQueue*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Sched-TicklessPolicy#popheadlocked) | Method | `Basalt.Kernel.Sched.TicklessPolicy` | Basalt.Kernel (x64) |
 | [`PopRxRingSlot(int, ulong, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-TcpConnection#poprxringslot) | Method | `Basalt.Sip.Network.TcpConnection` | Basalt.Sip.Network |
-| [`PopulateDbModulusBytes()`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-PeAuthenticodeVerifier#populatedbmodulusbytes) | Method | `Basalt.Sip.Common.PeAuthenticodeVerifier` | Basalt.BaseInternal |
-| [`PopulateDbModulusBytes(byte*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-BootSetAuthenticator#populatedbmodulusbytes) | Method | `Basalt.Kernel.Uefi.BootSetAuthenticator` | Basalt.Kernel (ARM64) |
-| [`PopulateDbModulusBytes(byte*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-BootSetAuthenticator#populatedbmodulusbytes) | Method | `Basalt.Kernel.Uefi.BootSetAuthenticator` | Basalt.Kernel (x64) |
 | [`PopulateSha256Prefix()`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-PeAuthenticodeVerifier#populatesha256prefix) | Method | `Basalt.Sip.Common.PeAuthenticodeVerifier` | Basalt.BaseInternal |
 | [`PopulateUserList(CommandExecutor, ConsoleTable)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsoleUserAndKeymapHandler#populateuserlist) | Method | `Basalt.Sip.Shell.ConsoleUserAndKeymapHandler` | Basalt.ConsoleCore |
 | [`PortCapacity`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-FsProgram#private-members) | Field | `Basalt.Sip.Fs.FsProgram` | Basalt.Sip.Fs |
@@ -278,8 +265,8 @@
 | [`Power2Round(int, out int, out int)`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-MlDsa87#power2round) | Method | `Basalt.Sip.Common.MlDsa87` | Basalt.BaseInternal |
 | [`PreallocateContextTableForBus(ulong*, byte, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-X86-64-IommuHardware#preallocatecontexttableforbus) | Method | `Basalt.Kernel.Arch.X86_64.IommuHardware` | Basalt.Kernel (x64) |
 | [`PrefetchCap`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-HttpsClient#private-members) | Field | `Basalt.Sip.Network.HttpsClient` | Basalt.Sip.Network |
-| [`PrewarmSysqualScratchPageTables()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-SupervisorProgram#prewarmsysqualscratchpagetables) | Method | `Basalt.Sip.Supervisor.SupervisorProgram` | Basalt.Sip.Supervisor |
 | [`ProbeAndConfigurePort(ulong, ulong, uint, ulong, ulong, DiskProvisionGuard, out ulong, out ulong, out ulong, out ulong, out bool, out bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-AhciDriver-AhciController#probeandconfigureport) | Method | `Basalt.Sip.AhciDriver.AhciController` | Basalt.Sip.AhciDriver |
+| [`ProbeBlankTarget(CommandExecutor, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-InstallCommandHandler#probeblanktarget) | Method | `Basalt.Sip.Shell.InstallCommandHandler` | Basalt.ConsoleCore |
 | [`ProbeFat32Bpb()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-Fat32MountedVolume#probefat32bpb) | Method | `Basalt.Sip.Fs.Fat32MountedVolume` | Basalt.Sip.Fs |
 | [`ProbeRamVmoFsKind(ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-VolumeMountTable#proberamvmofskind) | Method | `Basalt.Sip.Fs.VolumeMountTable` | Basalt.Sip.Fs |
 | [`ProcessBlockClientRequests(int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbInputProgram#processblockclientrequests) | Method | `Basalt.Sip.UsbInput.UsbInputProgram` | Basalt.Sip.UsbInput |
@@ -307,3 +294,4 @@
 | [`PushPacketVmoHeldLocked(PortBinding*, PortEvents)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Ipc-EventPortStore#pushpacketvmoheldlocked) | Method | `Basalt.Kernel.Ipc.EventPortStore` | Basalt.Kernel (x64) |
 | [`PushRxFrameToBridge(ulong, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbEthernetAdapter#pushrxframetobridge) | Method | `Basalt.Sip.UsbInput.UsbEthernetAdapter` | Basalt.Sip.UsbInput |
 | [`PushRxRingSlot(int, ulong, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-TcpConnection#pushrxringslot) | Method | `Basalt.Sip.Network.TcpConnection` | Basalt.Sip.Network |
+| [`Put16(byte[], int, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-BuiltInWebPkiRoots#put16) | Method | `Basalt.Sip.Network.BuiltInWebPkiRoots` | Basalt.Sip.Network |

@@ -4,7 +4,7 @@
 
 **Declared access** `public`
 
-Shared brokered service-connection helper for ConsoleCore, Base Console, Desktop Shell, and System Qualification SIPs.
+Shared brokered service-connection helper for ConsoleCore, Base Console, and System Qualification SIPs.
 
 ## Public members
 

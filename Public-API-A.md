@@ -14,8 +14,6 @@
 | [`Accept(uint, out BasaltTcpSocket, out uint, out ushort)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltTcpListener#accept) | Method | `Basalt.Sdk.BasaltTcpListener` | Basalt.Sdk |
 | [`AcceptAhciClient(ulong, ulong, ulong, bool, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-AhciServiceHost#acceptahciclient) | Method | `Basalt.Sip.Supervisor.AhciServiceHost` | Basalt.Sip.Supervisor |
 | [`AcceptBridgeSession(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbEthernetAdapter#acceptbridgesession) | Method | `Basalt.Sip.UsbInput.UsbEthernetAdapter` | Basalt.Sip.UsbInput |
-| [`AcceptCompClient(ulong, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#acceptcompclient) | Method | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`AcceptGpuClient(ulong, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#acceptgpuclient) | Method | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
 | [`AcceptNetClient(ulong, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-IoServiceHost#acceptnetclient) | Method | `Basalt.Sip.Supervisor.IoServiceHost` | Basalt.Sip.Supervisor |
 | [`AcceptUsbBlockClient(ulong, ulong, ulong, bool, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-IoServiceHost#acceptusbblockclient) | Method | `Basalt.Sip.Supervisor.IoServiceHost` | Basalt.Sip.Supervisor |
 | [`AcceptUsbClient(ulong, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-IoServiceHost#acceptusbclient) | Method | `Basalt.Sip.Supervisor.IoServiceHost` | Basalt.Sip.Supervisor |
@@ -29,10 +27,10 @@
 | [`ActiveKeymap`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-HidInputState#public-members) | Field | `Basalt.Sip.UsbInput.HidInputState` | Basalt.Sip.UsbInput |
 | [`ActiveNicKind`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-NetLinkManager#public-members) | Field | `Basalt.Sip.Network.NetLinkManager` | Basalt.Sip.Network |
 | [`ActiveSessions`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltServiceEntry#public-members) | Field | `Basalt.Sdk.BasaltServiceEntry` | Basalt.Sdk |
-| [`ActiveSessions`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ServiceRecordObject#public-members) | Field | `Basalt.Sip.Shell.ServiceRecordObject` | Basalt.ConsoleCore |
 | [`ActiveSlotOnController(int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbEthernetAdapter#activeslotoncontroller) | Method | `Basalt.Sip.UsbInput.UsbEthernetAdapter` | Basalt.Sip.UsbInput |
 | [`AddColumn(string, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsoleTable#addcolumn) | Method | `Basalt.Sip.Shell.ConsoleTable` | Basalt.ConsoleCore |
 | [`AddHandle(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-WaitLoop#addhandle) | Method | `Basalt.Sdk.WaitLoop` | Basalt.Sdk |
+| [`AddRootCaAnchor(uint, uint, byte[], byte[], int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-X509WebPkiVerifier#addrootcaanchor) | Method | `Basalt.Sip.Network.X509WebPkiVerifier` | Basalt.Sip.Network |
 | [`AddRootCaDer(ulong, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-X509WebPkiVerifier#addrootcader) | Method | `Basalt.Sip.Network.X509WebPkiVerifier` | Basalt.Sip.Network |
 | [`AddRow()`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsoleTable#addrow) | Method | `Basalt.Sip.Shell.ConsoleTable` | Basalt.ConsoleCore |
 | [`AddWaitHandle(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltServiceHost#addwaithandle) | Method | `Basalt.Sdk.BasaltServiceHost` | Basalt.Sdk |
@@ -140,16 +138,16 @@
 | [`Attach(ServiceSession, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltFs#attach) | Method | `Basalt.Sdk.BasaltFs` | Basalt.Sdk |
 | [`Attach(ulong, ulong, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-ServiceSession#attach) | Method | `Basalt.Sdk.ServiceSession` | Basalt.Sdk |
 | [`AttachExternalNetBridge(int, ulong, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-IoServiceHost#attachexternalnetbridge) | Method | `Basalt.Sip.Supervisor.IoServiceHost` | Basalt.Sip.Supervisor |
-| [`AttachFlagServerAlloc`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
 | [`AttachOrNull(ServiceSession, ulong, ulong, ulong, out int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-NetDriverBridge#attachornull) | Method | `Basalt.Sdk.Driver.NetDriverBridge` | Basalt.Sdk |
 | [`Attribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Attribute) | Type | `System.Attribute` | Basalt.ZeroCore |
 | [`AttributeTargets`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-AttributeTargets) | Type | `System.AttributeTargets` | Basalt.ZeroCore |
 | [`AttributeUsageAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-AttributeUsageAttribute) | Type | `System.AttributeUsageAttribute` | Basalt.ZeroCore |
 | [`AttributeUsageAttribute(AttributeTargets)`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-AttributeUsageAttribute#constructor) | Constructor | `System.AttributeUsageAttribute` | Basalt.ZeroCore |
+| [`AuthorizeErase()`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-DiskProvisionGuard#authorizeerase) | Method | `Basalt.Sip.Common.DiskProvisionGuard` | Basalt.BaseInternal |
 | [`Auto`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-CharSet#public-members) | Field | `System.Runtime.InteropServices.CharSet` | Basalt.ZeroCore |
 | [`Auto`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-LayoutKind#public-members) | Field | `System.Runtime.InteropServices.LayoutKind` | Basalt.ZeroCore |
 | [`AutoCheckpointDirtyThreshold`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-MetadataBlockCache#public-members) | Field | `Basalt.Sip.Fs.MetadataBlockCache` | Basalt.Sip.Fs |
 | [`AutoStart`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltPackageSummary#public-members) | Field | `Basalt.Sdk.BasaltPackageSummary` | Basalt.Sdk |
 | [`AutoStart`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgParsedManifest#public-members) | Field | `Basalt.Sip.Common.BpkgParsedManifest` | Basalt.BaseInternal |
-| [`AuxvBasaltDlsym`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
+| [`AvailableMb`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#public-members) | Field | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
 | [`AwaitResponseBlocking(ulong, ulong, ulong, out ulong, out ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#awaitresponseblocking) | Method | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |

@@ -17,33 +17,12 @@
 | [`IdLen`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgParsedManifest#public-members) | Field | `Basalt.Sip.Common.BpkgParsedManifest` | Basalt.BaseInternal |
 | [`IdLength`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltPackageSummary#public-members) | Field | `Basalt.Sdk.BasaltPackageSummary` | Basalt.Sdk |
 | [`IFilesystemBackend`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-IFilesystemBackend) | Type | `Basalt.Sdk.Driver.IFilesystemBackend` | Basalt.Sdk |
-| [`ImageTagAddonCp`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
 | [`ImageTagAhci`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
-| [`ImageTagAppCElf`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`ImageTagAppCpp`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`ImageTagAppCWin`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`ImageTagAppDx12`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`ImageTagAppElf`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`ImageTagAppPe`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`ImageTagAppRust`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`ImageTagBrotli`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`ImageTagComp`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
 | [`ImageTagConsole`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
-| [`ImageTagDiag`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-SupervisorProgram#public-members) | Field | `Basalt.Sip.Supervisor.SupervisorProgram` | Basalt.Sip.Supervisor |
-| [`ImageTagEngineCp`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
 | [`ImageTagFs`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
-| [`ImageTagGpuDrv`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`ImageTagLdBasalt`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`ImageTagLibCpp`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`ImageTagMathCp`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
 | [`ImageTagNet`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-InputNetworkProtocol#public-members) | Field | `Basalt.Sip.Common.InputNetworkProtocol` | Basalt.Sdk |
 | [`ImageTagNvme`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
-| [`ImageTagPicoHost`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`ImageTagQoiconv`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`ImageTagSceneDll`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`ImageTagShell`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`ImageTagSupervisor`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
-| [`ImageTagSysQual`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`ImageTagXhci`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-InputNetworkProtocol#public-members) | Field | `Basalt.Sip.Common.InputNetworkProtocol` | Basalt.Sdk |
 | [`ImplMethodSlot`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-Internal-Runtime-DispatchMapEntry#public-members) | Field | `Internal.Runtime.DispatchMapEntry` | Basalt.ZeroCore |
 | [`InAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-InAttribute) | Type | `System.Runtime.InteropServices.InAttribute` | Basalt.ZeroCore |
@@ -55,8 +34,6 @@
 | [`Inherited`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-AttributeUsageAttribute#public-members) | Property | `System.AttributeUsageAttribute` | Basalt.ZeroCore |
 | [`Init(ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-RootSystemConsole#init) | Method | `Basalt.Sip.Supervisor.RootSystemConsole` | Basalt.Sip.Supervisor |
 | [`InitBuffer(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-KindAppStdio#initbuffer) | Method | `Basalt.Sip.Common.KindAppStdio` | Basalt.Sdk |
-| [`InitControlVmo(ulong, ulong, ulong, ulong, uint, ulong, ulong, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#initcontrolvmo) | Method | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
-| [`InitEventRing(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#initeventring) | Method | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
 | [`Initialize()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-VolumeMountTable#initialize) | Method | `Basalt.Sip.Fs.VolumeMountTable` | Basalt.Sip.Fs |
 | [`Initialize(uint, ulong, ulong, ulong, ulong, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-NetLinkManager#initialize) | Method | `Basalt.Sip.Network.NetLinkManager` | Basalt.Sip.Network |
 | [`Initialize(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-VirtioNetDevice#initialize) | Method | `Basalt.Sip.Network.VirtioNetDevice` | Basalt.Sip.Network |
@@ -81,7 +58,6 @@
 | [`Inode`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltFsReadStream#public-members) | Property | `Basalt.Sdk.BasaltFsReadStream` | Basalt.Sdk |
 | [`Inode`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltFsStat#public-members) | Field | `Basalt.Sdk.BasaltFsStat` | Basalt.Sdk |
 | [`InodeApps`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#public-members) | Field | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
-| [`InodeId`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-FileEntryObject#public-members) | Field | `Basalt.Sip.Shell.FileEntryObject` | Basalt.ConsoleCore |
 | [`InodePkgs`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#public-members) | Field | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
 | [`InodeRoot`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#public-members) | Field | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
 | [`InodeSystem`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#public-members) | Field | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
@@ -91,8 +67,10 @@
 | [`InodeVolumes`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#public-members) | Field | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
 | [`InputNetworkProtocol`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-InputNetworkProtocol) | Type | `Basalt.Sip.Common.InputNetworkProtocol` | Basalt.Sdk |
 | [`InsertChild(ref ulong, ulong, uint, uint, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-DirectoryTree#insertchild) | Method | `Basalt.Sip.Fs.DirectoryTree` | Basalt.Sip.Fs |
+| [`InspectDirectoryEntry(uint, string, out uint, out uint, out bool)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#inspectdirectoryentry) | Method | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
 | [`InspectDisk()`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#inspectdisk) | Method | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
-| [`InspectPartitionSafety(ulong, ulong, uint, ulong, ulong, ulong, ulong, DiskProvisionGuard, out ulong, out ulong, out bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-AhciDriver-AhciController#inspectpartitionsafety) | Method | `Basalt.Sip.AhciDriver.AhciController` | Basalt.Sip.AhciDriver |
+| [`InspectMbr(ulong, out bool, out bool)`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-DiskProvisionGuard#inspectmbr) | Method | `Basalt.Sip.Common.DiskProvisionGuard` | Basalt.BaseInternal |
+| [`InspectPartitionSafety(ulong, ulong, uint, ulong, ulong, ulong, DiskProvisionGuard, out ulong, out ulong, out bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-AhciDriver-AhciController#inspectpartitionsafety) | Method | `Basalt.Sip.AhciDriver.AhciController` | Basalt.Sip.AhciDriver |
 | [`InstallCommandHandler`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-InstallCommandHandler) | Type | `Basalt.Sip.Shell.InstallCommandHandler` | Basalt.ConsoleCore |
 | [`Int16`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Int16) | Type | `System.Int16` | Basalt.ZeroCore |
 | [`Int32`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Int32) | Type | `System.Int32` | Basalt.ZeroCore |
@@ -162,6 +140,7 @@
 | [`IsAttached`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-NetDriverBridge#public-members) | Property | `Basalt.Sdk.Driver.NetDriverBridge` | Basalt.Sdk |
 | [`IsBarPrefetchable(uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-PcieDevice#isbarprefetchable) | Method | `Basalt.Sdk.Driver.PcieDevice` | Basalt.Sdk |
 | [`IsBaseReservedServiceTag(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#isbasereservedservicetag) | Method | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |
+| [`IsBlankDisk`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#public-members) | Field | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
 | [`IsBornInCurrentTx(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-MetadataBlockCache#isbornincurrenttx) | Method | `Basalt.Sip.Fs.MetadataBlockCache` | Basalt.Sip.Fs |
 | [`IsByRefLikeAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-IsByRefLikeAttribute) | Type | `System.Runtime.CompilerServices.IsByRefLikeAttribute` | Basalt.ZeroCore |
 | [`IsByRefLikeAttribute()`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-IsByRefLikeAttribute#constructor) | Constructor | `System.Runtime.CompilerServices.IsByRefLikeAttribute` | Basalt.ZeroCore |
@@ -177,8 +156,7 @@
 | [`IServiceRequestHandler`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-IServiceRequestHandler) | Type | `Basalt.Sdk.IServiceRequestHandler` | Basalt.Sdk |
 | [`IsFile`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltFsStat#public-members) | Property | `Basalt.Sdk.BasaltFsStat` | Basalt.Sdk |
 | [`IsHealthy`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltServiceEntry#public-members) | Field | `Basalt.Sdk.BasaltServiceEntry` | Basalt.Sdk |
-| [`IsHealthy`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ServiceRecordObject#public-members) | Field | `Basalt.Sip.Shell.ServiceRecordObject` | Basalt.ConsoleCore |
-| [`IShellStage`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-IShellStage) | Type | `Basalt.Sip.Shell.IShellStage` | Basalt.ConsoleCore |
+| [`IsHeldUnrecognizedVolume`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandExecutor#public-members) | Field | `Basalt.Sip.Shell.CommandExecutor` | Basalt.ConsoleCore |
 | [`IsHidKeyRelease(uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-InputNetworkProtocol#ishidkeyrelease) | Method | `Basalt.Sip.Common.InputNetworkProtocol` | Basalt.Sdk |
 | [`IsInstanceOfAny(MethodTable*, object)`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-TypeCast#isinstanceofany) | Method | `System.Runtime.TypeCast` | Basalt.ZeroCore |
 | [`IsInstanceOfArray(MethodTable*, object)`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-TypeCast#isinstanceofarray) | Method | `System.Runtime.TypeCast` | Basalt.ZeroCore |
@@ -198,13 +176,11 @@
 | [`IsOk`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-RpcReply#public-members) | Property | `Basalt.Sdk.RpcReply` | Basalt.Sdk |
 | [`IsOpen`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsolePagerEditor#public-members) | Field | `Basalt.Sip.Shell.ConsolePagerEditor` | Basalt.ConsoleCore |
 | [`IsPrivilegedCaller`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-ServiceRequest#public-members) | Field | `Basalt.Sdk.ServiceRequest` | Basalt.Sdk |
-| [`IsReadOnly`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-VmoCapabilityObject#public-members) | Field | `Basalt.Sip.Shell.VmoCapabilityObject` | Basalt.ConsoleCore |
 | [`IsReadOnly()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#isreadonly) | Method | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
 | [`IsReady`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbEthernetAdapter#public-members) | Field | `Basalt.Sip.UsbInput.UsbEthernetAdapter` | Basalt.Sip.UsbInput |
 | [`IsReady`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbMassStorage#public-members) | Field | `Basalt.Sip.UsbInput.UsbMassStorage` | Basalt.Sip.UsbInput |
 | [`IsReferenceOrContainsReferences()`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-RuntimeHelpers#isreferenceorcontainsreferences) | Method | `System.Runtime.CompilerServices.RuntimeHelpers` | Basalt.ZeroCore |
 | [`IsReservedServiceTag(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#isreservedservicetag) | Method | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |
-| [`IsRootDevCapClaimed(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#isrootdevcapclaimed) | Method | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
 | [`IsRootDeviceClaimedByBase(ulong, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#isrootdeviceclaimedbybase) | Method | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
 | [`IsSeeded`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-HardwareCsprng#public-members) | Field | `Basalt.Sip.Common.HardwareCsprng` | Basalt.Sdk |
 | [`IsSlotEstablished(int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-TcpConnection#isslotestablished) | Method | `Basalt.Sip.Network.TcpConnection` | Basalt.Sip.Network |

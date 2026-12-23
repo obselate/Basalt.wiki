@@ -4,7 +4,7 @@
 
 **Declared access** `public`
 
-Mutable execution context holding active SUP.DIR and FS.ROOT channels, scratch window, and monotonic request sequence for shell stages.
+Mutable execution context holding active SUP.DIR and FS.ROOT channels, scratch window, and monotonic request sequence for console operations.
 
 ## Public members
 
@@ -12,12 +12,12 @@ Mutable execution context holding active SUP.DIR and FS.ROOT channels, scratch w
 | --- | --- | --- |
 | `DirEp` | `ulong` | Supervisor capability directory channel endpoint handle. |
 | `DirRingVaddr` | `ulong` | Mapped virtual base address of the Supervisor directory ring. |
-| `FilesVerified` | `ulong` | Count of verified file payload hash checks performed by VmoVerifyRoStage. |
+| `FilesVerified` | `ulong` | Count of verified file payload hash checks. |
 | `FsEp` | `ulong` | Connected FS.ROOT client channel endpoint handle. |
 | `FsRingVaddr` | `ulong` | Mapped virtual base address of the FS.ROOT session ring. |
 | `MaxBatchItems` | `int` | Maximum structured items carried in one pipeline batch. |
 | `NextReqId` | `ulong` | Running monotonic RPC request correlation counter. |
-| `RoWriteDenialsVerified` | `ulong` | Count of verified read-only VMO write-denial checks performed by VmoVerifyRoStage. |
+| `RoWriteDenialsVerified` | `ulong` | Count of verified read-only VMO write-denial checks. |
 | `ScratchVaddr` | `ulong` | Virtual base address of the temporary scratch mapping window. |
 
 ### Constructor

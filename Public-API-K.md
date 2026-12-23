@@ -48,7 +48,6 @@
 | [`Kind`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltPackageSummary#public-members) | Field | `Basalt.Sdk.BasaltPackageSummary` | Basalt.Sdk |
 | [`Kind`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgParsedManifest#public-members) | Field | `Basalt.Sip.Common.BpkgParsedManifest` | Basalt.BaseInternal |
 | [`Kind`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsoleTable#public-members) | Field | `Basalt.Sip.Shell.ConsoleTable` | Basalt.ConsoleCore |
-| [`Kind`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-FileEntryObject#public-members) | Field | `Basalt.Sip.Shell.FileEntryObject` | Basalt.ConsoleCore |
 | [`Kind`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-HidPipeFormat#public-members) | Field | `Basalt.Sip.UsbInput.HidPipeFormat` | Basalt.Sip.UsbInput |
 | [`KindApp`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#public-members) | Field | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |
 | [`KindAppStdio`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-KindAppStdio) | Type | `Basalt.Sip.Common.KindAppStdio` | Basalt.Sdk |
@@ -63,12 +62,3 @@
 | [`KindService`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#public-members) | Field | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |
 | [`KindTable`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsoleTable#public-members) | Field | `Basalt.Sip.Shell.ConsoleTable` | Basalt.ConsoleCore |
 | [`KindText`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsoleTable#public-members) | Field | `Basalt.Sip.Shell.ConsoleTable` | Basalt.ConsoleCore |
-| [`KvFaultGuardMagic`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#public-members) | Field | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |
-| [`KvOpCheckNetConnect`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#public-members) | Field | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |
-| [`KvOpCheckNetLinkAttach`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#public-members) | Field | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |
-| [`KvOpCheckPciLease`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#public-members) | Field | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |
-| [`KvOpCheckPkgRootRead`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#public-members) | Field | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |
-| [`KvOpGetRecord`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#public-members) | Field | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |
-| [`KvOpInjectFault`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#public-members) | Field | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |
-| [`KvOpPutRecord`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#public-members) | Field | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |
-| [`KvOpQueryInfo`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#public-members) | Field | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |

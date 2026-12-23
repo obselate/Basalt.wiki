@@ -12,7 +12,7 @@ Pure zero-allocation SHA-256 and RSA-2048 PKCS#1 v1.5 pre-execution boot-set ver
 | --- | --- | --- |
 | `RequiredBaseSipCount` | `int` | Exact count of required Base OS Ring-3 SIP executables. |
 
-[HasManifestMarker](#hasmanifestmarker) / [IsBaseSipTag](#isbasesiptag) / [VerifyBootSet](#verifybootset) / [ComputeSha256](#computesha256) / [VerifyRsa2048Sha256Signature](#verifyrsa2048sha256signature)
+[HasManifestMarker](#hasmanifestmarker) / [IsBaseSipTag](#isbasesiptag) / [TryGetSignedLength](#trygetsignedlength) / [VerifyBootSet](#verifybootset) / [ComputeSha256](#computesha256) / [VerifyRsa2048Sha256Signature](#verifyrsa2048sha256signature)
 
 ### HasManifestMarker
 
@@ -42,6 +42,26 @@ Checks whether a staged image tag identifies a verification harness or non-Base 
 | `nameTag` | 8-byte little-endian ASCII image tag. |
 
 **Returns** True when the tag is one of the seven canonical Base OS SIP tags.
+
+### TryGetSignedLength
+
+```csharp
+internal static bool TryGetSignedLength(
+    byte* bootCfgPtr,
+    int bootCfgLen,
+    out int signedLen
+)
+```
+
+Finds the unique `# sig_rsa2048=` line and verifies it is the final line of `BOOT.CFG` with at most one optional CR/LF terminator and no trailing bytes.
+
+| Parameter | Description |
+| --- | --- |
+| `bootCfgPtr` | Pointer to ASCII `BOOT.CFG` bytes. |
+| `bootCfgLen` | Exact byte length of `BOOT.CFG`. |
+| `signedLen` | Receives the signed prefix length immediately preceding `# sig_rsa2048=`. |
+
+**Returns** True when a single final signature line is found with no trailing bytes.
 
 ### VerifyBootSet
 
@@ -126,7 +146,7 @@ Verifies an RSASSA-PKCS1-v1_5 SHA-256 signature against the pinned Basalt DB RSA
 | `TagSupervisor` | `ulong` | 8-byte little-endian ASCII tag for SUPERVISOR.EXE. |
 | `TagXhci` | `ulong` | 8-byte little-endian ASCII tag for XHCI.EXE. |
 
-[Sha256Compress](#sha256compress) / [Rotr32](#rotr32) / [LoadBigEndianToLimbs](#loadbigendiantolimbs) / [StoreLimbsToBigEndian](#storelimbstobigendian) / [CopyLimbs](#copylimbs) / [CompareLimbs](#comparelimbs) / [ComputeMontInv32](#computemontinv32) / [ComputeMontR2](#computemontr2) / [MontMul](#montmul) / [PopulateDbModulusBytes](#populatedbmodulusbytes) / [WriteMod16](#writemod16) / [CheckPeMachine](#checkpemachine) / [MatchSipManifestLine](#matchsipmanifestline) / [SipSlotForTag](#sipslotfortag) / [IsValidVersion](#isvalidversion) / [ConstantTimeEquals32](#constanttimeequals32) / [TryParseHexBytes](#tryparsehexbytes) / [HexValue](#hexvalue) / [EqualsAscii](#equalsascii) / [StartsWithAscii](#startswithascii)
+[Sha256Compress](#sha256compress) / [Rotr32](#rotr32) / [LoadBigEndianToLimbs](#loadbigendiantolimbs) / [StoreLimbsToBigEndian](#storelimbstobigendian) / [CopyLimbs](#copylimbs) / [CompareLimbs](#comparelimbs) / [ComputeMontInv32](#computemontinv32) / [ComputeMontR2](#computemontr2) / [MontMul](#montmul) / [CheckPeMachine](#checkpemachine) / [MatchSipManifestLine](#matchsipmanifestline) / [SipSlotForTag](#sipslotfortag) / [IsValidVersion](#isvalidversion) / [ConstantTimeEquals32](#constanttimeequals32) / [TryParseHexBytes](#tryparsehexbytes) / [HexValue](#hexvalue) / [EqualsAscii](#equalsascii) / [StartsWithAscii](#startswithascii)
 
 ### Sha256Compress
 
@@ -262,33 +282,6 @@ Computes CIOS Montgomery multiplication `a * b * R^-1 mod N`.
 | `n0Inv` | Precomputed `-N[0]^-1 mod 2^32`. |
 | `outRes` | Destination 64-limb product. |
 | `t` | Scratch 130-limb accumulator. |
-
-### PopulateDbModulusBytes
-
-```csharp
-private static void PopulateDbModulusBytes(byte* dst)
-```
-
-Populates the pinned 256-byte big-endian RSA-2048 modulus matching `PeAuthenticodeVerifier.gs`.
-
-| Parameter | Description |
-| --- | --- |
-| `dst` | Destination 256-byte buffer. |
-
-### WriteMod16
-
-```csharp
-private static void WriteMod16(byte* dst, int off, ulong hi, ulong lo)
-```
-
-Writes 16 big-endian bytes into `dst` starting at `off`.
-
-| Parameter | Description |
-| --- | --- |
-| `dst` | Destination buffer. |
-| `off` | Starting byte offset. |
-| `hi` | First 8 big-endian bytes. |
-| `lo` | Second 8 big-endian bytes. |
 
 ### CheckPeMachine
 

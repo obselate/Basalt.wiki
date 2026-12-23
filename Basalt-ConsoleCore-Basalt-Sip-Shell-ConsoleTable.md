@@ -13,7 +13,7 @@ Zero-allocation structured console result holding a typed Table, KeyValue list, 
 | `CellLens` | `int[]` | Valid byte length per cell indexed by row \* MaxCols + col. |
 | `CellNums` | `ulong[]` | Numeric value per cell indexed by row \* MaxCols + col for numeric filtering and sorting. |
 | `CellStride` | `int` | Fixed byte stride per table cell text buffer. |
-| `CellText` | `byte[]` | Packed ASCII cell text (MaxRows \* MaxCols \* CellStride = 16,384 bytes). |
+| `CellText` | `byte[]` | Packed ASCII cell text (MaxRows \* MaxCols \* CellStride = 24,576 bytes). |
 | `ColCount` | `int` | Number of active columns (0..MaxCols). |
 | `ColIsNumeric` | `byte[]` | Non-zero when a column stores numeric values in CellNums for numeric pipe comparisons and sorting. |
 | `ColNameLens` | `int[]` | Valid byte lengths for each column header. |

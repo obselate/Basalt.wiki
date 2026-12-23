@@ -9,7 +9,7 @@ Look up constructors by type name. Leading underscores are ignored when sorting.
 | Initial | Entries |
 | --- | --- |
 | [A](https://github.com/obselate/Basalt/wiki/Internal-API-A) | 254 |
-| [B](https://github.com/obselate/Basalt/wiki/Internal-API-B) | 176 |
+| [B](https://github.com/obselate/Basalt/wiki/Internal-API-B) | 178 |
 | [C](https://github.com/obselate/Basalt/wiki/Internal-API-C) | 312 |
 | [D](https://github.com/obselate/Basalt/wiki/Internal-API-D) | 210 |
 | [E](https://github.com/obselate/Basalt/wiki/Internal-API-E) | 175 |
@@ -23,12 +23,12 @@ Look up constructors by type name. Leading underscores are ignored when sorting.
 | [M](https://github.com/obselate/Basalt/wiki/Internal-API-M) | 273 |
 | [N](https://github.com/obselate/Basalt/wiki/Internal-API-N) | 56 |
 | [O](https://github.com/obselate/Basalt/wiki/Internal-API-O) | 107 |
-| [P](https://github.com/obselate/Basalt/wiki/Internal-API-P) | 326 |
+| [P](https://github.com/obselate/Basalt/wiki/Internal-API-P) | 328 |
 | [Q](https://github.com/obselate/Basalt/wiki/Internal-API-Q) | 31 |
 | [R](https://github.com/obselate/Basalt/wiki/Internal-API-R) | 437 |
-| [S](https://github.com/obselate/Basalt/wiki/Internal-API-S) | 401 |
-| [T](https://github.com/obselate/Basalt/wiki/Internal-API-T) | 286 |
-| [U](https://github.com/obselate/Basalt/wiki/Internal-API-U) | 80 |
+| [S](https://github.com/obselate/Basalt/wiki/Internal-API-S) | 399 |
+| [T](https://github.com/obselate/Basalt/wiki/Internal-API-T) | 288 |
+| [U](https://github.com/obselate/Basalt/wiki/Internal-API-U) | 78 |
 | [V](https://github.com/obselate/Basalt/wiki/Internal-API-V) | 127 |
 | [W](https://github.com/obselate/Basalt/wiki/Internal-API-W) | 88 |
 | [X](https://github.com/obselate/Basalt/wiki/Internal-API-X) | 48 |

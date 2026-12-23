@@ -146,9 +146,10 @@
 | [`Uefi.BasaltSlotRecord`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-BasaltSlotRecord) | 9 |
 | [`Uefi.BasaltSlotState`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-BasaltSlotState) | 13 |
 | [`Uefi.BootSetAuthResult`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-BootSetAuthResult) | 11 |
-| [`Uefi.BootSetAuthenticator`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-BootSetAuthenticator) | 34 |
+| [`Uefi.BootSetAuthenticator`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-BootSetAuthenticator) | 33 |
 | [`Uefi.BootSlotAction`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-BootSlotAction) | 5 |
 | [`Uefi.BootSlotLifecycleState`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-BootSlotLifecycleState) | 5 |
+| [`Uefi.BootTrustAnchor`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-BootTrustAnchor) | 3 |
 | [`Uefi.EfiBootServices`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-EfiBootServices) | 9 |
 | [`Uefi.EfiConfigurationTable`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-EfiConfigurationTable) | 2 |
 | [`Uefi.EfiFileProtocol`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-EfiFileProtocol) | 8 |
@@ -165,10 +166,9 @@
 | [`Uefi.EfiSystemTable`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-EfiSystemTable) | 7 |
 | [`Uefi.EfiTime`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-EfiTime) | 11 |
 | [`Uefi.StagedBootImage`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-StagedBootImage) | 3 |
-| [`Uefi.UefiBootOptionsReader`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiBootOptionsReader) | 3 |
 | [`Uefi.UefiBootVariables`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiBootVariables) | 14 |
 | [`Uefi.UefiEntropyAndTime`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiEntropyAndTime) | 30 |
-| [`Uefi.UefiSipImageReader`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiSipImageReader) | 55 |
+| [`Uefi.UefiSipImageReader`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiSipImageReader) | 54 |
 
 ## Private types
 

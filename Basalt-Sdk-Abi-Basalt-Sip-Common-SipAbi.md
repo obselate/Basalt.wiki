@@ -36,7 +36,7 @@ Inlined compatibility facade exposing [`BasaltAbi`](https://github.com/obselate/
 | `RightsTransfer` | `ulong` | Capability right bit permitting linear IPC handle transfer. |
 | `RightsManage` | `ulong` | Capability right bit permitting authoritative revocation and administration. |
 | `TaskFlagFreezeOnFault` | `ulong` | TaskFlags bit suspending a task on fault for inspection. |
-| `TaskFlagPicoProcess` | `ulong` | TaskFlags bit creating a Stage 4 Pico-process container. |
+| `TaskFlagPicoProcess` | `ulong` | TaskFlags bit creating a Pico-process container. |
 | `TaskFlagBootstrapChannel` | `ulong` | TaskFlags bit atomically moving a bootstrap channel endpoint into slot 0 of the new child task. |
 | `TaskFlagFaultTag` | `ulong` | TaskFlags bit binding a caller-supplied 64-bit launch correlation tag to child FaultRecords. |
 | `TaskFlagResourceQuota` | `ulong` | TaskFlags bit applying inescapable hierarchical subtree frame, handle, and thread quotas encoded in Arg4 and Arg5. |

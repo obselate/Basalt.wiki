@@ -147,7 +147,7 @@ Creates or opens an existing child directory under &lt;paramref name="parentIno"
 private static uint EnsureSystemConfigDir(CommandExecutor exec)
 ```
 
-Ensures `/system/config` exists on BasaltFS v2 and returns its directory inode, or 0 on failure.
+Ensures `/system/config` exists on BasaltFS and returns its directory inode, or 0 on failure.
 
 | Parameter | Description |
 | --- | --- |

@@ -92,7 +92,7 @@ Loads `/system/keys/ca-bundle.der` into NET.IP's WebPKI trust store when present
 | `_emptyPub` | `byte[]` | Reusable empty 2,649-byte key buffer for standalone archive signature inspection. |
 | `_verifyParsed` | `BpkgParsedManifest` | Reusable parsed manifest container for `pkg verify`. |
 
-[AddKvHex](#addkvhex) / [AddKvLiteral](#addkvliteral) / [AddKvSlice](#addkvslice) / [AddKvU64](#addkvu64) / [ApplyPendingCatalogTransaction](#applypendingcatalogtransaction) / [CloseNetSession](#closenetsession) / [ComputeCatalogCrc32](#computecatalogcrc32) / [ExecuteInfo](#executeinfo) / [ExecuteInstallOrUpgrade](#executeinstallorupgrade) / [ExecuteKeys](#executekeys) / [ExecuteList](#executelist) / [ExecutePack](#executepack) / [ExecuteRemove](#executeremove) / [ExecuteRun](#executerun) / [ExecuteSearch](#executesearch) / [ExecuteSync](#executesync) / [ExecuteVerify](#executeverify) / [FormatInstallError](#formatinstallerror) / [FsRenameChildByName](#fsrenamechildbyname) / [FsSyncVolume](#fssyncvolume) / [FsUnlinkChild](#fsunlinkchild) / [KindLabel](#kindlabel) / [LookupChildInode](#lookupchildinode) / [LookupOrMkdirPath](#lookupormkdirpath) / [ParseCatalogTsvLine](#parsecatalogtsvline) / [ParseHttpsUrl](#parsehttpsurl) / [PersistCatalogIndexAndStamp](#persistcatalogindexandstamp) / [ReadCatalogIndexVmo](#readcatalogindexvmo) / [ReadCatalogStampSec](#readcatalogstampsec) / [ReadMemSlice](#readmemslice) / [RecoverPendingCatalogTransaction](#recoverpendingcatalogtransaction) / [ResolveCatalogPackageUrl](#resolvecatalogpackageurl) / [SliceContainsIgnoreCase](#slicecontainsignorecase) / [SlicesEqualIgnoreCase](#slicesequalignorecase) / [TierLabel](#tierlabel)
+[AddKvHex](#addkvhex) / [AddKvLiteral](#addkvliteral) / [AddKvSlice](#addkvslice) / [AddKvU64](#addkvu64) / [ApplyPendingCatalogTransaction](#applypendingcatalogtransaction) / [CloseNetSession](#closenetsession) / [ComputeCatalogCrc32](#computecatalogcrc32) / [ExecuteInfo](#executeinfo) / [ExecuteInstallOrUpgrade](#executeinstallorupgrade) / [ExecuteKeys](#executekeys) / [ExecuteList](#executelist) / [ExecutePack](#executepack) / [ExecuteRemove](#executeremove) / [ExecuteRun](#executerun) / [ExecuteSearch](#executesearch) / [ExecuteSync](#executesync) / [ExecuteVerify](#executeverify) / [FormatInstallError](#formatinstallerror) / [FsRenameChildByName](#fsrenamechildbyname) / [FsSyncVolume](#fssyncvolume) / [FsUnlinkChild](#fsunlinkchild) / [IsValidGitHubSegment](#isvalidgithubsegment) / [KindLabel](#kindlabel) / [LookupChildInode](#lookupchildinode) / [LookupOrMkdirPath](#lookupormkdirpath) / [ParseCatalogTsvLine](#parsecatalogtsvline) / [ParseHttpsUrl](#parsehttpsurl) / [PersistCatalogIndexAndStamp](#persistcatalogindexandstamp) / [ReadCatalogIndexVmo](#readcatalogindexvmo) / [ReadCatalogStampSec](#readcatalogstampsec) / [ReadMemSlice](#readmemslice) / [RecoverPendingCatalogTransaction](#recoverpendingcatalogtransaction) / [ResolveCatalogPackageUrl](#resolvecatalogpackageurl) / [SliceContainsIgnoreCase](#slicecontainsignorecase) / [SlicesEqualIgnoreCase](#slicesequalignorecase) / [TierLabel](#tierlabel) / [TryResolveGitHubPackageUrl](#tryresolvegithubpackageurl)
 
 ### AddKvHex
 
@@ -243,7 +243,7 @@ private static void ExecuteInstallOrUpgrade(
 )
 ```
 
-Executes `pkg install\|upgrade <path-or-https-url> [approve:caps]`, fetching over TLS 1.3 when given an HTTPS URL and installing via `DirOpPkgInstall`.
+Executes `pkg install\|upgrade <path\|https://url\|gh:owner/repo[@tag][/asset]> [approve:caps]`, fetching over TLS 1.3 when given an HTTPS or GitHub release specifier and installing via `DirOpPkgInstall`.
 
 | Parameter | Description |
 | --- | --- |
@@ -369,7 +369,7 @@ private static void ExecuteSync(
 )
 ```
 
-Executes `pkg sync [https://...]` downloading a Tier-1 signed `catalog.bpkg` over TLS 1.3, verifying `BSLTSIG2` Ed448 + ML-DSA-87 and anti-rollback stamp, and persisting `/system/catalog/index.tsv`.
+Executes `pkg sync [https://...]` downloading a Tier-1 signed `catalog.bpkg` over TLS 1.3, verifying `BSLTSIG1` Ed448 + ML-DSA-87 and anti-rollback stamp, and persisting `/system/catalog/index.tsv`.
 
 | Parameter | Description |
 | --- | --- |
@@ -389,7 +389,7 @@ private static void ExecuteVerify(
 )
 ```
 
-Executes `pkg verify <path>` checking `.bpkg` v2 archive SHAKE256 digests, manifest schema, and hybrid Ed448 + ML-DSA-87 (`BSLTSIG2`) signatures without installing.
+Executes `pkg verify <path>` checking `.bpkg` archive SHAKE256 digests, manifest schema, and hybrid Ed448 + ML-DSA-87 (`BSLTSIG1`) signatures without installing.
 
 | Parameter | Description |
 | --- | --- |
@@ -444,7 +444,7 @@ Atomically renames &lt;paramref name="srcName"/&gt; to &lt;paramref name="dstNam
 private static bool FsSyncVolume(CommandExecutor exec)
 ```
 
-Flushes BasaltFS v2 pending transactions cleanly to disk.
+Flushes BasaltFS pending transactions cleanly to disk.
 
 | Parameter | Description |
 | --- | --- |
@@ -467,6 +467,30 @@ Unlinks &lt;paramref name="name"/&gt; under &lt;paramref name="dirIno"/&gt; if p
 | `name` | Filename literal to remove. |
 
 **Returns** True on success.
+
+### IsValidGitHubSegment
+
+```csharp
+private static bool IsValidGitHubSegment(
+    byte[] buf,
+    int off,
+    int len,
+    int maxLen,
+    bool allowDotPlus
+)
+```
+
+Validates one ASCII segment inside a GitHub `owner/repo[@tag][/asset]` reference, rejecting traversal and special URL characters.
+
+| Parameter | Description |
+| --- | --- |
+| `buf` | Input ASCII buffer. |
+| `off` | Segment starting byte offset. |
+| `len` | Segment byte length. |
+| `maxLen` | Maximum allowed segment length. |
+| `allowDotPlus` | True to permit `.`, `_`, and `+` in addition to alphanumeric and `-`. |
+
+**Returns** True when every byte is allowed and the segment is not `.` or `..`.
 
 ### KindLabel
 
@@ -748,3 +772,27 @@ Returns a concise ASCII label for a package signing tier code.
 | `tier` | Signing tier code. |
 
 **Returns** Label string (`tier1-official`, `tier2-publisher`, `tier3-local`, or `unknown`).
+
+### TryResolveGitHubPackageUrl
+
+```csharp
+private static bool TryResolveGitHubPackageUrl(
+    byte[] line,
+    int off,
+    int len,
+    byte[] outUrlBuf,
+    out int outUrlLen
+)
+```
+
+Resolves a `gh:<owner>/<repo>[@<tag>][/<asset>]` or `github:<owner>/<repo>[@<tag>][/<asset>]` shorthand into a canonical GitHub Releases `https://github.com/...` URL.
+
+| Parameter | Description |
+| --- | --- |
+| `line` | Input command line buffer. |
+| `off` | Starting offset of the GitHub reference token. |
+| `len` | Byte length of the GitHub reference token. |
+| `outUrlBuf` | Destination buffer (at least 512 bytes) receiving the resolved HTTPS URL. |
+| `outUrlLen` | Receives exact byte length written to &lt;paramref name="outUrlBuf"/&gt;. |
+
+**Returns** True when the GitHub reference was valid and resolved cleanly.

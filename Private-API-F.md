@@ -14,7 +14,6 @@
 | [`_fatVols`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-VolumeMountTable#private-members) | Field | `Basalt.Sip.Fs.VolumeMountTable` | Basalt.Sip.Fs |
 | [`_faultCount`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-X86-64-IommuHardware#private-members) | Field | `Basalt.Kernel.Arch.X86_64.IommuHardware` | Basalt.Kernel (x64) |
 | [`_faultEp`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-AhciServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.AhciServiceHost` | Basalt.Sip.Supervisor |
-| [`_faultEp`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
 | [`_faultEp`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-IoServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.IoServiceHost` | Basalt.Sip.Supervisor |
 | [`_faultEp`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-PackageServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.PackageServiceHost` | Basalt.Sip.Supervisor |
 | [`_faultEp`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#private-members) | Field | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
@@ -189,6 +188,9 @@
 | [`FormatFreshFat32Esp()`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#formatfreshfat32esp) | Method | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
 | [`FormatFreshVolume()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#formatfreshvolume) | Method | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
 | [`FormatInstallError(int, uint, ConsoleTable)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PkgCommandHandler#formatinstallerror) | Method | `Basalt.Sip.Shell.PkgCommandHandler` | Basalt.ConsoleCore |
+| [`FormatModeAlways`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#private-members) | Field | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
+| [`FormatModeNever`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#private-members) | Field | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
+| [`FormatModeOnlyIfBlank`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#private-members) | Field | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
 | [`FormatQrPayloadInto(byte*, int, FlightRecorderPage*, string, ulong, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Audit-FlightRecorder#formatqrpayloadinto) | Method | `Basalt.Kernel.Audit.FlightRecorder` | Basalt.Kernel (ARM64) |
 | [`FormatQrPayloadInto(byte*, int, FlightRecorderPage*, string, ulong, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Audit-FlightRecorder#formatqrpayloadinto) | Method | `Basalt.Kernel.Audit.FlightRecorder` | Basalt.Kernel (x64) |
 | [`FormatSlpt2MLeafEntry(ulong, DmaRights)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Io-IommuDomainStore#formatslpt2mleafentry) | Method | `Basalt.Kernel.Io.IommuDomainStore` | Basalt.Kernel (ARM64) |

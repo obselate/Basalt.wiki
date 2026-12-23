@@ -58,7 +58,7 @@ Processes one packed key event while the pager or editor is open.
 | Parameter | Description |
 | --- | --- |
 | `packedEvent` | Packed `(mods << 16) \| keyCode` key event. |
-| `exec` | Active command executor for saving edits to BasaltFS v2. |
+| `exec` | Active command executor for saving edits to BasaltFS. |
 | `dirty` | Set true when the display or UART view should refresh. |
 
 **Returns** True while the modal session remains open, or false once closed.
@@ -73,7 +73,7 @@ Opens &lt;paramref name="pathBuf"/&gt; in read-only pager (`ModeView`) or read-w
 
 | Parameter | Description |
 | --- | --- |
-| `exec` | Active command executor providing BasaltFS v2 file I/O. |
+| `exec` | Active command executor providing BasaltFS file I/O. |
 | `mode` | Requested modal mode (`ModeView` or `ModeEdit`). |
 | `pathBuf` | Normalized target path bytes. |
 | `pathLen` | Valid byte length of &lt;paramref name="pathBuf"/&gt;. |
@@ -148,7 +148,7 @@ Processes one key event in interactive text editor mode.
 | --- | --- |
 | `code` | Low 16-bit ASCII or special key code. |
 | `ctrlHeld` | True when Control is held. |
-| `exec` | Active command executor for BasaltFS v2 persistence. |
+| `exec` | Active command executor for BasaltFS persistence. |
 | `dirty` | Set true when repaint is required. |
 
 **Returns** True while the editor remains open, or false on quit.
@@ -212,7 +212,7 @@ Normalizes CR+LF pairs in-place into single LF bytes so line navigation stays co
 private void SaveActiveFile(CommandExecutor exec)
 ```
 
-Persists the active editor buffer to BasaltFS v2 using &lt;paramref name="exec"/&gt;.
+Persists the active editor buffer to BasaltFS using &lt;paramref name="exec"/&gt;.
 
 | Parameter | Description |
 | --- | --- |

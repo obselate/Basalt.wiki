@@ -4,7 +4,7 @@
 
 **Declared access** `public`
 
-Crash-consistent BasaltFS v2 volume manager with A/B Copy-on-Write superblocks, 128 MB allocation groups up to 16 TB, 3-level CoW inode radix trees, inline+tree extents, 255-byte UTF-8 directories, scoped directory containment, bounded VMO page cache, and multi-GB chunked streaming I/O.
+Crash-consistent BasaltFS volume manager with A/B Copy-on-Write superblocks, 128 MB allocation groups up to 16 TB, 3-level CoW inode radix trees, inline+tree extents, 255-byte UTF-8 directories, scoped directory containment, bounded VMO page cache, and multi-GB chunked streaming I/O.
 
 ## Public members
 
@@ -16,7 +16,7 @@ Crash-consistent BasaltFS v2 volume manager with A/B Copy-on-Write superblocks, 
 | `InodeSystem` | `uint` | Pinned protected "/system" directory inode identifier. |
 | `InodeUsers` | `uint` | Pinned protected "/users" directory inode identifier. |
 | `InodeVolumes` | `uint` | Pinned protected "/volumes" directory inode identifier. |
-| `SuperblockMagic` | `ulong` | Magic signature identifying a formatted BasaltFS v2 superblock. |
+| `SuperblockMagic` | `ulong` | Magic signature identifying a formatted BasaltFS superblock. |
 
 [Constructor](#constructor) / [Constructor (2)](#constructor-2) / [AbortWriteStream](#abortwritestream) / [CommitWriteStream](#commitwritestream) / [FormatVolume](#formatvolume) / [GetBackendTag](#getbackendtag) / [HasActiveStreams](#hasactivestreams) / [InitializeAndMount](#initializeandmount) / [InitializeSecondaryMount](#initializesecondarymount) / [IsInSubtree](#isinsubtree) / [IsLiveDirectoryInSubtree](#islivedirectoryinsubtree) / [IsReadOnly](#isreadonly) / [ListDirectoryLegacy](#listdirectorylegacy) / [ListDirectoryUtf8](#listdirectoryutf8) / [LookupPath](#lookuppath) / [MakeDirectory](#makedirectory) / [OnClientDisconnected](#onclientdisconnected) / [OpenFileReadOnlyVmo](#openfilereadonlyvmo) / [OpenWriteStream](#openwritestream) / [QueryBackend](#querybackend) / [QueryTimestamps](#querytimestamps) / [ReadBlocks4K](#readblocks4k) / [ReadFileRange](#readfilerange) / [RemountFromDisk](#remountfromdisk) / [RemoveDirectory](#removedirectory) / [RenameEntry](#renameentry) / [SetAllocGroupHint](#setallocgrouphint) / [Shutdown](#shutdown) / [SimulatePowerLossAndRecover](#simulatepowerlossandrecover) / [StatEntry](#statentry) / [StatVolume](#statvolume) / [SyncVolume](#syncvolume) / [UnlinkFile](#unlinkfile) / [WriteBlocks4K](#writeblocks4k) / [WriteFileFromVmo](#writefilefromvmo) / [WriteStreamChunk](#writestreamchunk)
 
@@ -26,7 +26,7 @@ Crash-consistent BasaltFS v2 volume manager with A/B Copy-on-Write superblocks, 
 public BasaltFsVolume(ulong dirEp, ulong dirRingVaddr, ulong preferredBackendTag)
 ```
 
-Initializes a new unmounted root BasaltFS v2 volume manager bound to the Supervisor directory channel.
+Initializes a new unmounted root BasaltFS volume manager bound to the Supervisor directory channel.
 
 | Parameter | Description |
 | --- | --- |
@@ -48,7 +48,7 @@ public BasaltFsVolume(
 )
 ```
 
-Initializes a secondary mounted BasaltFS v2 volume manager isolated at slot offset &lt;paramref name="slotIndex"/&gt; (`1..4`).
+Initializes a secondary mounted BasaltFS volume manager isolated at slot offset &lt;paramref name="slotIndex"/&gt; (`1..4`).
 
 | Parameter | Description |
 | --- | --- |
@@ -105,7 +105,7 @@ Atomically links and commits an open write stream into its target directory via 
 public int FormatVolume(ulong confirmMagic)
 ```
 
-Formats a clean BasaltFS v2 volume with the 5 protected root directories after verifying confirmation magic.
+Formats a clean BasaltFS volume with the 5 protected root directories after verifying confirmation magic, reconnecting a held unrecognized physical disk when active.
 
 | Parameter | Description |
 | --- | --- |
@@ -139,9 +139,9 @@ Returns true when at least one uncommitted write stream is open on this volume.
 public bool InitializeAndMount()
 ```
 
-Allocates internal VMOs, connects to the authorized block driver, and mounts or auto-formats BasaltFS v2.
+Allocates internal VMOs, connects to the authorized block driver, and mounts BasaltFS, auto-formatting only if blocks 0 and 1 are entirely zero or falling back to temporary RAM storage without modifying an unrecognized physical partition.
 
-**Returns** True when the volume is mounted and ready for filesystem operations.
+**Returns** True when either the physical volume or temporary storage fallback is mounted and ready.
 
 ### InitializeSecondaryMount
 
@@ -149,11 +149,11 @@ Allocates internal VMOs, connects to the authorized block driver, and mounts or 
 public bool InitializeSecondaryMount(bool allowFormat)
 ```
 
-Allocates internal VMOs, attaches the block backend or RAM VMO, and mounts BasaltFS v2 with optional initial format.
+Allocates internal VMOs, attaches the block backend or RAM VMO, and mounts BasaltFS with optional explicit initial format.
 
 | Parameter | Description |
 | --- | --- |
-| `allowFormat` | True to format a clean BasaltFS v2 volume when neither superblock is valid and the mount is writable. |
+| `allowFormat` | True when the caller supplied FormatConfirmMagic to authorize formatting an unformatted writable secondary mount. |
 
 **Returns** True when the volume is mounted and ready for filesystem operations.
 
@@ -756,6 +756,11 @@ Appends up to 4 MB of chunk data from &lt;paramref name="chunkVmoGrant"/&gt; ont
 | `DataTransferStagingPage` | `ulong` | Starting 4 KB page index inside &lt;see cref="DmaStagingBase"/&gt; reserved for bulk file data DMA transfers (pages 2..129). |
 | `DmaStagingBase` | `ulong` | Virtual base address for the 2 MB DMA staging and metadata cache VMO (512 pages). |
 | `DmaStagingBytes` | `ulong` | Total byte length of the DMA staging and metadata cache VMO (2 MB = 512 pages). |
+| `FormatModeAlways` | `uint` | Mount format policy always formatting after explicit caller confirmation. |
+| `FormatModeNever` | `uint` | Mount format policy never formatting an unrecognized volume. |
+| `FormatModeOnlyIfBlank` | `uint` | Mount format policy formatting only when both superblock blocks (0 and 1) are entirely zero. |
+| `HeldRamFallbackBytes` | `ulong` | Fallback temporary RAM volume size if task quota rejects 16 MB (4 MB). |
+| `HeldRamPrimaryBytes` | `ulong` | Primary temporary RAM volume size used when a physical BasaltFS partition is unrecognized (16 MB). |
 | `MaxCachedFiles` | `int` | Maximum simultaneously cached root file VMOs retained by FS.EXE to stay well below the task handle ceiling. |
 | `MaxStreamChunkBytes` | `ulong` | Maximum single streaming read or write chunk VMO byte size (4 MB). |
 | `MaxTransferChunkBlocks4K` | `uint` | Maximum 4 KB blocks transferred in a single NVMe/AHCI/USB block RPC chunk (128 blocks = 512 KB). |
@@ -779,6 +784,8 @@ Appends up to 4 MB of chunk data from &lt;paramref name="chunkVmoGrant"/&gt; ont
 | `_dmaBufSlot` | `ulong` | Registered buffer slot index on the block service for &lt;see cref="_dmaVmo"/&gt;. |
 | `_dmaVmo` | `ulong` | Root 2 MB DMA staging and metadata cache VMO handle. |
 | `_generation` | `ulong` | Committed A/B superblock generation counter. |
+| `_heldBackendTag` | `ulong` | Physical block service tag remembered while &lt;see cref="_heldUnrecognizedDisk"/&gt; is active. |
+| `_heldUnrecognizedDisk` | `bool` | True when an unrecognized physical BasaltFS volume was left untouched and temporary RAM storage is active. |
 | `_inodes` | `InodeTree` | Uniform 3-level Copy-on-Write inode radix tree. |
 | `_metaCache` | `MetadataBlockCache` | Zero-copy DMA-resident Copy-on-Write metadata block cache. |
 | `_nextReqId` | `ulong` | Running client RPC correlation counter. |
@@ -789,7 +796,7 @@ Appends up to 4 MB of chunk data from &lt;paramref name="chunkVmoGrant"/&gt; ont
 | `_readOnly` | `bool` | True when this mounted volume enforces strict read-only access. |
 | `_streams` | `FsWriteStreamTable` | Concurrent chunked write-stream state table. |
 
-[CommitMetadataAtomic](#commitmetadataatomic) / [ConnectBlockService](#connectblockservice) / [CreateDirectoryInternal](#createdirectoryinternal) / [DisconnectBlockSession](#disconnectblocksession) / [ExecuteBlockIoWithRetry](#executeblockiowithretry) / [ExtractLeafNameToScratch](#extractleafnametoscratch) / [ExtractPathToScratch](#extractpathtoscratch) / [FindCachedVmo](#findcachedvmo) / [FinishMutationCommit](#finishmutationcommit) / [FlushDisk](#flushdisk) / [FormatFreshVolume](#formatfreshvolume) / [GetParentInode](#getparentinode) / [InsertCachedInode](#insertcachedinode) / [InvalidateAllCaches](#invalidateallcaches) / [InvalidateCachedInode](#invalidatecachedinode) / [IsValidSuperblock](#isvalidsuperblock) / [MountOrFormatInternal](#mountorformatinternal) / [NextReqId](#nextreqid) / [WriteLiteralBytes](#writeliteralbytes)
+[CommitMetadataAtomic](#commitmetadataatomic) / [ConnectBlockService](#connectblockservice) / [CreateDirectoryInternal](#createdirectoryinternal) / [DisconnectBlockSession](#disconnectblocksession) / [EnterHeldTemporaryStorageMode](#enterheldtemporarystoragemode) / [ExecuteBlockIoWithRetry](#executeblockiowithretry) / [ExtractLeafNameToScratch](#extractleafnametoscratch) / [ExtractPathToScratch](#extractpathtoscratch) / [FindCachedVmo](#findcachedvmo) / [FinishMutationCommit](#finishmutationcommit) / [FlushDisk](#flushdisk) / [FormatFreshVolume](#formatfreshvolume) / [GetParentInode](#getparentinode) / [InsertCachedInode](#insertcachedinode) / [InvalidateAllCaches](#invalidateallcaches) / [InvalidateCachedInode](#invalidatecachedinode) / [IsValidSuperblock](#isvalidsuperblock) / [MountOrFormatInternal](#mountorformatinternal) / [NextReqId](#nextreqid) / [WriteLiteralBytes](#writeliteralbytes)
 
 ### CommitMetadataAtomic
 
@@ -842,6 +849,16 @@ private void DisconnectBlockSession()
 ```
 
 Closes the active block backend session endpoint and unmaps its 4 KB session ring VMO.
+
+### EnterHeldTemporaryStorageMode
+
+```csharp
+private bool EnterHeldTemporaryStorageMode()
+```
+
+Disconnects an unrecognized physical disk without writing to it, allocates a private temporary RAM VMO, and formats temporary storage so the console boots safely.
+
+**Returns** True when temporary memory storage was initialized and formatted cleanly.
 
 ### ExecuteBlockIoWithRetry
 
@@ -957,7 +974,7 @@ Issues BlkOpFlush to the connected block driver with automatic reconnect on driv
 private bool FormatFreshVolume()
 ```
 
-Initializes a clean BasaltFS v2 volume with the 5 protected top-level directories (/system, /pkgs, /apps, /users, /volumes) plus standard bootstrap subdirectories and commits Generation 1.
+Initializes a clean BasaltFS volume with the 5 protected top-level directories (/system, /pkgs, /apps, /users, /volumes) plus standard bootstrap subdirectories and commits Generation 1.
 
 **Returns** True when the formatted volume committed durably to disk.
 
@@ -1015,7 +1032,7 @@ Invalidates and revokes the cached root file VMO for &lt;paramref name="inodeId"
 private bool IsValidSuperblock(ulong sbVaddr)
 ```
 
-Validates magic, generation, geometry, root pointers, and 64-bit FNV-1a checksum of a 4 KB BasaltFS v2 superblock page.
+Validates magic, generation, geometry, root pointers, and 64-bit FNV-1a checksum of a 4 KB BasaltFS superblock page.
 
 | Parameter | Description |
 | --- | --- |
@@ -1026,14 +1043,15 @@ Validates magic, generation, geometry, root pointers, and 64-bit FNV-1a checksum
 ### MountOrFormatInternal
 
 ```csharp
-private bool MountOrFormatInternal(bool allowFormat)
+private bool MountOrFormatInternal(uint formatMode, bool allowHeldFallback)
 ```
 
-Reads Superblocks A and B, mounts the highest valid BasaltFS v2 generation, or formats a fresh volume if &lt;paramref name="allowFormat"/&gt; is true.
+Reads Superblocks A and B, mounts the highest valid BasaltFS generation, formats only according to &lt;paramref name="formatMode"/&gt;, or enters temporary RAM storage without writing to an unrecognized physical disk.
 
 | Parameter | Description |
 | --- | --- |
-| `allowFormat` | True to format a clean BasaltFS v2 volume when neither superblock is valid. |
+| `formatMode` | FormatModeNever, FormatModeOnlyIfBlank, or FormatModeAlways. |
+| `allowHeldFallback` | True on the root boot mount to fall back to private temporary RAM storage when a physical partition is unrecognized or unreadable. |
 
 **Returns** True when the volume is mounted cleanly.
 

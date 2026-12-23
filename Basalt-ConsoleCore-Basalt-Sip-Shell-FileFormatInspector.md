@@ -29,8 +29,6 @@ Deterministic file format classifier inspecting actual magic headers and UTF-8 b
 | `FormatZip` | `uint` | Format code for a ZIP archive. |
 | `FormatZstd` | `uint` | Format code for a Zstandard compressed stream. |
 
-[Classify](#classify) / [DefaultHandler](#defaulthandler) / [FormatLabel](#formatlabel) / [IsTextFormat](#istextformat) / [VerifySelfTest](#verifyselftest)
-
 ### Classify
 
 ```csharp
@@ -88,20 +86,6 @@ Returns true when &lt;paramref name="code"/&gt; is human-readable UTF-8 text or 
 | `code` | Format code returned by &lt;see cref="Classify"/&gt;. |
 
 **Returns** True when safe to display directly as terminal text.
-
-### VerifySelfTest
-
-```csharp
-public static bool VerifySelfTest(ulong scratchVaddr)
-```
-
-Runs deterministic self-verification across BPKG, ELF64, PE32+, PNG, UTF-8 text, and raw binary headers using &lt;paramref name="scratchVaddr"/&gt;.
-
-| Parameter | Description |
-| --- | --- |
-| `scratchVaddr` | Mapped writable 4 KB Ring-3 scratch page. |
-
-**Returns** True when every format header classification matches expected outputs.
 
 ## Private members
 

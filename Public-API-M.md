@@ -48,7 +48,6 @@
 | [`MatchesRxEvent(int, uint, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbEthernetAdapter#matchesrxevent) | Method | `Basalt.Sip.UsbInput.UsbEthernetAdapter` | Basalt.Sip.UsbInput |
 | [`MaxArchiveBytes`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#public-members) | Field | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |
 | [`MaxArchiveFiles`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#public-members) | Field | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |
-| [`MaxArgvBlobBytes`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
 | [`MaxBatchItems`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ShellContext#public-members) | Field | `Basalt.Sip.Shell.ShellContext` | Basalt.ConsoleCore |
 | [`MaxBlockClients`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbMassStorage#public-members) | Field | `Basalt.Sip.UsbInput.UsbMassStorage` | Basalt.Sip.UsbInput |
 | [`MaxBufferBytes`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsolePagerEditor#public-members) | Field | `Basalt.Sip.Shell.ConsolePagerEditor` | Basalt.ConsoleCore |
@@ -74,7 +73,6 @@
 | [`MaxPagesPerBuffer`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-BlockDeviceGeometry#public-members) | Field | `Basalt.Sdk.Driver.BlockDeviceGeometry` | Basalt.Sdk |
 | [`MaxPathBytes`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#public-members) | Field | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |
 | [`MaxPayloadBytes`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-QrCodeV4#public-members) | Field | `Basalt.ZeroCore.QrCodeV4` | Basalt.ZeroCore |
-| [`MaxPicoSections`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#public-members) | Field | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
 | [`MaxPrdtPages`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-AhciDriver-AhciController#public-members) | Field | `Basalt.Sip.AhciDriver.AhciController` | Basalt.Sip.AhciDriver |
 | [`MaxRootCas`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-X509WebPkiVerifier#public-members) | Field | `Basalt.Sip.Network.X509WebPkiVerifier` | Basalt.Sip.Network |
 | [`MaxRows`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsoleTable#public-members) | Field | `Basalt.Sip.Shell.ConsoleTable` | Basalt.ConsoleCore |
@@ -83,7 +81,6 @@
 | [`MaxScaledPackages`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-PackageServiceHost#public-members) | Field | `Basalt.Sip.Supervisor.PackageServiceHost` | Basalt.Sip.Supervisor |
 | [`MaxSockets`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-TcpConnection#public-members) | Field | `Basalt.Sip.Network.TcpConnection` | Basalt.Sip.Network |
 | [`MaxStages`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ParsedCommandLine#public-members) | Field | `Basalt.Sip.Shell.ParsedCommandLine` | Basalt.ConsoleCore |
-| [`MaxStdoutBlobBytes`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
 | [`MaxStreams`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-FsWriteStreamTable#public-members) | Field | `Basalt.Sip.Fs.FsWriteStreamTable` | Basalt.Sip.Fs |
 | [`MaxTokens`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ParsedCommandStage#public-members) | Field | `Basalt.Sip.Shell.ParsedCommandStage` | Basalt.ConsoleCore |
 | [`MaxTrackedSections`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-Ring3PeChildLauncher#public-members) | Field | `Basalt.Sip.Supervisor.Ring3PeChildLauncher` | Basalt.Sip.Supervisor |

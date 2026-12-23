@@ -174,13 +174,13 @@ Runs a complete USB BOT CBW -&gt; optional Data -&gt; CSW transaction over xHCI 
 private static bool InspectGptForBasaltPartition(ulong totalDeviceBlocks)
 ```
 
-Reads LBA 0 and GPT headers strictly read-only to authorize a whole-disk BasaltFS v2 volume or dedicated BasaltFS GPT partition.
+Reads LBA 0 and GPT headers strictly read-only to authorize a whole-disk BasaltFS volume or dedicated BasaltFS GPT partition.
 
 | Parameter | Description |
 | --- | --- |
 | `totalDeviceBlocks` | Total logical blocks reported by SCSI READ CAPACITY. |
 
-**Returns** True when a whole-disk BasaltFS v2 superblock or a dedicated GPT BasaltFS partition of at least 16 MB was located.
+**Returns** True when a whole-disk BasaltFS superblock or a dedicated GPT BasaltFS partition of at least 16 MB was located.
 
 ### ReadBe32
 

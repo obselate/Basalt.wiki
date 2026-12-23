@@ -6,5 +6,5 @@
 
 | Type | Members |
 | --- | --- |
-| [`AhciController`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-AhciDriver-AhciController) | 20 |
+| [`AhciController`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-AhciDriver-AhciController) | 21 |
 | [`AhciDriverProgram`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-AhciDriver-AhciDriverProgram) | 11 |

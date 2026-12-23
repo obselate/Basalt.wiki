@@ -20,7 +20,7 @@ Holds per-processor kernel state addressed directly through GS base (gs:\[0x00..
 | `CpuId` | `uint` | Zero-based logical processor index assigned by Basalt. |
 | `ApicId` | `uint` | Hardware Local APIC identifier for this processor. |
 | `ActiveCr3` | `ulong` | Physical PML4 base currently active in CR3 on this processor. |
-| `HeldLockRankMask` | `byte` | Bitmask of lock ranks currently held on this processor for lock order enforcement. |
+| `HeldLockRankMask` | `byte` | Bitmask of lock ranks currently held on this processor for lock-rank order enforcement. |
 | `ReschedPending` | `byte` | Non-zero when a timer or reschedule interrupt arrived while this processor was in Ring 0 and must preempt before returning to Ring 3. |
 | `TimerIrqCount` | `ulong` | Cumulative count of Local APIC timer interrupts handled on this core. |
 | `PreemptCount` | `ulong` | Cumulative count of Ring-3 thread preemptions executed on this core. |

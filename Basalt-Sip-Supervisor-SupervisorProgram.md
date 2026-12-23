@@ -8,13 +8,6 @@ Ring-3 G# production root Supervisor SIP bootstrapping Basalt OS services from B
 
 ## Public members
 
-| Field | Type | Description |
-| --- | --- | --- |
-| `DiagRelocatedBase` | `ulong` | Explicit relocated virtual base address used to prove Ring-3 PE32+ DIR64 relocation on DIAG.EXE. |
-| `ImageTagDiag` | `ulong` | 8-byte ASCII image tag identifying DIAG.EXE in BasaltBootInfo. |
-
-[FindBootImage](#findbootimage) / [FindNvmeBootDevice](#findnvmebootdevice) / [GetSelfTestChildEnd](#getselftestchildend) / [GetSelfTestChildStart](#getselftestchildstart) / [Main](#main)
-
 ### FindBootImage
 
 ```csharp
@@ -59,26 +52,6 @@ Searches the BasaltBootInfo device directory for the PCIe NVMe controller entry 
 
 **Returns** True when a valid NVMe controller descriptor was found.
 
-### GetSelfTestChildEnd
-
-```csharp
-public static ulong GetSelfTestChildEnd()
-```
-
-Returns the exclusive ending Ring-3 virtual address of SupSelfTestChildEnd.
-
-**Returns** Exclusive end address of the raw self-test child payload.
-
-### GetSelfTestChildStart
-
-```csharp
-public static ulong GetSelfTestChildStart()
-```
-
-Returns the starting Ring-3 virtual address of SupSelfTestChildStart.
-
-**Returns** Starting address of the raw self-test child payload.
-
 ### Main
 
 ```csharp
@@ -94,40 +67,6 @@ Entry point invoked by SipStart with BasaltBootInfo and root system control VMO 
 
 ## Private members
 
-[PrewarmSysqualScratchPageTables](#prewarmsysqualscratchpagetables) / [RunBootDiagnostics](#runbootdiagnostics) / [RunBootSelfCheck](#runbootselfcheck) / [RunRootBootSupervisor](#runrootbootsupervisor) / [TouchSysqualWindow](#touchsysqualwindow) / [VerifyBootImageInventory](#verifybootimageinventory)
-
-### PrewarmSysqualScratchPageTables
-
-```csharp
-private static void PrewarmSysqualScratchPageTables()
-```
-
-Pre-allocates intermediate user page-table frames for fixed Supervisor qualification scratch windows before baseline audit capture.
-
-### RunBootDiagnostics
-
-```csharp
-private static bool RunBootDiagnostics(
-    ulong bootInfoVaddr,
-    ulong resultVaddr,
-    out ulong outGopOk,
-    out ulong outGpuOk,
-    out ulong outDiagOk
-)
-```
-
-Launches DIAG.EXE relocated at 0x0000_0002_4000_0000, transfers result, BootInfo, and GOP handles, waits for completion, and reclaims all child resources.
-
-| Parameter | Description |
-| --- | --- |
-| `bootInfoVaddr` | Mapped BasaltBootInfo virtual base address. |
-| `resultVaddr` | Root supervisor result telemetry VMO virtual base address. |
-| `outGopOk` | Receives 1 when GOP WC framebuffer handoff and readback succeeded. |
-| `outGpuOk` | Receives 1 when PCI Class 0x03 display discovery succeeded. |
-| `outDiagOk` | Receives 1 when all Ring-3 managed runtime and large-VMO checks succeeded. |
-
-**Returns** True when DIAG.EXE passed and all handles and section VMOs were reclaimed cleanly.
-
 ### RunBootSelfCheck
 
 ```csharp
@@ -141,7 +80,7 @@ private static void RunBootSelfCheck(
 )
 ```
 
-Verifies BasaltBootInfo inventory, boots interactive Base OS or runs automated qualification, emits telemetry, and enters service loop or halts.
+Verifies BasaltBootInfo inventory, boots Base OS services and console, emits telemetry, and enters the supervisor service loop or halts in hwcheck mode.
 
 | Parameter | Description |
 | --- | --- |
@@ -158,25 +97,12 @@ Verifies BasaltBootInfo inventory, boots interactive Base OS or runs automated q
 private static void RunRootBootSupervisor(ulong bootInfoVaddr, ulong resultVaddr)
 ```
 
-Validates BasaltBootInfo v1 and runs either live interactive Base OS boot or automated system qualification.
+Validates BasaltBootInfo v1 and boots the Base OS services and console.
 
 | Parameter | Description |
 | --- | --- |
 | `bootInfoVaddr` | Virtual base address of the read-only BasaltBootInfo VMO. |
 | `resultVaddr` | Virtual base address of the 4 KB root control VMO. |
-
-### TouchSysqualWindow
-
-```csharp
-private static void TouchSysqualWindow(ulong vmo, ulong vaddr)
-```
-
-Maps and unmaps one 4 KB page at &lt;paramref name="vaddr"/&gt; to materialize its intermediate page-table frame.
-
-| Parameter | Description |
-| --- | --- |
-| `vmo` | Temporary 4 KB VMO handle. |
-| `vaddr` | 4 KB-aligned Ring-3 scratch virtual address. |
 
 ### VerifyBootImageInventory
 

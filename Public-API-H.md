@@ -15,8 +15,6 @@
 | [`HandleAcquireGopFramebuffer(ulong, uint, out ulong, out ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-PackageServiceHost#handleacquiregopframebuffer) | Method | `Basalt.Sip.Supervisor.PackageServiceHost` | Basalt.Sip.Supervisor |
 | [`HandleBackgroundFrame(ulong, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-IpStackState#handlebackgroundframe) | Method | `Basalt.Sip.Network.IpStackState` | Basalt.Sip.Network |
 | [`HandleBlockRequest(int, bool, ulong, uint, ulong, ulong, ulong, ulong, out ulong, out ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbMassStorage#handleblockrequest) | Method | `Basalt.Sip.UsbInput.UsbMassStorage` | Basalt.Sip.UsbInput |
-| [`HandleGpuAcquirePciDevice(ulong, uint, ulong, ulong, out ulong, out ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#handlegpuacquirepcidevice) | Method | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`HandleGpuQueryPciDeviceBars(ulong, ulong, out ulong, out ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#handlegpuquerypcidevicebars) | Method | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
 | [`HandleKeyEvent(uint, CommandExecutor, ref bool)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsolePagerEditor#handlekeyevent) | Method | `Basalt.Sip.Shell.ConsolePagerEditor` | Basalt.ConsoleCore |
 | [`HandleListMounts(ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-VolumeMountTable#handlelistmounts) | Method | `Basalt.Sip.Fs.VolumeMountTable` | Basalt.Sip.Fs |
 | [`HandleListServices(ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#handlelistservices) | Method | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
@@ -51,6 +49,7 @@
 | [`HasDispatchMapFlag`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-Internal-Runtime-MethodTable#public-members) | Field | `Internal.Runtime.MethodTable` | Basalt.ZeroCore |
 | [`HasFinalizer`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-Internal-Runtime-MethodTable#public-members) | Property | `Internal.Runtime.MethodTable` | Basalt.ZeroCore |
 | [`HasFinalizerFlag`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-Internal-Runtime-MethodTable#public-members) | Field | `Internal.Runtime.MethodTable` | Basalt.ZeroCore |
+| [`HasForeignOverflow()`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-DiskProvisionGuard#hasforeignoverflow) | Method | `Basalt.Sip.Common.DiskProvisionGuard` | Basalt.BaseInternal |
 | [`HashCode`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-Internal-Runtime-MethodTable#public-members) | Field | `Internal.Runtime.MethodTable` | Basalt.ZeroCore |
 | [`HasModBits`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-HidPipeFormat#public-members) | Field | `Basalt.Sip.UsbInput.HidPipeFormat` | Basalt.Sip.UsbInput |
 | [`HasPendingFaultForTag(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#haspendingfaultfortag) | Method | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
@@ -68,6 +67,8 @@
 | [`HeapReleaseRaw(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-BasaltAbi#heapreleaseraw) | Method | `Basalt.Sdk.Abi.BasaltAbi` | Basalt.Sdk.Abi |
 | [`HeapReleaseRaw(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-Basalt-Sip-Common-SipAbi#heapreleaseraw) | Method | `Basalt.Sip.Common.SipAbi` | Basalt.Sdk.Abi |
 | [`Height`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-GopFramebuffer#public-members) | Property | `Basalt.Sdk.Driver.GopFramebuffer` | Basalt.Sdk |
+| [`HeldDiskKind`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandExecutor#public-members) | Field | `Basalt.Sip.Shell.CommandExecutor` | Basalt.ConsoleCore |
+| [`HeldVolumeSerialMagic`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`HidDriverBridge`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-HidDriverBridge) | Type | `Basalt.Sdk.Driver.HidDriverBridge` | Basalt.Sdk |
 | [`HidEp`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandExecutor#public-members) | Field | `Basalt.Sip.Shell.CommandExecutor` | Basalt.ConsoleCore |
 | [`HidIn`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-ServiceTags#public-members) | Field | `Basalt.Sdk.Abi.ServiceTags` | Basalt.Sdk.Abi |

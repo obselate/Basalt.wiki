@@ -4,7 +4,7 @@
 
 **Declared access** `public`
 
-Pure-G# FIPS 180-4 SHA-256, SHA-512, and RFC 8032 Ed25519 key generation, signing, and strict verification for `.bpkg` bundles.
+FIPS 180-4 SHA-256, SHA-512, and RFC 8032 Ed25519 key generation, signing, and strict verification for `.bpkg` bundles. Ed25519 arithmetic follows TweetNaCl (public domain). See THIRD-PARTY-NOTICES.txt.
 
 ## Public members
 

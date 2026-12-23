@@ -6,5 +6,5 @@
 
 | Type | Members |
 | --- | --- |
-| [`NvmeBlockService`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-NvmeDriver-NvmeBlockService) | 23 |
+| [`NvmeBlockService`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-NvmeDriver-NvmeBlockService) | 24 |
 | [`NvmeDriverProgram`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-NvmeDriver-NvmeDriverProgram) | 36 |

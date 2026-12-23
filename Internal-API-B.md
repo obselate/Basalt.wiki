@@ -124,6 +124,8 @@
 | [`BootSlotAction`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-BootSlotAction) | Type | `Basalt.Kernel.Uefi.BootSlotAction` | Basalt.Kernel (x64) |
 | [`BootSlotLifecycleState`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-BootSlotLifecycleState) | Type | `Basalt.Kernel.Uefi.BootSlotLifecycleState` | Basalt.Kernel (ARM64) |
 | [`BootSlotLifecycleState`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-BootSlotLifecycleState) | Type | `Basalt.Kernel.Uefi.BootSlotLifecycleState` | Basalt.Kernel (x64) |
+| [`BootTrustAnchor`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-BootTrustAnchor) | Type | `Basalt.Kernel.Uefi.BootTrustAnchor` | Basalt.Kernel (ARM64) |
+| [`BootTrustAnchor`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-BootTrustAnchor) | Type | `Basalt.Kernel.Uefi.BootTrustAnchor` | Basalt.Kernel (x64) |
 | [`BootUtcSeconds`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Capabilities-BasaltBootPlatformExt#internal-members) | Field | `Basalt.Kernel.Capabilities.BasaltBootPlatformExt` | Basalt.Kernel (ARM64) |
 | [`BootUtcSeconds`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Capabilities-BasaltBootPlatformExt#internal-members) | Field | `Basalt.Kernel.Capabilities.BasaltBootPlatformExt` | Basalt.Kernel (x64) |
 | [`BootUtcSeconds`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiEntropyAndTime#internal-members) | Field | `Basalt.Kernel.Uefi.UefiEntropyAndTime` | Basalt.Kernel (ARM64) |

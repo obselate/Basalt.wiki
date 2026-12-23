@@ -34,15 +34,14 @@
 | [`VerifyDescriptorRingSelfTest(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-RealtekPciNicDevice#verifydescriptorringselftest) | Method | `Basalt.Sip.Network.RealtekPciNicDevice` | Basalt.Sip.Network |
 | [`VerifyEcdsaP256(byte[], int, byte[], byte[], int, int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-WebPkiEcdsaAndRsa#verifyecdsap256) | Method | `Basalt.Sip.Network.WebPkiEcdsaAndRsa` | Basalt.Sip.Network |
 | [`VerifyEcdsaP384(byte[], int, byte[], byte[], int, int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-WebPkiEcdsaAndRsa#verifyecdsap384) | Method | `Basalt.Sip.Network.WebPkiEcdsaAndRsa` | Basalt.Sip.Network |
-| [`VerifyGrammarAndPipes()`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandCompleter#verifygrammarandpipes) | Method | `Basalt.Sip.Shell.CommandCompleter` | Basalt.ConsoleCore |
 | [`VerifyHybridSignature(ulong, BpkgParsedManifest, ulong, bool, byte[], bool, byte[], out bool)`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgArchiveAndManifest#verifyhybridsignature) | Method | `Basalt.Sip.Common.BpkgArchiveAndManifest` | Basalt.BaseInternal |
 | [`VerifyLeafCert(ulong, uint, byte[], ulong, uint, byte[])`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-X509Ed25519Verifier#verifyleafcert) | Method | `Basalt.Sip.Network.X509Ed25519Verifier` | Basalt.Sip.Network |
 | [`VerifyLeafTlsCertificateVerify(ushort, byte[], byte[], ulong, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-X509WebPkiVerifier#verifyleaftlscertificateverify) | Method | `Basalt.Sip.Network.X509WebPkiVerifier` | Basalt.Sip.Network |
 | [`VerifyMappedPe(ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-PeAuthenticodeVerifier#verifymappedpe) | Method | `Basalt.Sip.Common.PeAuthenticodeVerifier` | Basalt.BaseInternal |
 | [`VerifyNcmFramingSelfTest(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-UsbNetBridgeDevice#verifyncmframingselftest) | Method | `Basalt.Sip.Network.UsbNetBridgeDevice` | Basalt.Sip.Network |
+| [`VerifyPrimaryGptHeader(ulong, ulong, out ulong, out ulong, out ulong, out uint)`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-DiskProvisionGuard#verifyprimarygptheader) | Method | `Basalt.Sip.Common.DiskProvisionGuard` | Basalt.BaseInternal |
 | [`VerifyRsaPkcs1v15(byte[], int, int, uint, byte[], bool, byte[], int, int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-WebPkiEcdsaAndRsa#verifyrsapkcs1v15) | Method | `Basalt.Sip.Network.WebPkiEcdsaAndRsa` | Basalt.Sip.Network |
 | [`VerifyRsaPss(byte[], int, int, uint, byte[], bool, byte[], int, int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-WebPkiEcdsaAndRsa#verifyrsapss) | Method | `Basalt.Sip.Network.WebPkiEcdsaAndRsa` | Basalt.Sip.Network |
-| [`VerifySelfTest(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-FileFormatInspector#verifyselftest) | Method | `Basalt.Sip.Shell.FileFormatInspector` | Basalt.ConsoleCore |
 | [`VerifyTlsCertificateList(ulong, uint, byte[], bool, ulong, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-X509WebPkiVerifier#verifytlscertificatelist) | Method | `Basalt.Sip.Network.X509WebPkiVerifier` | Basalt.Sip.Network |
 | [`Version`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgParsedManifest#public-members) | Field | `Basalt.Sip.Common.BpkgParsedManifest` | Basalt.BaseInternal |
 | [`Version`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-RefSafetyRulesAttribute#public-members) | Property | `System.Runtime.CompilerServices.RefSafetyRulesAttribute` | Basalt.ZeroCore |
@@ -59,57 +58,13 @@
 | [`VirtioNotifyOffset`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-PcieDevice#public-members) | Property | `Basalt.Sdk.Driver.PcieDevice` | Basalt.Sdk |
 | [`VirtualAddress`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-DmaBuffer#public-members) | Property | `Basalt.Sdk.Driver.DmaBuffer` | Basalt.Sdk |
 | [`VisibleBlocks512`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbMassStorage#public-members) | Field | `Basalt.Sip.UsbInput.UsbMassStorage` | Basalt.Sip.UsbInput |
-| [`VkBlendOpaque`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkBlendPremultiplied`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkBlendSrcOver`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkCmdBeginRendering`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkCmdBlitAlphaMask`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkCmdBlitImage`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkCmdBlitImageScaled`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkCmdClearColorRect`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkCmdComputeXorPattern`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkCmdDrawBoxShadow`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkCmdDrawGradientTriangle`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkCmdDrawLine`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkCmdDrawLinearGradientRect`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkCmdDrawRoundedRect`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkCmdEndRendering`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkCmdPipelineBarrier`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkCmdPopScissor`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkCmdPushScissor`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkCmdSetScissor`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkFilterBilinear`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkFilterNearest`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkFormatB8G8R8A8Unorm`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkFormatR8Unorm`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkGradFlagAlphaBlend`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkGradFlagHorizontal`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkOpCreateTimelineSemaphore`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkOpDestroyTimelineSemaphore`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkOpImportTimelineSemaphore`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkOpInjectCrashForTest`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkOpPresentScanout`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkOpQueryDisplayInfo`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkOpQueryPhysicalDevice`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkOpQueryVendorGpu`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkOpRegisterCommandVmo`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkOpRegisterImageVmo`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkOpSignalTimeline`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkOpSubmitCommandBuffer`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkOpUnregisterCommandVmo`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkOpUnregisterImageVmo`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkOpWaitTimeline`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`VkOpWaitVSync`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
 | [`Vmo`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Capabilities-ObjectKind#public-members) | Field | `Basalt.Kernel.Capabilities.ObjectKind` | Basalt.Kernel (ARM64) |
 | [`Vmo`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Capabilities-ObjectKind#public-members) | Field | `Basalt.Kernel.Capabilities.ObjectKind` | Basalt.Kernel (x64) |
 | [`VmoBuffer`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-VmoBuffer) | Type | `Basalt.Sdk.VmoBuffer` | Basalt.Sdk |
-| [`VmoCapabilityObject`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-VmoCapabilityObject) | Type | `Basalt.Sip.Shell.VmoCapabilityObject` | Basalt.ConsoleCore |
-| [`VmoCapabilityObject(ulong, ulong, ulong, uint, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-VmoCapabilityObject#constructor) | Constructor | `Basalt.Sip.Shell.VmoCapabilityObject` | Basalt.ConsoleCore |
 | [`VmoCreate`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-SyscallId#public-members) | Field | `Basalt.Sdk.Abi.SyscallId` | Basalt.Sdk.Abi |
 | [`VmoCreate(ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-BasaltAbi#vmocreate) | Method | `Basalt.Sdk.Abi.BasaltAbi` | Basalt.Sdk.Abi |
 | [`VmoCreate(ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-Basalt-Sip-Common-SipAbi#vmocreate) | Method | `Basalt.Sip.Common.SipAbi` | Basalt.Sdk.Abi |
 | [`VmoGrant(ulong, ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-Basalt-Sip-Common-SipAbi#vmogrant) | Method | `Basalt.Sip.Common.SipAbi` | Basalt.Sdk.Abi |
-| [`VmoHandle`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-VmoCapabilityObject#public-members) | Field | `Basalt.Sip.Shell.VmoCapabilityObject` | Basalt.ConsoleCore |
 | [`VmoMap`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-SyscallId#public-members) | Field | `Basalt.Sdk.Abi.SyscallId` | Basalt.Sdk.Abi |
 | [`VmoMap(ulong, ulong, ulong, ulong, ulong, MapProt, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-BasaltAbi#vmomap) | Method | `Basalt.Sdk.Abi.BasaltAbi` | Basalt.Sdk.Abi |
 | [`VmoMap(ulong, ulong, ulong, ulong, ulong, ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-Basalt-Sip-Common-SipAbi#vmomap) | Method | `Basalt.Sip.Common.SipAbi` | Basalt.Sdk.Abi |
@@ -122,6 +77,3 @@
 | [`Void`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Void) | Type | `System.Void` | Basalt.ZeroCore |
 | [`VolumeMountTable`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-VolumeMountTable) | Type | `Basalt.Sip.Fs.VolumeMountTable` | Basalt.Sip.Fs |
 | [`VolumeMountTable(ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-VolumeMountTable#constructor) | Constructor | `Basalt.Sip.Fs.VolumeMountTable` | Basalt.Sip.Fs |
-| [`VolumeStatObject`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-VolumeStatObject) | Type | `Basalt.Sip.Shell.VolumeStatObject` | Basalt.ConsoleCore |
-| [`VolumeStatObject(ulong, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-VolumeStatObject#constructor) | Constructor | `Basalt.Sip.Shell.VolumeStatObject` | Basalt.ConsoleCore |
-| [`VulkanCapsuleProtocol`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol) | Type | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |

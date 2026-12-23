@@ -4,7 +4,7 @@
 
 **Declared access** `public`
 
-Multi-volume mount table routing `/volumes/<label>` across up to 4 secondary `BasaltFS v2`, read-only `FAT32`, and external `KindFsDriver` mounts.
+Multi-volume mount table routing `/volumes/<label>` across up to 4 secondary `BasaltFS`, read-only `FAT32`, and external `KindFsDriver` mounts.
 
 ## Public members
 
@@ -140,7 +140,7 @@ public int HandleMountVolume(
 )
 ```
 
-Handles `FsOpMountVolume`, mounting a secondary `BasaltFS v2`, read-only `FAT32`, or external `KindFsDriver` at `/volumes/<label>`.
+Handles `FsOpMountVolume`, mounting a secondary `BasaltFS`, read-only `FAT32`, or external `KindFsDriver` at `/volumes/<label>`.
 
 | Parameter | Description |
 | --- | --- |
@@ -150,7 +150,7 @@ Handles `FsOpMountVolume`, mounting a secondary `BasaltFS v2`, read-only `FAT32`
 | `flags` | Mount flags (`FsFlagRingPath`, `FsFlagMountReadOnly`, `FsFlagMountRamVmo`). |
 | `arg0` | Block service tag (`BLK.NVME`, `BLK.AHCI`, `BLK.USB`) or RAM VMO byte length when `FsFlagMountRamVmo` is set. |
 | `arg1` | Requested filesystem kind (`MountFsKindAuto`, `MountFsKindBasaltFs`, `MountFsKindFat32`, `MountFsKindExternal`). |
-| `arg2` | Optional `FormatConfirmMagic` authorizing initial BasaltFS v2 format on an unformatted secondary disk/RAM VMO. |
+| `arg2` | Optional `FormatConfirmMagic` authorizing initial BasaltFS format on an unformatted secondary disk/RAM VMO. |
 | `name0` | Ring offset of mount label. |
 | `name1` | Byte length of mount label. |
 | `outR0` | Receives encoded mount root inode (`EncodeMountedInode(slot, 1U)`). |
@@ -260,7 +260,7 @@ Appends active mount labels as directory entries into `/volumes` listings (`FsOp
 public void OnClientDisconnected(int clientSlot)
 ```
 
-Aborts any uncommitted write streams owned by disconnected &lt;paramref name="clientSlot"/&gt; across all mounted `BasaltFS v2` volumes.
+Aborts any uncommitted write streams owned by disconnected &lt;paramref name="clientSlot"/&gt; across all mounted `BasaltFS` volumes.
 
 | Parameter | Description |
 | --- | --- |
@@ -280,7 +280,7 @@ Flushes and unmounts all active secondary volumes and releases internal scratch 
 public void SyncAll()
 ```
 
-Flushes all active writable secondary `BasaltFS v2` volumes.
+Flushes all active writable secondary `BasaltFS` volumes.
 
 ### TryRouteLookupPath
 
@@ -326,7 +326,7 @@ Attempts to intercept and resolve a `FsOpLookupPath` traversing `/volumes/<label
 | `LabelStride` | `int` | Fixed byte stride per mount label slot (`1..31` ASCII bytes). |
 | `MountListDstBase` | `ulong` | Disjoint 64 KB window for mapping caller output VMOs when synthesizing `/volumes` entries or encoding mounted inodes. |
 | `MountListSrcBase` | `ulong` | Disjoint 64 KB temporary staging window for encoding mounted inode prefixes on directory listings. |
-| `MountProbeBase` | `ulong` | Disjoint 8 KB probe window for auto-detecting BasaltFS v2 superblocks vs FAT32 BPB on RAM VMOs. |
+| `MountProbeBase` | `ulong` | Disjoint 8 KB probe window for auto-detecting BasaltFS superblocks vs FAT32 BPB on RAM VMOs. |
 | `MountScratchBase` | `ulong` | Disjoint 4 KB internal path scratch VMO base used to forward sub-paths into mounted volumes. |
 | `_active` | `byte[]` | Per-slot active flag (0 = free, 1 = mounted). |
 | `_backendTag` | `ulong[]` | Per-slot backing block or driver service tag. |
@@ -523,7 +523,7 @@ Allocates the next monotonic request ID for external `KindFsDriver` forwarding.
 private uint ProbeRamVmoFsKind(ulong ramVmo, ulong ramBytes)
 ```
 
-Probes the first 8 KB of a RAM block VMO to distinguish BasaltFS v2 superblocks from a FAT32 BPB.
+Probes the first 8 KB of a RAM block VMO to distinguish BasaltFS superblocks from a FAT32 BPB.
 
 | Parameter | Description |
 | --- | --- |

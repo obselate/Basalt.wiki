@@ -15,6 +15,7 @@
 | [`_kernelPml4Mask2`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-PageTables#private-members) | Field | `Basalt.Kernel.Arch.PageTables` | Basalt.Kernel (x64) |
 | [`_kernelPml4Mask3`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-PageTables#private-members) | Field | `Basalt.Kernel.Arch.PageTables` | Basalt.Kernel (x64) |
 | [`_key`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-HardwareCsprng#private-members) | Field | `Basalt.Sip.Common.HardwareCsprng` | Basalt.Sdk |
+| [`_keyBuf`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-BuiltInWebPkiRoots#private-members) | Field | `Basalt.Sip.Network.BuiltInWebPkiRoots` | Basalt.Sip.Network |
 | [`_keyEvtHead`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-HidInputState#private-members) | Field | `Basalt.Sip.UsbInput.HidInputState` | Basalt.Sip.UsbInput |
 | [`_keyEvtRing`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-HidInputState#private-members) | Field | `Basalt.Sip.UsbInput.HidInputState` | Basalt.Sip.UsbInput |
 | [`_keyEvtTail`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-HidInputState#private-members) | Field | `Basalt.Sip.UsbInput.HidInputState` | Basalt.Sip.UsbInput |
@@ -30,13 +31,11 @@
 | [`KeyCategoryMask`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-FsProgram#private-members) | Field | `Basalt.Sip.Fs.FsProgram` | Basalt.Sip.Fs |
 | [`KeyClientBase`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltServiceHost#private-members) | Field | `Basalt.Sdk.BasaltServiceHost` | Basalt.Sdk |
 | [`KeyClientBase`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-FsProgram#private-members) | Field | `Basalt.Sip.Fs.FsProgram` | Basalt.Sip.Fs |
-| [`KeyCompDir`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#private-members) | Field | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
 | [`KeyCtrl`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltServiceHost#private-members) | Field | `Basalt.Sdk.BasaltServiceHost` | Basalt.Sdk |
 | [`KeyCtrl`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-FsProgram#private-members) | Field | `Basalt.Sip.Fs.FsProgram` | Basalt.Sip.Fs |
 | [`KeyExtraBase`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltServiceHost#private-members) | Field | `Basalt.Sdk.BasaltServiceHost` | Basalt.Sdk |
 | [`KeyFault`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#private-members) | Field | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
 | [`KeyFsDir`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#private-members) | Field | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
-| [`KeyGpuDir`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#private-members) | Field | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
 | [`KeyShellBoot`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#private-members) | Field | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
 | [`KeyShellDir`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#private-members) | Field | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
 | [`KeyShellThread`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#private-members) | Field | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |

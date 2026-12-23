@@ -8,11 +8,10 @@
 | --- | --- | --- | --- |
 | [`N`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-MlDsa87#public-members) | Field | `Basalt.Sip.Common.MlDsa87` | Basalt.BaseInternal |
 | [`Name0`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-ServiceRequest#public-members) | Field | `Basalt.Sdk.ServiceRequest` | Basalt.Sdk |
-| [`Name0`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-FileEntryObject#public-members) | Field | `Basalt.Sip.Shell.FileEntryObject` | Basalt.ConsoleCore |
 | [`Name1`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-ServiceRequest#public-members) | Field | `Basalt.Sdk.ServiceRequest` | Basalt.Sdk |
-| [`Name1`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-FileEntryObject#public-members) | Field | `Basalt.Sip.Shell.FileEntryObject` | Basalt.ConsoleCore |
 | [`NameBuf`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-FsWriteStreamTable#public-members) | Field | `Basalt.Sip.Fs.FsWriteStreamTable` | Basalt.Sip.Fs |
 | [`NameLen`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-FsWriteStreamTable#public-members) | Field | `Basalt.Sip.Fs.FsWriteStreamTable` | Basalt.Sip.Fs |
+| [`NeededMb`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#public-members) | Field | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
 | [`NeedsDeferredCheckpoint()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-AllocationGroupAllocator#needsdeferredcheckpoint) | Method | `Basalt.Sip.Fs.AllocationGroupAllocator` | Basalt.Sip.Fs |
 | [`NegotiatedCipher`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Tls13Client#public-members) | Field | `Basalt.Sip.Network.Tls13Client` | Basalt.Sip.Network |
 | [`NetClient`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-PackageCapability#public-members) | Field | `Basalt.Sdk.Abi.PackageCapability` | Basalt.Sdk.Abi |

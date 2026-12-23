@@ -4,7 +4,7 @@
 
 **Declared access** `internal`
 
-Defines the strict monotonic lock acquisition rank hierarchy enforcing deadlock freedom.
+Defines the strict monotonic lock acquisition rank hierarchy enforcing deadlock-free lock ordering.
 
 ## Public members
 

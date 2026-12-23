@@ -11,17 +11,6 @@
 | [`_ghashH`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Aes128Gcm#private-members) | Field | `Basalt.Sip.Network.Aes128Gcm` | Basalt.Sip.Network |
 | [`_ghashY`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Aes128Gcm#private-members) | Field | `Basalt.Sip.Network.Aes128Gcm` | Basalt.Sip.Network |
 | [`_gotFinBytes`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Tls13Client#private-members) | Field | `Basalt.Sip.Network.Tls13Client` | Basalt.Sip.Network |
-| [`_gpuBootRingVmo`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`_gpuCtrlEp`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`_gpuCtrlRingVmo`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`_gpuDirRingVmo`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`_gpuImgBytes`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`_gpuImgVmo`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`_gpuLeasedCap0`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`_gpuLeasedCap1`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`_gpuTask`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`_gpuThread`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`_gpuTrackedCount`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
 | [`_grantBuf`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-PackageServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.PackageServiceHost` | Basalt.Sip.Supervisor |
 | [`_groupsPhys`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-TaskQuotaStore#private-members) | Field | `Basalt.Kernel.Tasks.TaskQuotaStore` | Basalt.Kernel (ARM64) |
 | [`_groupsPhys`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-TaskQuotaStore#private-members) | Field | `Basalt.Kernel.Tasks.TaskQuotaStore` | Basalt.Kernel (x64) |
@@ -71,8 +60,6 @@
 | [`GlyphTop64(byte)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-DesktopFont#glyphtop64) | Method | `Basalt.Sip.Shell.DesktopFont` | Basalt.ConsoleCore |
 | [`GopFbBase`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Console-ConsoleProgram#private-members) | Field | `Basalt.Sip.Console.ConsoleProgram` | Basalt.Sip.Console |
 | [`GopFramebuffer(ulong, ulong, ulong, uint, uint, uint, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-GopFramebuffer#constructor) | Constructor | `Basalt.Sdk.Driver.GopFramebuffer` | Basalt.Sdk |
-| [`GpuCtrlRingBase`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`GpuRelocatedBase`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
 | [`GrantLeaseLocked(TaskControlBlock*, ulong, RightsMask, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Io-IommuDomainStore#grantleaselocked) | Method | `Basalt.Kernel.Io.IommuDomainStore` | Basalt.Kernel (ARM64) |
 | [`GrantLeaseLocked(TaskControlBlock*, ulong, RightsMask, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Io-IommuDomainStore#grantleaselocked) | Method | `Basalt.Kernel.Io.IommuDomainStore` | Basalt.Kernel (x64) |
 | [`GrowDynamicServiceTable()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-PackageServiceHost#growdynamicservicetable) | Method | `Basalt.Sip.Supervisor.PackageServiceHost` | Basalt.Sip.Supervisor |

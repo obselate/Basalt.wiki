@@ -7,7 +7,7 @@
 | Type | Members |
 | --- | --- |
 | [`AllocationGroupAllocator`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-AllocationGroupAllocator) | 36 |
-| [`BasaltFsVolume`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume) | 100 |
+| [`BasaltFsVolume`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume) | 108 |
 | [`DirectoryTree`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-DirectoryTree) | 29 |
 | [`ExtentMap`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-ExtentMap) | 6 |
 | [`Fat32MountedVolume`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-Fat32MountedVolume) | 75 |

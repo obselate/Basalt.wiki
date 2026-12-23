@@ -18,11 +18,11 @@
 | [`_init`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-ChaCha20Poly1305#private-members) | Field | `Basalt.Sip.Network.ChaCha20Poly1305` | Basalt.Sip.Network |
 | [`_initialized`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-PeAuthenticodeVerifier#private-members) | Field | `Basalt.Sip.Common.PeAuthenticodeVerifier` | Basalt.BaseInternal |
 | [`_initialized`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#private-members) | Field | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
+| [`_initialLockDone`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-DiskProvisionGuard#private-members) | Field | `Basalt.Sip.Common.DiskProvisionGuard` | Basalt.BaseInternal |
 | [`_inode`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltFsReadStream#private-members) | Field | `Basalt.Sdk.BasaltFsReadStream` | Basalt.Sdk |
 | [`_inodes`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#private-members) | Field | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
 | [`_inputBuf`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Console-ConsoleProgram#private-members) | Field | `Basalt.Sip.Console.ConsoleProgram` | Basalt.Sip.Console |
 | [`_inputLen`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Console-ConsoleProgram#private-members) | Field | `Basalt.Sip.Console.ConsoleProgram` | Basalt.Sip.Console |
-| [`_interactiveMode`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
 | [`_invC`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgShaAndEd25519#private-members) | Field | `Basalt.Sip.Common.BpkgShaAndEd25519` | Basalt.BaseInternal |
 | [`_invC`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Curve25519AndEd25519#private-members) | Field | `Basalt.Sip.Network.Curve25519AndEd25519` | Basalt.Sip.Network |
 | [`_iortPciMappings`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Io-AcpiIommu#private-members) | Field | `Basalt.Kernel.Io.AcpiIommu` | Basalt.Kernel (ARM64) |
@@ -62,6 +62,7 @@
 | [`ImageScnMemWrite`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-PeImageLoader#private-members) | Field | `Basalt.Kernel.Tasks.PeImageLoader` | Basalt.Kernel (x64) |
 | [`IncrementCtr32(byte[])`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Aes128Gcm#incrementctr32) | Method | `Basalt.Sip.Network.Aes128Gcm` | Basalt.Sip.Network |
 | [`IndexDirectory(uint, uint, int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-Fat32MountedVolume#indexdirectory) | Method | `Basalt.Sip.Fs.Fat32MountedVolume` | Basalt.Sip.Fs |
+| [`InitCrc32Table()`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-DiskProvisionGuard#initcrc32table) | Method | `Basalt.Sip.Common.DiskProvisionGuard` | Basalt.BaseInternal |
 | [`InitCrc32Table()`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#initcrc32table) | Method | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
 | [`InitEdConstants()`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgShaAndEd25519#initedconstants) | Method | `Basalt.Sip.Common.BpkgShaAndEd25519` | Basalt.BaseInternal |
 | [`InitEmptyLeaf(ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-DirectoryTree#initemptyleaf) | Method | `Basalt.Sip.Fs.DirectoryTree` | Basalt.Sip.Fs |
@@ -95,7 +96,7 @@
 | [`InsertIntoHashRoot(ref ulong, uint, ulong, uint, ulong, uint, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-DirectoryTree#insertintohashroot) | Method | `Basalt.Sip.Fs.DirectoryTree` | Basalt.Sip.Fs |
 | [`InsertNdCache(ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-IpStackState#insertndcache) | Method | `Basalt.Sip.Network.IpStackState` | Basalt.Sip.Network |
 | [`InspectGptForBasaltPartition(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbMassStorage#inspectgptforbasaltpartition) | Method | `Basalt.Sip.UsbInput.UsbMassStorage` | Basalt.Sip.UsbInput |
-| [`InspectNamespaceWriteSafety(ulong, ulong, ulong, ulong, ulong, DiskProvisionGuard, ref uint, ref uint, ref uint, ref uint, ref ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-NvmeDriver-NvmeBlockService#inspectnamespacewritesafety) | Method | `Basalt.Sip.NvmeDriver.NvmeBlockService` | Basalt.Sip.NvmeDriver |
+| [`InspectNamespaceWriteSafety(ulong, ulong, ulong, ulong, DiskProvisionGuard, ref uint, ref uint, ref uint, ref uint, ref ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-NvmeDriver-NvmeBlockService#inspectnamespacewritesafety) | Method | `Basalt.Sip.NvmeDriver.NvmeBlockService` | Basalt.Sip.NvmeDriver |
 | [`InspectOneBlockTarget(CommandExecutor, ulong, string, bool, ConsoleTable)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-InstallCommandHandler#inspectoneblocktarget) | Method | `Basalt.Sip.Shell.InstallCommandHandler` | Basalt.ConsoleCore |
 | [`InstallAcceptedClient(ulong, ulong, uint, uint, ref ulong[], ref ulong[], ref uint[], ref uint[])`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-FsProgram#installacceptedclient) | Method | `Basalt.Sip.Fs.FsProgram` | Basalt.Sip.Fs |
 | [`InstallSteUnlocked(SmmuV3UnitState*, uint, uint, ushort, ulong, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Arch-Arm64-SmmuV3Hardware#installsteunlocked) | Method | `Basalt.Kernel.Arch.Arm64.SmmuV3Hardware` | Basalt.Kernel (ARM64) |
@@ -118,6 +119,7 @@
 | [`IsDotSegment(ulong, int, int)`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgArchiveAndManifest#isdotsegment) | Method | `Basalt.Sip.Common.BpkgArchiveAndManifest` | Basalt.BaseInternal |
 | [`IsDynamicServiceTagActive(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-PackageServiceHost#isdynamicservicetagactive) | Method | `Basalt.Sip.Supervisor.PackageServiceHost` | Basalt.Sip.Supervisor |
 | [`IsEd25519AlgId(ulong, uint, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-X509Ed25519Verifier#ised25519algid) | Method | `Basalt.Sip.Network.X509Ed25519Verifier` | Basalt.Sip.Network |
+| [`IsFallbackLoaderOurs(Fat32EspProvisioner, uint, uint, uint, string, out bool)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-InstallCommandHandler#isfallbackloaderours) | Method | `Basalt.Sip.Shell.InstallCommandHandler` | Basalt.ConsoleCore |
 | [`IsInodeAddressedOp(uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-FsProgram#isinodeaddressedop) | Method | `Basalt.Sip.Fs.FsProgram` | Basalt.Sip.Fs |
 | [`IsKeyValueToken(byte[], int, int, byte)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandParser#iskeyvaluetoken) | Method | `Basalt.Sip.Shell.CommandParser` | Basalt.ConsoleCore |
 | [`IsLeapYear(uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiEntropyAndTime#isleapyear) | Method | `Basalt.Kernel.Uefi.UefiEntropyAndTime` | Basalt.Kernel (ARM64) |
@@ -140,6 +142,7 @@
 | [`IsTableEmpty(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Arch-PageTables#istableempty) | Method | `Basalt.Kernel.Arch.PageTables` | Basalt.Kernel (ARM64) |
 | [`IsTableEmpty(ulong*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-PageTables#istableempty) | Method | `Basalt.Kernel.Arch.PageTables` | Basalt.Kernel (x64) |
 | [`IsValidAccountName(byte[], int, int)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsoleUserAndKeymapHandler#isvalidaccountname) | Method | `Basalt.Sip.Shell.ConsoleUserAndKeymapHandler` | Basalt.ConsoleCore |
+| [`IsValidGitHubSegment(byte[], int, int, int, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PkgCommandHandler#isvalidgithubsegment) | Method | `Basalt.Sip.Shell.PkgCommandHandler` | Basalt.ConsoleCore |
 | [`IsValidShortUpperByte(byte)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#isvalidshortupperbyte) | Method | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
 | [`IsValidSuperblock(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#isvalidsuperblock) | Method | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
 | [`IsValidUtf8Text(ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-FileFormatInspector#isvalidutf8text) | Method | `Basalt.Sip.Shell.FileFormatInspector` | Basalt.ConsoleCore |

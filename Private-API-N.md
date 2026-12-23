@@ -70,7 +70,6 @@
 | [`_nextSpawnCpuCursor`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-ThreadManager#private-members) | Field | `Basalt.Kernel.Tasks.ThreadManager` | Basalt.Kernel (x64) |
 | [`_nextStreamId`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-HttpsClient#private-members) | Field | `Basalt.Sip.Network.HttpsClient` | Basalt.Sip.Network |
 | [`_nextTag`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbMassStorage#private-members) | Field | `Basalt.Sip.UsbInput.UsbMassStorage` | Basalt.Sip.UsbInput |
-| [`_nextTaskId`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandExecutor#private-members) | Field | `Basalt.Sip.Shell.CommandExecutor` | Basalt.ConsoleCore |
 | [`_nextTxSlot`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-VirtioNetDevice#private-members) | Field | `Basalt.Sip.Network.VirtioNetDevice` | Basalt.Sip.Network |
 | [`_nextUnbindHint`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Io-IommuDomainStore#private-members) | Field | `Basalt.Kernel.Io.IommuDomainStore` | Basalt.Kernel (ARM64) |
 | [`_nextUnbindHint`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Io-IommuDomainStore#private-members) | Field | `Basalt.Kernel.Io.IommuDomainStore` | Basalt.Kernel (x64) |

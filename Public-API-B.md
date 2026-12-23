@@ -53,8 +53,10 @@
 | [`BasaltTcpListener`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltTcpListener) | Type | `Basalt.Sdk.BasaltTcpListener` | Basalt.Sdk |
 | [`BasaltTcpSocket`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltTcpSocket) | Type | `Basalt.Sdk.BasaltTcpSocket` | Basalt.Sdk |
 | [`BasaltVaAllocator`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltVaAllocator) | Type | `Basalt.Sdk.BasaltVaAllocator` | Basalt.Sdk |
+| [`BaseBuildInfo`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BaseBuildInfo) | Type | `Basalt.Sip.Common.BaseBuildInfo` | Basalt.BaseInternal |
 | [`BaseClass8Bit`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-PciClassMatchMode#public-members) | Field | `Basalt.Sdk.Driver.PciClassMatchMode` | Basalt.Sdk |
 | [`BaseSize`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-Internal-Runtime-MethodTable#public-members) | Field | `Internal.Runtime.MethodTable` | Basalt.ZeroCore |
+| [`BaseTrustAnchors`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BaseTrustAnchors) | Type | `Basalt.Sip.Common.BaseTrustAnchors` | Basalt.BaseInternal |
 | [`Bdf`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-PcieDevice#public-members) | Property | `Basalt.Sdk.Driver.PcieDevice` | Basalt.Sdk |
 | [`BeginEvent(string, string, string)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-RootSystemConsole#beginevent) | Method | `Basalt.Sip.Supervisor.RootSystemConsole` | Basalt.Sip.Supervisor |
 | [`BeginScan()`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-DiskProvisionGuard#beginscan) | Method | `Basalt.Sip.Common.DiskProvisionGuard` | Basalt.BaseInternal |
@@ -66,6 +68,7 @@
 | [`BitmapBitOffset`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-HidPipeFormat#public-members) | Field | `Basalt.Sip.UsbInput.HidPipeFormat` | Basalt.Sip.UsbInput |
 | [`BitmapUsageMin`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-HidPipeFormat#public-members) | Field | `Basalt.Sip.UsbInput.HidPipeFormat` | Basalt.Sip.UsbInput |
 | [`Bits`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-QrMatrix33#public-members) | Field | `Basalt.ZeroCore.QrMatrix33` | Basalt.ZeroCore |
+| [`BlkOpAuthorizeErase`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`BlkOpFlush`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`BlkOpFlushDiskRaw`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`BlkOpInjectCrashForTest`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
@@ -96,7 +99,6 @@
 | [`BodyLength`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltHttpResponse#public-members) | Field | `Basalt.Sdk.BasaltHttpResponse` | Basalt.Sdk |
 | [`Bool`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-UnmanagedType#public-members) | Field | `System.Runtime.InteropServices.UnmanagedType` | Basalt.ZeroCore |
 | [`Boolean`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Boolean) | Type | `System.Boolean` | Basalt.ZeroCore |
-| [`BootAndVerifyServices(ulong, ulong, ulong, ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#bootandverifyservices) | Method | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
 | [`BootCfgFile`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-BootConfigSource#public-members) | Field | `Basalt.Kernel.BootConfigSource` | Basalt.Kernel (ARM64) |
 | [`BootCfgFile`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-BootConfigSource#public-members) | Field | `Basalt.Kernel.BootConfigSource` | Basalt.Kernel (x64) |
 | [`BootFlagHardwareCompat`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
@@ -125,6 +127,7 @@
 | [`BufferVmoBytes`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-NvmeDriver-NvmeDriverProgram#public-members) | Field | `Basalt.Sip.NvmeDriver.NvmeDriverProgram` | Basalt.Sip.NvmeDriver |
 | [`BuildCodewords(byte*, int, byte*)`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-QrCodeV4#buildcodewords) | Method | `Basalt.ZeroCore.QrCodeV4` | Basalt.ZeroCore |
 | [`BuildLocalDevArchive(ulong, ulong, ushort, byte[], int, uint, ulong, uint, byte[], byte[], byte[], ulong, ulong, ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgArchiveAndManifest#buildlocaldevarchive) | Method | `Basalt.Sip.Common.BpkgArchiveAndManifest` | Basalt.BaseInternal |
+| [`BuiltInWebPkiRoots`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-BuiltInWebPkiRoots) | Type | `Basalt.Sip.Network.BuiltInWebPkiRoots` | Basalt.Sip.Network |
 | [`Busy`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Capabilities-KernelStatus#public-members) | Field | `Basalt.Kernel.Capabilities.KernelStatus` | Basalt.Kernel (ARM64) |
 | [`Busy`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Capabilities-KernelStatus#public-members) | Field | `Basalt.Kernel.Capabilities.KernelStatus` | Basalt.Kernel (x64) |
 | [`Busy`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-BasaltStatus#public-members) | Field | `Basalt.Sdk.Abi.BasaltStatus` | Basalt.Sdk.Abi |
@@ -133,5 +136,3 @@
 | [`Byte`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Byte) | Type | `System.Byte` | Basalt.ZeroCore |
 | [`ByteLength`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-GopFramebuffer#public-members) | Property | `Basalt.Sdk.Driver.GopFramebuffer` | Basalt.Sdk |
 | [`ByteLength`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-VmoBuffer#public-members) | Property | `Basalt.Sdk.VmoBuffer` | Basalt.Sdk |
-| [`ByteLength`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-FileEntryObject#public-members) | Field | `Basalt.Sip.Shell.FileEntryObject` | Basalt.ConsoleCore |
-| [`ByteLength`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-VmoCapabilityObject#public-members) | Field | `Basalt.Sip.Shell.VmoCapabilityObject` | Basalt.ConsoleCore |

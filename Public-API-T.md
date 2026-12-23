@@ -6,13 +6,6 @@
 
 | Name | Kind | Type | Assembly |
 | --- | --- | --- | --- |
-| [`TagClangC`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`TagCppElf`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`TagDx12Win`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`TagLinuxVk`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`TagRustStd`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`TagWin64C`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`TagWin64Vk`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
 | [`TargetTok`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ParsedCommandStage#public-members) | Field | `Basalt.Sip.Shell.ParsedCommandStage` | Basalt.ConsoleCore |
 | [`Task`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Capabilities-ObjectKind#public-members) | Field | `Basalt.Kernel.Capabilities.ObjectKind` | Basalt.Kernel (ARM64) |
 | [`Task`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Capabilities-ObjectKind#public-members) | Field | `Basalt.Kernel.Capabilities.ObjectKind` | Basalt.Kernel (x64) |
@@ -37,7 +30,6 @@
 | [`TcpConnection`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-TcpConnection) | Type | `Basalt.Sip.Network.TcpConnection` | Basalt.Sip.Network |
 | [`TcpExchange(uint, ushort, ushort, ulong, uint, uint, out uint, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Ipv4Stack#tcpexchange) | Method | `Basalt.Sip.Network.Ipv4Stack` | Basalt.Sip.Network |
 | [`TcpListen(ushort, out BasaltTcpListener)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltNet#tcplisten) | Method | `Basalt.Sdk.BasaltNet` | Basalt.Sdk |
-| [`TeardownSandbox(ulong, ulong, ulong, ulong, ulong[])`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#teardownsandbox) | Method | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
 | [`TextBuf`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-TextBuf) | Type | `Basalt.Sip.Shell.TextBuf` | Basalt.ConsoleCore |
 | [`TextLen`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsoleTable#public-members) | Field | `Basalt.Sip.Shell.ConsoleTable` | Basalt.ConsoleCore |
 | [`TextPool`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsoleTable#public-members) | Field | `Basalt.Sip.Shell.ConsoleTable` | Basalt.ConsoleCore |
@@ -104,7 +96,6 @@
 | [`ToString()`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Object#tostring) | Method | `System.Object` | Basalt.ZeroCore |
 | [`TotalBlocks`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-FilesystemVolumeInfo#public-members) | Field | `Basalt.Sdk.Driver.FilesystemVolumeInfo` | Basalt.Sdk |
 | [`TotalBlocks4K`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-AllocationGroupAllocator#public-members) | Field | `Basalt.Sip.Fs.AllocationGroupAllocator` | Basalt.Sip.Fs |
-| [`TotalBlocks4K`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-VolumeStatObject#public-members) | Field | `Basalt.Sip.Shell.VolumeStatObject` | Basalt.ConsoleCore |
 | [`TotalBlocks512`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbMassStorage#public-members) | Field | `Basalt.Sip.UsbInput.UsbMassStorage` | Basalt.Sip.UsbInput |
 | [`TotalButtonDowns`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-HidInputState#public-members) | Field | `Basalt.Sip.UsbInput.HidInputState` | Basalt.Sip.UsbInput |
 | [`TotalBytes`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-FsWriteStreamTable#public-members) | Field | `Basalt.Sip.Fs.FsWriteStreamTable` | Basalt.Sip.Fs |
@@ -148,6 +139,7 @@
 | [`TryConsumeFaultForTag(ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#tryconsumefaultfortag) | Method | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
 | [`TryCpuRandom64(ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-BasaltAbi#trycpurandom64) | Method | `Basalt.Sdk.Abi.BasaltAbi` | Basalt.Sdk.Abi |
 | [`TryCpuRandom64(ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-Basalt-Sip-Common-SipAbi#trycpurandom64) | Method | `Basalt.Sip.Common.SipAbi` | Basalt.Sdk.Abi |
+| [`TryDetectBlankInstallTarget(CommandExecutor, out string)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-InstallCommandHandler#trydetectblankinstalltarget) | Method | `Basalt.Sip.Shell.InstallCommandHandler` | Basalt.ConsoleCore |
 | [`TryFillBytes(ulong, Span<byte>)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-HardwareCsprng#tryfillbytes) | Method | `Basalt.Sip.Common.HardwareCsprng` | Basalt.Sdk |
 | [`TryFillBytes32(ulong, byte[])`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-HardwareCsprng#tryfillbytes32) | Method | `Basalt.Sip.Common.HardwareCsprng` | Basalt.Sdk |
 | [`TryGetArg(int, Span<byte>, out int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltApp#trygetarg) | Method | `Basalt.Sdk.BasaltApp` | Basalt.Sdk |
@@ -161,7 +153,6 @@
 | [`TryParseIpv4Literal(ulong, uint, out uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-DnsResolver#tryparseipv4literal) | Method | `Basalt.Sip.Network.DnsResolver` | Basalt.Sip.Network |
 | [`TryParseSizeOrU64(byte[], int, int, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-TextBuf#tryparsesizeoru64) | Method | `Basalt.Sip.Shell.TextBuf` | Basalt.ConsoleCore |
 | [`TryPop(out EventPortPacket)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-EventPort#trypop) | Method | `Basalt.Sdk.EventPort` | Basalt.Sdk |
-| [`TryPopEvent(ulong, out uint, out uint, out uint, out uint, out uint, out uint, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#trypopevent) | Method | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
 | [`TryPopRequest(ulong, out uint, out uint, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#trypoprequest) | Method | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`TryPopResponse(ulong, out int, out ulong, out ulong, out ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#trypopresponse) | Method | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`TryPopRxFrame(out ulong, out uint, out ushort)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-IntelE1000eDevice#trypoprxframe) | Method | `Basalt.Sip.Network.IntelE1000eDevice` | Basalt.Sip.Network |
@@ -172,7 +163,6 @@
 | [`TryPopRxFrame(out ulong, out uint, out ushort)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-VirtioNetDevice#trypoprxframe) | Method | `Basalt.Sip.Network.VirtioNetDevice` | Basalt.Sip.Network |
 | [`TryPopTxFrame(byte[], out int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-NetDriverBridge#trypoptxframe-2) | Method | `Basalt.Sdk.Driver.NetDriverBridge` | Basalt.Sdk |
 | [`TryPopTxFrame(Span<byte>, out int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-NetDriverBridge#trypoptxframe) | Method | `Basalt.Sdk.Driver.NetDriverBridge` | Basalt.Sdk |
-| [`TryPushEvent(ulong, uint, uint, uint, uint, uint, uint, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#trypushevent) | Method | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
 | [`TryPushRxFrame(byte[], int, int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-NetDriverBridge#trypushrxframe-2) | Method | `Basalt.Sdk.Driver.NetDriverBridge` | Basalt.Sdk |
 | [`TryPushRxFrame(ReadOnlySpan<byte>)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-NetDriverBridge#trypushrxframe) | Method | `Basalt.Sdk.Driver.NetDriverBridge` | Basalt.Sdk |
 | [`TryReadRingPath(Span<byte>, out int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-ServiceRequest#tryreadringpath) | Method | `Basalt.Sdk.ServiceRequest` | Basalt.Sdk |

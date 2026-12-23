@@ -7,13 +7,16 @@
 | Name | Kind | Type | Assembly |
 | --- | --- | --- | --- |
 | [`FallbackConstant`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-X86-64-ClockCalibrationSource#public-members) | Field | `Basalt.Kernel.Arch.X86_64.ClockCalibrationSource` | Basalt.Kernel (x64) |
+| [`FallbackReplaced`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#public-members) | Field | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
+| [`FallbackSavedBackup`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#public-members) | Field | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
+| [`FallbackWritten`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#public-members) | Field | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
 | [`FastCall`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-CallingConvention#public-members) | Field | `System.Runtime.InteropServices.CallingConvention` | Basalt.ZeroCore |
 | [`FastChannelPoll(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-BasaltAbi#fastchannelpoll) | Method | `Basalt.Sdk.Abi.BasaltAbi` | Basalt.Sdk.Abi |
 | [`FastChannelPoll(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-Basalt-Sip-Common-SipAbi#fastchannelpoll) | Method | `Basalt.Sip.Common.SipAbi` | Basalt.Sdk.Abi |
 | [`FastRingSignal(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-BasaltAbi#fastringsignal) | Method | `Basalt.Sdk.Abi.BasaltAbi` | Basalt.Sdk.Abi |
 | [`FastRingSignal(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-Basalt-Sip-Common-SipAbi#fastringsignal) | Method | `Basalt.Sip.Common.SipAbi` | Basalt.Sdk.Abi |
 | [`Fat32EspProvisioner`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner) | Type | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
-| [`Fat32EspProvisioner(ulong, ulong, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#constructor) | Constructor | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
+| [`Fat32EspProvisioner(ulong, ulong, ulong, ulong, uint, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#constructor) | Constructor | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
 | [`Fat32MountedVolume`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-Fat32MountedVolume) | Type | `Basalt.Sip.Fs.Fat32MountedVolume` | Basalt.Sip.Fs |
 | [`Fat32MountedVolume(ulong, ulong, ulong, int, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-Fat32MountedVolume#constructor) | Constructor | `Basalt.Sip.Fs.Fat32MountedVolume` | Basalt.Sip.Fs |
 | [`FaultTag`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Capabilities-TaskFlags#public-members) | Field | `Basalt.Kernel.Capabilities.TaskFlags` | Basalt.Kernel (ARM64) |
@@ -26,8 +29,6 @@
 | [`FieldOffsetAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-FieldOffsetAttribute) | Type | `System.Runtime.InteropServices.FieldOffsetAttribute` | Basalt.ZeroCore |
 | [`FieldOffsetAttribute(int)`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-FieldOffsetAttribute#constructor) | Constructor | `System.Runtime.InteropServices.FieldOffsetAttribute` | Basalt.ZeroCore |
 | [`FileCount`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgParsedManifest#public-members) | Field | `Basalt.Sip.Common.BpkgParsedManifest` | Basalt.BaseInternal |
-| [`FileEntryObject`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-FileEntryObject) | Type | `Basalt.Sip.Shell.FileEntryObject` | Basalt.ConsoleCore |
-| [`FileEntryObject(uint, uint, uint, ulong, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-FileEntryObject#constructor) | Constructor | `Basalt.Sip.Shell.FileEntryObject` | Basalt.ConsoleCore |
 | [`FileFormatInspector`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-FileFormatInspector) | Type | `Basalt.Sip.Shell.FileFormatInspector` | Basalt.ConsoleCore |
 | [`FilePath`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsolePagerEditor#public-members) | Field | `Basalt.Sip.Shell.ConsolePagerEditor` | Basalt.ConsoleCore |
 | [`FilePathLen`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsolePagerEditor#public-members) | Field | `Basalt.Sip.Shell.ConsolePagerEditor` | Basalt.ConsoleCore |
@@ -61,12 +62,6 @@
 | [`FlagSystemProtected`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-InodeTree#public-members) | Field | `Basalt.Sip.Fs.InodeTree` | Basalt.Sip.Fs |
 | [`Flush()`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-IBlockDeviceBackend#flush) | Method | `Basalt.Sdk.Driver.IBlockDeviceBackend` | Basalt.Sdk |
 | [`Flush()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-RootSystemConsole#flush) | Method | `Basalt.Sip.Supervisor.RootSystemConsole` | Basalt.Sip.Supervisor |
-| [`FlushAxisCenterAll`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`FlushAxisCenterHorizontal`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`FlushAxisCenterVertical`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`FlushAxisHorizontalLeft`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`FlushAxisHorizontalRight`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`FlushAxisVertical`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
 | [`FlushDirtyBlocks(bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-MetadataBlockCache#flushdirtyblocks) | Method | `Basalt.Sip.Fs.MetadataBlockCache` | Basalt.Sip.Fs |
 | [`FlushDisk()`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#flushdisk) | Method | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
 | [`FlushPendingTx()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbEthernetAdapter#flushpendingtx) | Method | `Basalt.Sip.UsbInput.UsbEthernetAdapter` | Basalt.Sip.UsbInput |
@@ -133,7 +128,7 @@
 | [`FsFlagNoSync`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`FsFlagReplaceExisting`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`FsFlagRingPath`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
-| [`FsMkdir(ShellContext, uint, ulong, ulong, out uint)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#fsmkdir) | Method | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
+| [`FsMkdir(ShellContext, uint, ulong, ulong, out uint)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-FsRootClient#fsmkdir) | Method | `Basalt.Sip.Shell.FsRootClient` | Basalt.ConsoleCore |
 | [`FsOpAbortWriteStream`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`FsOpCommitWriteStream`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`FsOpFormatVolume`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
@@ -163,14 +158,15 @@
 | [`FsOpWriteFile`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`FsOpWriteStreamChunk`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`FsProgram`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-FsProgram) | Type | `Basalt.Sip.Fs.FsProgram` | Basalt.Sip.Fs |
-| [`FsReadRoVmo(ShellContext, uint, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#fsreadrovmo) | Method | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
+| [`FsReadRoVmo(ShellContext, uint, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-FsRootClient#fsreadrovmo) | Method | `Basalt.Sip.Shell.FsRootClient` | Basalt.ConsoleCore |
 | [`FsRingVaddr`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ShellContext#public-members) | Field | `Basalt.Sip.Shell.ShellContext` | Basalt.ConsoleCore |
 | [`FsRoot`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-ServiceTags#public-members) | Field | `Basalt.Sdk.Abi.ServiceTags` | Basalt.Sdk.Abi |
+| [`FsRootClient`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-FsRootClient) | Type | `Basalt.Sip.Shell.FsRootClient` | Basalt.ConsoleCore |
 | [`FsSessionRightAdmin`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`FsSessionRightRead`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`FsSessionRightsAll`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`FsSessionRightWrite`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
-| [`FsWriteConfig16(ShellContext, uint, ulong, ulong, uint, uint, uint, uint, out uint)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#fswriteconfig16) | Method | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
-| [`FsWriteFromExistingVmo(ShellContext, uint, ulong, ulong, ulong, ulong, out uint)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#fswritefromexistingvmo) | Method | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
+| [`FsWriteConfig16(ShellContext, uint, ulong, ulong, uint, uint, uint, uint, out uint)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-FsRootClient#fswriteconfig16) | Method | `Basalt.Sip.Shell.FsRootClient` | Basalt.ConsoleCore |
+| [`FsWriteFromExistingVmo(ShellContext, uint, ulong, ulong, ulong, ulong, out uint)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-FsRootClient#fswritefromexistingvmo) | Method | `Basalt.Sip.Shell.FsRootClient` | Basalt.ConsoleCore |
 | [`FsWriteStreamTable`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-FsWriteStreamTable) | Type | `Basalt.Sip.Fs.FsWriteStreamTable` | Basalt.Sip.Fs |
 | [`FsWriteStreamTable()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-FsWriteStreamTable#constructor) | Constructor | `Basalt.Sip.Fs.FsWriteStreamTable` | Basalt.Sip.Fs |

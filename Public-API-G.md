@@ -30,33 +30,19 @@
 | [`GetModule(in QrMatrix33, int, int)`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-QrCodeV4#getmodule) | Method | `Basalt.ZeroCore.QrCodeV4` | Basalt.ZeroCore |
 | [`GetName(uint)`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-KeyboardLayouts#getname) | Method | `Basalt.Sip.Common.KeyboardLayouts` | Basalt.BaseInternal |
 | [`GetObjectMethodTable(object)`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-TypeCast#getobjectmethodtable) | Method | `System.Runtime.TypeCast` | Basalt.ZeroCore |
+| [`GetOsCommit()`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BaseBuildInfo#getoscommit) | Method | `Basalt.Sip.Common.BaseBuildInfo` | Basalt.BaseInternal |
+| [`GetOsVersion()`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BaseBuildInfo#getosversion) | Method | `Basalt.Sip.Common.BaseBuildInfo` | Basalt.BaseInternal |
 | [`GetPlatformExtVaddr()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#getplatformextvaddr) | Method | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
+| [`GetReleaseStamp()`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BaseBuildInfo#getreleasestamp) | Method | `Basalt.Sip.Common.BaseBuildInfo` | Basalt.BaseInternal |
 | [`GetRootCluster()`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#getrootcluster) | Method | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
-| [`GetSelfTestChildEnd()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-SupervisorProgram#getselftestchildend) | Method | `Basalt.Sip.Supervisor.SupervisorProgram` | Basalt.Sip.Supervisor |
-| [`GetSelfTestChildStart()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-SupervisorProgram#getselftestchildstart) | Method | `Basalt.Sip.Supervisor.SupervisorProgram` | Basalt.Sip.Supervisor |
 | [`GfMul(byte, byte)`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-QrCodeV4#gfmul) | Method | `Basalt.ZeroCore.QrCodeV4` | Basalt.ZeroCore |
 | [`GlobalIpv6Hi`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-IpStackState#public-members) | Field | `Basalt.Sip.Network.IpStackState` | Basalt.Sip.Network |
 | [`GlobalIpv6Lo`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-IpStackState#public-members) | Field | `Basalt.Sip.Network.IpStackState` | Basalt.Sip.Network |
 | [`GlobalIpv6Valid`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-IpStackState#public-members) | Field | `Basalt.Sip.Network.IpStackState` | Basalt.Sip.Network |
 | [`GlyphHeight`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-DesktopFont#public-members) | Field | `Basalt.Sip.Shell.DesktopFont` | Basalt.ConsoleCore |
 | [`GlyphWidth`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-DesktopFont#public-members) | Field | `Basalt.Sip.Shell.DesktopFont` | Basalt.ConsoleCore |
-| [`GopByteLen`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#public-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`GopFormat`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#public-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
 | [`GopFramebuffer`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-GopFramebuffer) | Type | `Basalt.Sdk.Driver.GopFramebuffer` | Basalt.Sdk |
-| [`GopHeight`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#public-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`GopStride`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#public-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`GopVmoHandle`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#public-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`GopWidth`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#public-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
 | [`GptHeaderMagic`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
-| [`GpuBackendGopFallback`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`GpuBackendVendorPcie`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`GpuBackendVirtioVtd`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#public-members) | Field | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`GpuDirRingBase`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#public-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`GpuDirSupEp`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#public-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`GpuHealthy`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#public-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`GpuLaunchTag`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#public-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`GpuRestartCount`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#public-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`GpuSessions`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#public-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
 | [`GpuVulkan`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-ServiceTags#public-members) | Field | `Basalt.Sdk.Abi.ServiceTags` | Basalt.Sdk.Abi |
 | [`Grant`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Capabilities-RightsMask#public-members) | Field | `Basalt.Kernel.Capabilities.RightsMask` | Basalt.Kernel (ARM64) |
 | [`Grant`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Capabilities-RightsMask#public-members) | Field | `Basalt.Kernel.Capabilities.RightsMask` | Basalt.Kernel (x64) |
@@ -68,9 +54,6 @@
 | [`GrantReadWrite(out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-VmoBuffer#grantreadwrite) | Method | `Basalt.Sdk.VmoBuffer` | Basalt.Sdk |
 | [`GrantRecordBytes`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#public-members) | Field | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |
 | [`GrantRecordMagic`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgProtocol#public-members) | Field | `Basalt.Sip.Common.BpkgProtocol` | Basalt.BaseInternal |
-| [`GraphicsServiceHost`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost) | Type | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
 | [`GroupCount`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-AllocationGroupAllocator#public-members) | Field | `Basalt.Sip.Fs.AllocationGroupAllocator` | Basalt.Sip.Fs |
 | [`GroupDescRootBlk`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-AllocationGroupAllocator#public-members) | Field | `Basalt.Sip.Fs.AllocationGroupAllocator` | Basalt.Sip.Fs |
 | [`GuestIpv4`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-InputNetworkProtocol#public-members) | Field | `Basalt.Sip.Common.InputNetworkProtocol` | Basalt.Sdk |
-| [`GuestKindLinuxElf64`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`GuestKindWin64Pe`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |

@@ -21,7 +21,31 @@ Pure-G# WebPKI X.509v3 certificate chain parser, `/system/keys/` Root CA trust s
 | `MaxRootCas` | `int` | Maximum number of Root CA trust anchors cached in the WebPKI trust store. |
 | `RootCaCount` | `int` | Number of loaded Root CA trust anchors currently in the WebPKI trust store. |
 
-[AddRootCaDer](#addrootcader) / [LoadCaBundleFromMem](#loadcabundlefrommem) / [ResetTrustStore](#resettruststore) / [VerifyLeafTlsCertificateVerify](#verifyleaftlscertificateverify) / [VerifyTlsCertificateList](#verifytlscertificatelist)
+[AddRootCaAnchor](#addrootcaanchor) / [AddRootCaDer](#addrootcader) / [LoadCaBundleFromMem](#loadcabundlefrommem) / [ResetTrustStore](#resettruststore) / [VerifyLeafTlsCertificateVerify](#verifyleaftlscertificateverify) / [VerifyTlsCertificateList](#verifytlscertificatelist)
+
+### AddRootCaAnchor
+
+```csharp
+public static bool AddRootCaAnchor(
+    uint keyType,
+    uint rsaExp,
+    byte[] subjHash32,
+    byte[] keyBytes,
+    int keyLen
+)
+```
+
+Registers a pre-parsed Root CA trust anchor into the WebPKI trust store, deduplicating identical anchors idempotently.
+
+| Parameter | Description |
+| --- | --- |
+| `keyType` | Public key type code (`KeyType*`). |
+| `rsaExp` | RSA public exponent (0 for non-RSA keys). |
+| `subjHash32` | 32-byte SHA-256 digest of the Root CA Subject DN DER bytes. |
+| `keyBytes` | Public key byte buffer. |
+| `keyLen` | Valid public key byte length (1..512). |
+
+**Returns** True when the anchor was registered or already present in the trust store.
 
 ### AddRootCaDer
 
@@ -36,7 +60,7 @@ Extracts the Subject DN hash and public key from one DER X.509v3 Root CA certifi
 | `certAddr` | Mapped readable virtual address of one DER X.509v3 Root CA certificate. |
 | `certLen` | Exact byte length of the DER certificate. |
 
-**Returns** True when the Root CA certificate was parsed and added.
+**Returns** True when the Root CA certificate was parsed and added (or already present).
 
 ### LoadCaBundleFromMem
 
@@ -145,14 +169,14 @@ Verifies a TLS 1.3 Certificate message chain (up to 4 certificates) against the 
 | `_chainLens` | `uint[]` | Per-chain-cert DER byte lengths. |
 | `_issuerKey` | `byte[]` | Reusable 512-byte issuer public key staging buffer. |
 | `_rootKeyLens` | `int[]` | Per-root-CA key byte lengths. |
-| `_rootKeyPool` | `byte[]` | Flattened root CA public key byte pool (32 \* 512 = 16,384 bytes). |
+| `_rootKeyPool` | `byte[]` | Flattened root CA public key byte pool (48 \* 512 = 24,576 bytes). |
 | `_rootKeyTypes` | `uint[]` | Per-root-CA key type codes. |
 | `_rootRsaExps` | `uint[]` | Per-root-CA RSA exponents. |
-| `_rootSubjHashes` | `byte[]` | Per-root-CA Subject DN SHA-256 hashes (32 \* 32 = 1,024 bytes). |
+| `_rootSubjHashes` | `byte[]` | Per-root-CA Subject DN SHA-256 hashes (48 \* 32 = 1,536 bytes). |
 | `_sigBuf` | `byte[]` | Reusable 512-byte certificate signature value buffer. |
 | `_tbsHash` | `byte[]` | Reusable 48-byte SHA-256 / SHA-384 TBS digest buffer. |
 
-[Copy32](#copy32) / [CopyAddrToArr](#copyaddrtoarr) / [ExtractSpki](#extractspki) / [MatchSanGeneralNames](#matchsangeneralnames) / [MatchesOid3](#matchesoid3) / [MatchesOid5](#matchesoid5) / [MatchesOid7](#matchesoid7) / [MatchesOid8](#matchesoid8) / [MatchesOid9](#matchesoid9) / [ParseAsn1Time](#parseasn1time) / [ParseExtensions](#parseextensions) / [ParseSigAlgId](#parsesigalgid) / [ParseSingleCert](#parsesinglecert) / [ParseValidityWindow](#parsevaliditywindow) / [ReadBe24Addr](#readbe24addr) / [ReadDerElement](#readderelement) / [ReadTwoDigits](#readtwodigits) / [VerifyCertSigWithKey](#verifycertsigwithkey)
+[Copy32](#copy32) / [CopyAddrToArr](#copyaddrtoarr) / [ExtractSpki](#extractspki) / [MatchSanGeneralNames](#matchsangeneralnames) / [MatchesOid3](#matchesoid3) / [MatchesOid5](#matchesoid5) / [MatchesOid7](#matchesoid7) / [MatchesOid8](#matchesoid8) / [MatchesOid9](#matchesoid9) / [ParseAsn1Time](#parseasn1time) / [ParseExtensions](#parseextensions) / [ParseSigAlgId](#parsesigalgid) / [ParseSingleCert](#parsesinglecert) / [ParseValidityWindow](#parsevaliditywindow) / [ReadBe24Addr](#readbe24addr) / [ReadDerElement](#readderelement) / [ReadTwoDigits](#readtwodigits) / [VerifyCertSigWithKey](#verifycertsigwithkey) / [VerifyCertSignedByAnyRoot](#verifycertsignedbyanyroot)
 
 ### Copy32
 
@@ -637,3 +661,17 @@ Verifies one certificate's signature over its TBS bytes using the specified issu
 | `rsaExp` | Issuer RSA public exponent when &lt;paramref name="issuerKeyType"/&gt; == `KeyTypeRsa`. |
 
 **Returns** True when the issuer key verified the certificate TBS signature.
+
+### VerifyCertSignedByAnyRoot
+
+```csharp
+private static bool VerifyCertSignedByAnyRoot(int certIdx)
+```
+
+Checks whether parsed chain certificate &lt;paramref name="certIdx"/&gt; is directly signed by any trusted Root CA in the WebPKI trust store.
+
+| Parameter | Description |
+| --- | --- |
+| `certIdx` | Zero-based index into the parsed server certificate chain arrays. |
+
+**Returns** True when a matching trusted Root CA verified the certificate signature.

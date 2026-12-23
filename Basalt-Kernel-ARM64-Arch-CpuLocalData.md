@@ -20,7 +20,7 @@ Holds per-processor kernel state addressed directly through TPIDR_EL1 on ARM64 (
 | `CpuId` | `uint` | Zero-based logical processor index assigned by Basalt. |
 | `ApicId` | `uint` | Compressed hardware affinity or GIC redistributor index for this processor. |
 | `ActiveCr3` | `ulong` | Physical TTBR0_EL1 root table currently active on this processor. |
-| `HeldLockRankMask` | `byte` | Bitmask of lock ranks currently held on this processor for lock order enforcement. |
+| `HeldLockRankMask` | `byte` | Bitmask of lock ranks currently held on this processor for lock-rank order enforcement. |
 | `ReschedPending` | `byte` | Non-zero when a timer or reschedule interrupt arrived while this processor was in EL1 and must preempt before returning to EL0. |
 | `TimerIrqCount` | `ulong` | Cumulative count of ARM Generic Timer interrupts handled on this core. |
 | `PreemptCount` | `ulong` | Cumulative count of Ring-3 thread preemptions executed on this core. |

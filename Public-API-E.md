@@ -32,7 +32,7 @@
 | [`Endpoint`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-ServiceSession#public-members) | Property | `Basalt.Sdk.ServiceSession` | Basalt.Sdk |
 | [`EnsureBlockCow(ulong, out ulong, out int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-AllocationGroupAllocator#ensureblockcow) | Method | `Basalt.Sip.Fs.AllocationGroupAllocator` | Basalt.Sip.Fs |
 | [`EnsureConstants()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Curve25519AndEd25519#ensureconstants) | Method | `Basalt.Sip.Network.Curve25519AndEd25519` | Basalt.Sip.Network |
-| [`EnsureGptAndMountEsp()`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#ensuregptandmountesp) | Method | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
+| [`EnsureGptAndMountEsp(bool)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#ensuregptandmountesp) | Method | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
 | [`EnsureInitialized()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-TcpConnection#ensureinitialized) | Method | `Basalt.Sip.Network.TcpConnection` | Basalt.Sip.Network |
 | [`EnsureInitialized()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Tls13Client#ensureinitialized) | Method | `Basalt.Sip.Network.Tls13Client` | Basalt.Sip.Network |
 | [`EnsureInitialized()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-WebPkiEcdsaAndRsa#ensureinitialized) | Method | `Basalt.Sip.Network.WebPkiEcdsaAndRsa` | Basalt.Sip.Network |
@@ -56,6 +56,16 @@
 | [`Equals(object)`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Object#equals) | Method | `System.Object` | Basalt.ZeroCore |
 | [`Equals(uint[], uint[], int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-WebPkiBigInt#equals) | Method | `Basalt.Sip.Network.WebPkiBigInt` | Basalt.Sip.Network |
 | [`EqualsIgnoreCase(byte[], int, int, string)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-TextBuf#equalsignorecase) | Method | `Basalt.Sip.Shell.TextBuf` | Basalt.ConsoleCore |
+| [`EraseDiskConfirmMagic`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
+| [`ErrBackupConflict`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#public-members) | Field | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
+| [`ErrData`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#public-members) | Field | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
+| [`ErrEspNotFat32`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#public-members) | Field | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
+| [`ErrGptBad`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#public-members) | Field | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
+| [`ErrIoOrUnreadable`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#public-members) | Field | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
+| [`ErrMbr`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#public-members) | Field | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
+| [`ErrNone`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#public-members) | Field | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
+| [`ErrNoSpace`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#public-members) | Field | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
+| [`ErrWriteAfterStart`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#public-members) | Field | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
 | [`EspFirst`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-DiskProvisionGuard#public-members) | Field | `Basalt.Sip.Common.DiskProvisionGuard` | Basalt.BaseInternal |
 | [`EspFirstLba`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#public-members) | Field | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
 | [`EspLast`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-DiskProvisionGuard#public-members) | Field | `Basalt.Sip.Common.DiskProvisionGuard` | Basalt.BaseInternal |
@@ -83,7 +93,6 @@
 | [`Execute(CommandExecutor, byte[], ParsedCommandStage, ConsoleTable)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-InstallCommandHandler#execute) | Method | `Basalt.Sip.Shell.InstallCommandHandler` | Basalt.ConsoleCore |
 | [`Execute(CommandExecutor, byte[], ParsedCommandStage, ConsoleTable)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-NetCommandHandler#execute) | Method | `Basalt.Sip.Shell.NetCommandHandler` | Basalt.ConsoleCore |
 | [`Execute(CommandExecutor, byte[], ParsedCommandStage, ConsoleTable)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PkgCommandHandler#execute) | Method | `Basalt.Sip.Shell.PkgCommandHandler` | Basalt.ConsoleCore |
-| [`Execute(ShellContext, ShellObject[], int, ShellObject[], out int)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-IShellStage#execute) | Method | `Basalt.Sip.Shell.IShellStage` | Basalt.ConsoleCore |
 | [`ExecuteKeymap(CommandExecutor, byte[], ParsedCommandStage, ConsoleTable)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsoleUserAndKeymapHandler#executekeymap) | Method | `Basalt.Sip.Shell.ConsoleUserAndKeymapHandler` | Basalt.ConsoleCore |
 | [`ExecuteLine(byte[], int, ParsedCommandLine, ConsoleTable)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandExecutor#executeline) | Method | `Basalt.Sip.Shell.CommandExecutor` | Basalt.ConsoleCore |
 | [`ExecuteUser(CommandExecutor, byte[], ParsedCommandStage, ConsoleTable)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsoleUserAndKeymapHandler#executeuser) | Method | `Basalt.Sip.Shell.ConsoleUserAndKeymapHandler` | Basalt.ConsoleCore |
@@ -93,9 +102,6 @@
 | [`Exited`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-ThreadState#public-members) | Field | `Basalt.Kernel.Tasks.ThreadState` | Basalt.Kernel (ARM64) |
 | [`Exited`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-ThreadState#public-members) | Field | `Basalt.Kernel.Tasks.ThreadState` | Basalt.Kernel (x64) |
 | [`ExpandAes128KeyCt(byte[], byte[])`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-Shake256AndCrypto#expandaes128keyct) | Method | `Basalt.Sip.Common.Shake256AndCrypto` | Basalt.BaseInternal |
-| [`ExpectedIoDigest`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-InputNetworkProtocol#public-members) | Field | `Basalt.Sip.Common.InputNetworkProtocol` | Basalt.Sdk |
-| [`ExpectedTcpRespFnv`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-InputNetworkProtocol#public-members) | Field | `Basalt.Sip.Common.InputNetworkProtocol` | Basalt.Sdk |
-| [`ExpectedUsbKeyAscii`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-InputNetworkProtocol#public-members) | Field | `Basalt.Sip.Common.InputNetworkProtocol` | Basalt.Sdk |
 | [`Explicit`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-LayoutKind#public-members) | Field | `System.Runtime.InteropServices.LayoutKind` | Basalt.ZeroCore |
 | [`ExtentMap`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-ExtentMap) | Type | `Basalt.Sip.Fs.ExtentMap` | Basalt.Sip.Fs |
 | [`ExtentsPerLeaf`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-ExtentMap#public-members) | Field | `Basalt.Sip.Fs.ExtentMap` | Basalt.Sip.Fs |

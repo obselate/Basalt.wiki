@@ -4,14 +4,14 @@
 
 **Declared access** `public`
 
-Shared `.bpkg` v2 container constants, hybrid cofactored Ed448 + ML-DSA-87 (`BSLTSIG2`) trust anchor, capability flags, and SUP.DIR package RPC opcodes.
+Shared `.bpkg` container constants, hybrid cofactored Ed448 + ML-DSA-87 (`BSLTSIG1`) trust anchor, capability flags, and SUP.DIR package RPC opcodes.
 
 ## Public members
 
 | Field | Type | Description |
 | --- | --- | --- |
 | `ArchiveMagic` | `ulong` | Leading 8-byte ASCII magic identifying a Basalt `.bpkg` archive ("BSLTBPKG"). |
-| `ArchiveVersion` | `uint` | Current `.bpkg` container format version (v2, zero BSLTSIG1 fallback). |
+| `ArchiveVersion` | `uint` | Current `.bpkg` container format version. |
 | `CallerCapPrivileged` | `uint` | Bit 31 in `CtrlOpAcceptClient` arg0 indicating a trusted Supervisor or privileged Base OS caller. |
 | `CapCodegenWx` | `uint` | Capability bit gating strict W^X RW-to-RX JIT code generation transitions. |
 | `CapFsDriver` | `uint` | Capability bit marking a Ring-3 pluggable filesystem driver package. |
@@ -24,7 +24,7 @@ Shared `.bpkg` v2 container constants, hybrid cofactored Ed448 + ML-DSA-87 (`BSL
 | `CapUiWindow` | `uint` | Capability bit granting brokered client sessions to `UI.COMP`. |
 | `CapUsbBlock` | `uint` | Capability bit granting brokered client sessions to `BLK.USB`. |
 | `CapUsbHid` | `uint` | Capability bit granting brokered client sessions to `HID.IN`. |
-| `DirEntryBytes` | `ulong` | Byte length of one `.bpkg` v2 directory entry record. |
+| `DirEntryBytes` | `ulong` | Byte length of one `.bpkg` directory entry record. |
 | `DirOpAcquireGopFramebuffer` | `uint` | Filtered SUP.DIR opcode leasing an attenuated RW+Map+Transfer handle to the UEFI GOP framebuffer for `pci.display` or privileged callers. |
 | `DirOpAcquirePciDevice` | `uint` | Filtered SUP.DIR opcode leasing an unclaimed PCIe DeviceCap matching the caller's granted `pci.*` capability and class or vendor filter. |
 | `DirOpAttachNetLink` | `uint` | Filtered SUP.DIR opcode attaching a 128 KB shared-memory L2 Ethernet packet-ring bridge on NET.EXE for an authorized `pci.network` package. |
@@ -43,21 +43,12 @@ Shared `.bpkg` v2 container constants, hybrid cofactored Ed448 + ML-DSA-87 (`BSL
 | `EntryFlagSignature` | `ushort` | Directory entry flag marking the mandatory `signature.sig` trailer file. |
 | `GrantRecordBytes` | `ulong` | Fixed byte length of one `/system/services/<id>.grant` metadata record. |
 | `GrantRecordMagic` | `ulong` | Leading 8-byte ASCII magic identifying a persisted `/system/services/<id>.grant` record ("PKGGRNT1"). |
-| `HeaderBytes` | `ulong` | Byte length of the fixed `.bpkg` v2 binary header (96 bytes including 64-byte SHAKE256-512 root). |
+| `HeaderBytes` | `ulong` | Byte length of the fixed `.bpkg` binary header (96 bytes including 64-byte SHAKE256-512 root). |
 | `HybridPubKeyBytes` | `int` | Combined byte length of a hybrid public key pair (57-byte Ed448 + 2,592-byte ML-DSA-87 = 2,649 bytes). |
 | `KindApp` | `uint` | Package kind code for a user application or media-type handler. |
 | `KindBundle` | `uint` | Package kind code for a multi-component bundle whose components launch in isolated Ring-3 tasks. |
 | `KindFsDriver` | `uint` | Package kind code for an unprivileged Ring-3 filesystem driver. |
 | `KindService` | `uint` | Package kind code for a supervised Ring-3 background service. |
-| `KvFaultGuardMagic` | `ulong` | Controlled guard magic for `KvOpInjectFault`. |
-| `KvOpCheckNetConnect` | `uint` | Sample `SVC.KV` RPC opcode attempting a brokered `NET.IP` connection through Supervisor to test capability enforcement. |
-| `KvOpCheckNetLinkAttach` | `uint` | Sample `SVC.KV` RPC opcode exercising filtered `DirOpAttachNetLink` capability gating and external L2 Ethernet ring attachment on NET.EXE. |
-| `KvOpCheckPciLease` | `uint` | Sample `SVC.KV` RPC opcode exercising filtered `DirOpAcquirePciDevice` capability gating and optional live DeviceCap lease holding. |
-| `KvOpCheckPkgRootRead` | `uint` | Sample `SVC.KV` RPC opcode verifying read-only `DirOpOpenPkgRoot` access to `assets/kv-asset.txt` and write denial. |
-| `KvOpGetRecord` | `uint` | Sample `SVC.KV` RPC opcode reading back the persisted 8-byte key and 8-byte value from scoped `/apps/<id>/data/kv.bin`. |
-| `KvOpInjectFault` | `uint` | Sample `SVC.KV` RPC opcode triggering a controlled page fault when `arg0 == 0xFA017UL` to verify live respawn from BasaltFS. |
-| `KvOpPutRecord` | `uint` | Sample `SVC.KV` RPC opcode persisting an 8-byte key and 8-byte value into scoped `/apps/<id>/data/kv.bin`. |
-| `KvOpQueryInfo` | `uint` | Sample `SVC.KV` RPC opcode returning service version, scoped storage readiness, and write count. |
 | `LocalDevSeedBytes` | `int` | Byte length of the persisted local-dev combined private seed (`Ed448Seed[57] \|\| MlDsa87Seed[32]`). |
 | `MaxArchiveBytes` | `ulong` | Maximum total `.bpkg` archive byte length supported for streamed verification and extraction (32 MB). |
 | `MaxArchiveFiles` | `uint` | Maximum number of file entries permitted inside a single `.bpkg` archive. |
@@ -72,14 +63,13 @@ Shared `.bpkg` v2 container constants, hybrid cofactored Ed448 + ML-DSA-87 (`BSL
 | `PkgListRecordBytes` | `ulong` | Byte length of one `DirOpPkgList` summary record returned in the caller output VMO. |
 | `RootAnchorBytes` | `int` | Byte length of the 64-byte SHAKE256-512 payload root and Tier-1 Offline Root anchor. |
 | `RpcErrPkgBadArchive` | `int` | RPC error code indicating a malformed `.bpkg` header, path traversal, duplicate entry, or SHAKE256 digest mismatch. |
-| `RpcErrPkgBadSignature` | `int` | RPC error code indicating an invalid Ed448 or ML-DSA-87 signature, unsupported legacy format, or delegation certificate error. |
+| `RpcErrPkgBadSignature` | `int` | RPC error code indicating an invalid Ed448 or ML-DSA-87 signature, invalid signature magic, or delegation certificate error. |
 | `RpcErrPkgCapEscalation` | `int` | RPC error code indicating a package upgrade requested new capabilities not approved by `PkgFlagApproveCapDiff`. |
 | `RpcErrPkgInvalidManifest` | `int` | RPC error code indicating an invalid `manifest.json` schema, unknown capability, or missing host architecture binary. |
 | `RpcErrPkgMissingDep` | `int` | RPC error code indicating one or more required packages listed in `requires[]` are not currently installed. |
 | `RpcErrPkgNamespaceReserved` | `int` | RPC error code indicating an unauthorized package attempted to claim a reserved namespace (`basalt.*` or `local.*`). |
 | `RpcErrPkgPublisherPinMismatch` | `int` | RPC error code indicating a Tier-2 publisher key mismatch without a valid signed key rotation certificate. |
 | `RpcErrPkgRollback` | `int` | RPC error code indicating a Tier-1 official package timestamp is older than `/system/keys/tier1.stamp` or past certificate expiry. |
-| `ServiceTagSvcKv` | `ulong` | 8-byte little-endian ASCII service tag for the sample packaged key-value service (`SVC.KV`). |
 | `SigFlagHasRotationCert` | `uint` | Signature header flag indicating the delegation block carries a signed publisher key rotation certificate. |
 | `SigOffCertEdPub` | `ulong` | Byte offset inside `signature.sig` of the 57-byte delegating or rotating Ed448 public key. |
 | `SigOffCertEdSig` | `ulong` | Byte offset inside `signature.sig` of the 114-byte delegation or rotation Ed448 signature. |
@@ -90,7 +80,7 @@ Shared `.bpkg` v2 container constants, hybrid cofactored Ed448 + ML-DSA-87 (`BSL
 | `SigOffSignerEdPub` | `ulong` | Byte offset inside `signature.sig` of the 57-byte signer Ed448 public key. |
 | `SigOffSignerMlDsaPub` | `ulong` | Byte offset inside `signature.sig` of the 2,592-byte signer ML-DSA-87 public key. |
 | `SignatureFileBytes` | `ulong` | Fixed byte length of `signature.sig` (14,848 bytes). |
-| `SignatureMagic` | `ulong` | Leading 8-byte ASCII magic identifying a Basalt hybrid v2 signature block ("BSLTSIG2"). |
+| `SignatureMagic` | `ulong` | Leading 8-byte ASCII magic identifying a Basalt hybrid signature block ("BSLTSIG1"). |
 | `Tier1RootAnchor0` | `ulong` | Word 0 (bytes 0..7) of the pinned SHAKE256-512 trust anchor over Tier-1 Offline Root `Ed448Pub[57] \|\| MlDsa87Pub[2592]`. |
 | `Tier1RootAnchor1` | `ulong` | Word 1 (bytes 8..15) of the pinned SHAKE256-512 trust anchor over Tier-1 Offline Root `Ed448Pub[57] \|\| MlDsa87Pub[2592]`. |
 | `Tier1RootAnchor2` | `ulong` | Word 2 (bytes 16..23) of the pinned SHAKE256-512 trust anchor over Tier-1 Offline Root `Ed448Pub[57] \|\| MlDsa87Pub[2592]`. |

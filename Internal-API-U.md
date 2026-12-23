@@ -7,8 +7,6 @@
 | Name | Kind | Type | Assembly |
 | --- | --- | --- | --- |
 | [`UartBasePhys`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Arch-Arm64-SerialPl011#internal-members) | Field | `Basalt.Kernel.Arch.Arm64.SerialPl011` | Basalt.Kernel (ARM64) |
-| [`UefiBootOptionsReader`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiBootOptionsReader) | Type | `Basalt.Kernel.Uefi.UefiBootOptionsReader` | Basalt.Kernel (ARM64) |
-| [`UefiBootOptionsReader`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-UefiBootOptionsReader) | Type | `Basalt.Kernel.Uefi.UefiBootOptionsReader` | Basalt.Kernel (x64) |
 | [`UefiBootVariables`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiBootVariables) | Type | `Basalt.Kernel.Uefi.UefiBootVariables` | Basalt.Kernel (ARM64) |
 | [`UefiBootVariables`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-UefiBootVariables) | Type | `Basalt.Kernel.Uefi.UefiBootVariables` | Basalt.Kernel (x64) |
 | [`UefiEntropyAndTime`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiEntropyAndTime) | Type | `Basalt.Kernel.Uefi.UefiEntropyAndTime` | Basalt.Kernel (ARM64) |

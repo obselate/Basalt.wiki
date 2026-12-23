@@ -10,21 +10,39 @@ Pure-G# non-destructive GPT partition provisioner and FAT32 EFI System Partition
 
 | Field | Type | Description |
 | --- | --- | --- |
-| `BasaltFirstLba` | `ulong` | Starting 512-byte LBA of the BasaltFS v2 partition, or 0 if not yet provisioned. |
-| `BasaltSectorCount` | `ulong` | Sector count of the BasaltFS v2 partition, or 0 if not yet provisioned. |
+| `AvailableMb` | `ulong` | Largest available contiguous gap in MB when &lt;see cref="LastErrorReason"/&gt; is &lt;see cref="ErrNoSpace"/&gt;. |
+| `BasaltFirstLba` | `ulong` | Starting 512-byte LBA of the BasaltFS partition, or 0 if not yet provisioned. |
+| `BasaltSectorCount` | `ulong` | Sector count of the BasaltFS partition, or 0 if not yet provisioned. |
+| `CreatedFreshBasalt` | `bool` | True when the BasaltFS partition was newly created during this provision run. |
 | `DmaStagingBase` | `ulong` | Virtual base address of the 512 KB DMA staging VMO registered with the target block driver. |
 | `DmaStagingBytes` | `ulong` | Total byte size of the DMA staging VMO (512 KB = 128 pages = 1,024 sectors). |
+| `DriverLayoutState` | `uint` | Driver-reported disk layout state (SipServiceProtocol.DiskLayout\*). |
+| `ErrBackupConflict` | `uint` | Provisioner error code indicating an existing .OLD backup loader points at different clusters. |
+| `ErrData` | `uint` | Provisioner error code indicating non-zero unpartitioned data on disk. |
+| `ErrEspNotFat32` | `uint` | Provisioner error code indicating an existing EFI System Partition is not mountable FAT32. |
+| `ErrGptBad` | `uint` | Provisioner error code indicating a damaged or unsupported GPT layout. |
+| `ErrIoOrUnreadable` | `uint` | Provisioner error code indicating an unreadable disk or unsupported logical sector size. |
+| `ErrMbr` | `uint` | Provisioner error code indicating an MBR partition table that requires explicit erase confirmation. |
+| `ErrNoSpace` | `uint` | Provisioner error code indicating insufficient contiguous free space or GPT slots. |
+| `ErrNone` | `uint` | Provisioner error code indicating no error. |
+| `ErrWriteAfterStart` | `uint` | Provisioner error code indicating a failure after disk writes began. |
 | `EspFirstLba` | `ulong` | Starting 512-byte LBA of the active EFI System Partition. |
 | `EspPartNumber` | `uint` | 1-based GPT partition number of the active EFI System Partition. |
 | `EspSectorCount` | `ulong` | Sector count of the active EFI System Partition. |
 | `EspUniqueGuid` | `byte[]` | 16-byte UniquePartitionGUID of the active EFI System Partition. |
+| `FallbackReplaced` | `uint` | Fallback loader outcome indicating an existing Basalt fallback loader was replaced. |
+| `FallbackSavedBackup` | `uint` | Fallback loader outcome indicating a foreign fallback loader was preserved as .OLD before installing ours. |
+| `FallbackWritten` | `uint` | Fallback loader outcome indicating a fresh fallback loader was written where none existed. |
 | `ForeignPartCount` | `uint` | Number of protected pre-existing foreign GPT partitions detected on the disk. |
 | `FormattedFreshEsp` | `bool` | True when the ESP was newly created and formatted during this provision run. |
 | `FreeGapSectors` | `ulong` | Largest contiguous 1 MB-aligned unallocated LBA gap size in sectors. |
 | `HasValidGpt` | `bool` | True when the disk already contains a valid GPT header. |
+| `IsBlankDisk` | `bool` | True when the driver classified the disk as completely blank and total size is at least 128 MB. |
+| `LastErrorReason` | `uint` | Structured failure reason code from the last failed inspect or provision call. |
+| `NeededMb` | `ulong` | Contiguous space required in MB when &lt;see cref="LastErrorReason"/&gt; is &lt;see cref="ErrNoSpace"/&gt;. |
 | `TotalSectors` | `ulong` | Total physical 512-byte sectors on the target disk. |
 
-[Constructor](#constructor) / [ComputeCrc32Bytes](#computecrc32bytes) / [EnsureGptAndMountEsp](#ensuregptandmountesp) / [EnsureSubdirectory](#ensuresubdirectory) / [FlushDisk](#flushdisk) / [GetRootCluster](#getrootcluster) / [InitializeFreshBasaltPartition](#initializefreshbasaltpartition) / [InspectDisk](#inspectdisk) / [MountExistingEspOnly](#mountexistingesponly) / [ReadFileFromDirectory](#readfilefromdirectory) / [WriteFileAtomicReplace](#writefileatomicreplace) / [WriteOrReplaceFile](#writeorreplacefile)
+[Constructor](#constructor) / [ComputeCrc32Bytes](#computecrc32bytes) / [EnsureGptAndMountEsp](#ensuregptandmountesp) / [EnsureSubdirectory](#ensuresubdirectory) / [FlushDisk](#flushdisk) / [GetRootCluster](#getrootcluster) / [InitializeFreshBasaltPartition](#initializefreshbasaltpartition) / [InspectDirectoryEntry](#inspectdirectoryentry) / [InspectDisk](#inspectdisk) / [MountExistingEspOnly](#mountexistingesponly) / [ReadFileFromDirectory](#readfilefromdirectory) / [ReplaceFileKeepingBackup](#replacefilekeepingbackup) / [WriteFileAtomicReplace](#writefileatomicreplace) / [WriteOrReplaceFile](#writeorreplacefile)
 
 ### Constructor
 
@@ -34,6 +52,7 @@ public Fat32EspProvisioner(
     ulong blkRing,
     ulong bufSlot,
     ulong totalSectors,
+    uint driverLayoutState,
     ulong startReqId
 )
 ```
@@ -46,6 +65,7 @@ Initializes a non-destructive GPT and FAT32 ESP provisioner over an already conn
 | `blkRing` | Mapped 4 KB block session ring virtual base address. |
 | `bufSlot` | Registered 512 KB DMA buffer slot index mapped at &lt;see cref="DmaStagingBase"/&gt;. |
 | `totalSectors` | Total physical 512-byte sectors reported by BlkOpQueryDiskLayout. |
+| `driverLayoutState` | Driver-classified disk layout state (SipServiceProtocol.DiskLayout\*). |
 | `startReqId` | Initial RPC correlation identifier. |
 
 ### ComputeCrc32Bytes
@@ -66,10 +86,14 @@ Computes IEEE 802.3 CRC-32 over &lt;paramref name="len"/&gt; bytes at &lt;paramr
 ### EnsureGptAndMountEsp
 
 ```csharp
-public bool EnsureGptAndMountEsp()
+public bool EnsureGptAndMountEsp(bool eraseAuthorized)
 ```
 
-Non-destructively provisions or reuses a GPT ESP and BasaltFS v2 partition, rebinds the block driver, and mounts or formats the FAT32 ESP.
+Non-destructively provisions or reuses a GPT ESP and BasaltFS partition, rebinds the block driver, initializes a newly carved BasaltFS partition only, and mounts or formats the FAT32 ESP.
+
+| Parameter | Description |
+| --- | --- |
+| `eraseAuthorized` | True only when the admin explicitly authorized erasing a non-blank non-GPT disk via BlkOpAuthorizeErase. |
 
 **Returns** True when GPT headers, FAT32 ESP, and BasaltFS partition bounds are ready for installation.
 
@@ -119,9 +143,33 @@ Returns the root directory starting cluster of the mounted FAT32 ESP.
 public bool InitializeFreshBasaltPartition()
 ```
 
-Zeroes the initial 64 KB of the provisioned BasaltFS v2 partition so first cold boot formats fresh A/B superblocks cleanly.
+Zeroes the initial 64 KB of the provisioned BasaltFS partition so first cold boot formats fresh A/B superblocks cleanly.
 
 **Returns** True when the BasaltFS superblock area was cleared cleanly.
+
+### InspectDirectoryEntry
+
+```csharp
+public bool InspectDirectoryEntry(
+    uint dirCluster,
+    string name,
+    out uint outFirstCluster,
+    out uint outFileSize,
+    out bool outIsDir
+)
+```
+
+Looks up one entry in &lt;paramref name="dirCluster"/&gt; and returns its starting cluster, size, and directory flag.
+
+| Parameter | Description |
+| --- | --- |
+| `dirCluster` | Starting cluster of the FAT32 directory. |
+| `name` | Target ASCII entry name. |
+| `outFirstCluster` | Receives the starting data cluster. |
+| `outFileSize` | Receives the file size in bytes. |
+| `outIsDir` | Receives true when the entry is a subdirectory. |
+
+**Returns** True when the entry exists.
 
 ### InspectDisk
 
@@ -129,9 +177,9 @@ Zeroes the initial 64 KB of the provisioned BasaltFS v2 partition so first cold 
 public bool InspectDisk()
 ```
 
-Reads the target disk GPT read-only to populate ESP, BasaltFS, foreign partition count, and free gap telemetry.
+Reads the target disk GPT read-only using the driver's layout classification to populate ESP, BasaltFS, foreign partition count, and free gap telemetry.
 
-**Returns** True when raw disk LBA 0..33 was read cleanly.
+**Returns** True when the disk is readable and raw LBA 0..33 was read cleanly.
 
 ### MountExistingEspOnly
 
@@ -166,6 +214,34 @@ Reads an existing file from &lt;paramref name="dirCluster"/&gt; into &lt;paramre
 | `outFileSize` | Receives exact bytes read. |
 
 **Returns** True when the file existed, fit within &lt;paramref name="maxBytes"/&gt;, and was read cleanly.
+
+### ReplaceFileKeepingBackup
+
+```csharp
+public bool ReplaceFileKeepingBackup(
+    uint dirCluster,
+    string name,
+    string backupName,
+    bool isExistingOurs,
+    ulong srcVaddr,
+    uint fileSize,
+    out uint outResult
+)
+```
+
+Replaces &lt;paramref name="name"/&gt; in &lt;paramref name="dirCluster"/&gt;, preserving an unrecognized foreign file by pointing &lt;paramref name="backupName"/&gt; at its existing cluster chain without copying payload bytes.
+
+| Parameter | Description |
+| --- | --- |
+| `dirCluster` | Starting cluster of `\EFI\BOOT`. |
+| `name` | Target loader filename (`BOOTX64.EFI` or `BOOTAA64.EFI`). |
+| `backupName` | Backup filename (`BOOTX64.OLD` or `BOOTAA64.OLD`). |
+| `isExistingOurs` | True when an existing &lt;paramref name="name"/&gt; has already been verified as a Basalt loader. |
+| `srcVaddr` | Readable Ring-3 virtual address of our verified loader payload. |
+| `fileSize` | Exact byte length of our verified loader payload. |
+| `outResult` | Receives FallbackWritten, FallbackReplaced, or FallbackSavedBackup. |
+
+**Returns** True when the replacement (and optional foreign cluster-chain backup) succeeded cleanly.
 
 ### WriteFileAtomicReplace
 

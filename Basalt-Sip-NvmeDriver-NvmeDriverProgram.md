@@ -17,12 +17,12 @@ Ring-3 G# PCIe NVMe driver SIP exercising MmioMapBar, IommuBindVmo, IrqBindEvent
 | `DataVaddr` | `ulong` | Fixed Ring-3 virtual address where the 16 KB Identify and sector data VMO is mapped. |
 | `DerivedIova` | `ulong` | Non-identity 12 GB I/O virtual base address used to verify derived-VMO DMA revocation. |
 | `ModeBlockService` | `ulong` | Autonomous bootstrap sub-mode running the production multi-client zero-copy block-I/O service. |
-| `ModeContinuousMultiQueueDma` | `ulong` | Execution mode running continuous 2-queue NVMe DMA until force-killed mid-DMA in Stage 6. |
+| `ModeContinuousMultiQueueDma` | `ulong` | Execution mode running continuous 2-queue NVMe DMA until force-killed mid-DMA during chaos testing. |
 | `ModeIdentifyAndRw` | `ulong` | Execution mode running Identify, 8-sector Write and Read DMA, and derived-VMO revocation. |
 | `ModeRamDiskBlockService` | `ulong` | Autonomous bootstrap sub-mode running the supervisor-backed persistent 64 MB RAM-disk block service. |
 | `ModeRespawnReadback` | `ulong` | Execution mode run after supervisor respawn to verify persisted 8-sector readback integrity. |
 | `ModeRogueDma` | `ulong` | Execution mode issuing an intentional rogue DMA Read targeting an unbound physical canary address. |
-| `MultiQueueVmoBytes` | `ulong` | Byte size of the multi-queue NVMe queue and data VMOs used in Stage 6 Mode 4 (six 4 KB pages each). |
+| `MultiQueueVmoBytes` | `ulong` | Byte size of the multi-queue NVMe queue and data VMOs used in continuous DMA Mode 4 (six 4 KB pages each). |
 | `QueueIova` | `ulong` | Non-identity 4 GB I/O virtual base address bound for the 16 KB NVMe queue VMO. |
 | `QueueVaddr` | `ulong` | Fixed Ring-3 virtual address where the 16 KB Admin and I/O queue VMO is mapped. |
 

@@ -7,6 +7,7 @@
 | Name | Kind | Type | Assembly |
 | --- | --- | --- | --- |
 | [`L`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-MlDsa87#public-members) | Field | `Basalt.Sip.Common.MlDsa87` | Basalt.BaseInternal |
+| [`LastErrorReason`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#public-members) | Field | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
 | [`LastInitError`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-IntelE1000eDevice#public-members) | Field | `Basalt.Sip.Network.IntelE1000eDevice` | Basalt.Sip.Network |
 | [`LastInitError`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-IntelIgbIgcDevice#public-members) | Field | `Basalt.Sip.Network.IntelIgbIgcDevice` | Basalt.Sip.Network |
 | [`LastInitError`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-NetLinkManager#public-members) | Field | `Basalt.Sip.Network.NetLinkManager` | Basalt.Sip.Network |
@@ -15,22 +16,20 @@
 | [`LastInitError`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-VirtioNetDevice#public-members) | Field | `Basalt.Sip.Network.VirtioNetDevice` | Basalt.Sip.Network |
 | [`LastInitError`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-XhciController#public-members) | Field | `Basalt.Sip.UsbInput.XhciController` | Basalt.Sip.UsbInput |
 | [`LastStartError`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-AhciServiceHost#public-members) | Field | `Basalt.Sip.Supervisor.AhciServiceHost` | Basalt.Sip.Supervisor |
-| [`LastStartError`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#public-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
 | [`LastStartError`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-IoServiceHost#public-members) | Field | `Basalt.Sip.Supervisor.IoServiceHost` | Basalt.Sip.Supervisor |
 | [`LaunchApp(ServiceSession, string, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltSystemDirectory#launchapp) | Method | `Basalt.Sdk.BasaltSystemDirectory` | Basalt.Sdk |
 | [`LaunchDetachedApp(ulong, ulong, ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-DetachedAppHost#launchdetachedapp) | Method | `Basalt.Sip.Supervisor.DetachedAppHost` | Basalt.Sip.Supervisor |
 | [`LaunchPeChild(ulong, ulong, ulong, ulong, ulong, ulong, out ulong, out ulong, out ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-Ring3PeChildLauncher#launchpechild) | Method | `Basalt.Sip.Supervisor.Ring3PeChildLauncher` | Basalt.Sip.Supervisor |
 | [`LaunchPeChildAtBase(ulong, ulong, ulong, ulong, ulong, ulong, ulong, out ulong, out ulong, out ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-Ring3PeChildLauncher#launchpechildatbase) | Method | `Basalt.Sip.Supervisor.Ring3PeChildLauncher` | Basalt.Sip.Supervisor |
 | [`LaunchPeChildWithQuota(ulong, ulong, ulong, ulong, ulong, ulong, ulong, ulong, ulong, ulong, out ulong, out ulong, out ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-Ring3PeChildLauncher#launchpechildwithquota) | Method | `Basalt.Sip.Supervisor.Ring3PeChildLauncher` | Basalt.Sip.Supervisor |
-| [`LaunchSharedPicoSandbox(ShellContext, ulong, ulong, ulong, ulong[], out ulong, out ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#launchsharedpicosandbox) | Method | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
 | [`LaunchTag`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltServiceEntry#public-members) | Field | `Basalt.Sdk.BasaltServiceEntry` | Basalt.Sdk |
-| [`LaunchTag`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ServiceRecordObject#public-members) | Field | `Basalt.Sip.Shell.ServiceRecordObject` | Basalt.ConsoleCore |
 | [`LayoutColemak`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-KeyboardLayouts#public-members) | Field | `Basalt.Sip.Common.KeyboardLayouts` | Basalt.BaseInternal |
 | [`LayoutCount`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-KeyboardLayouts#public-members) | Field | `Basalt.Sip.Common.KeyboardLayouts` | Basalt.BaseInternal |
 | [`LayoutDe`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-KeyboardLayouts#public-members) | Field | `Basalt.Sip.Common.KeyboardLayouts` | Basalt.BaseInternal |
 | [`LayoutDvorak`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-KeyboardLayouts#public-members) | Field | `Basalt.Sip.Common.KeyboardLayouts` | Basalt.BaseInternal |
 | [`LayoutFr`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-KeyboardLayouts#public-members) | Field | `Basalt.Sip.Common.KeyboardLayouts` | Basalt.BaseInternal |
 | [`LayoutKind`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-InteropServices-LayoutKind) | Type | `System.Runtime.InteropServices.LayoutKind` | Basalt.ZeroCore |
+| [`LayoutState`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-DiskProvisionGuard#public-members) | Field | `Basalt.Sip.Common.DiskProvisionGuard` | Basalt.BaseInternal |
 | [`LayoutUk`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-KeyboardLayouts#public-members) | Field | `Basalt.Sip.Common.KeyboardLayouts` | Basalt.BaseInternal |
 | [`LayoutUs`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-KeyboardLayouts#public-members) | Field | `Basalt.Sip.Common.KeyboardLayouts` | Basalt.BaseInternal |
 | [`LdelemaRef(object[], nint, MethodTable*)`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-TypeCast#ldelemaref) | Method | `System.Runtime.TypeCast` | Basalt.ZeroCore |
@@ -65,9 +64,9 @@
 | [`LiteralStartsWith(string, byte[], int, int)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-TextBuf#literalstartswith) | Method | `Basalt.Sip.Shell.TextBuf` | Basalt.ConsoleCore |
 | [`LiveInodeCount`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-InodeTree#public-members) | Field | `Basalt.Sip.Fs.InodeTree` | Basalt.Sip.Fs |
 | [`LiveInodes`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-FilesystemVolumeInfo#public-members) | Field | `Basalt.Sdk.Driver.FilesystemVolumeInfo` | Basalt.Sdk |
-| [`LiveInodes`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-VolumeStatObject#public-members) | Field | `Basalt.Sip.Shell.VolumeStatObject` | Basalt.ConsoleCore |
 | [`LoadCaBundleFromMem(ulong, uint, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-X509WebPkiVerifier#loadcabundlefrommem) | Method | `Basalt.Sip.Network.X509WebPkiVerifier` | Basalt.Sip.Network |
 | [`LoadInstalledAppExecutable(int, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-PackageServiceHost#loadinstalledappexecutable) | Method | `Basalt.Sip.Supervisor.PackageServiceHost` | Basalt.Sip.Supervisor |
+| [`LoadIntoTrustStore()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-BuiltInWebPkiRoots#loadintotruststore) | Method | `Basalt.Sip.Network.BuiltInWebPkiRoots` | Basalt.Sip.Network |
 | [`LoadOptions`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-BootConfigSource#public-members) | Field | `Basalt.Kernel.BootConfigSource` | Basalt.Kernel (ARM64) |
 | [`LoadOptions`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-BootConfigSource#public-members) | Field | `Basalt.Kernel.BootConfigSource` | Basalt.Kernel (x64) |
 | [`LoadOptionsViolation`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-BootSetAuthResult#public-members) | Field | `Basalt.Kernel.Uefi.BootSetAuthResult` | Basalt.Kernel (ARM64) |

@@ -4,7 +4,7 @@
 
 **Declared access** `internal`
 
-Implements dual-target IOMMU device registry, capability leases, Calls 12..13 DMA and BAR mapping, and synchronous teardown. Implements kernel-mediated PCIe MSI-X and legacy MSI IRQ event bindings (Call 14), ISR signaling, and teardown. Implements IOMMU Second-Level Page Table allocation, mapping, RMRR seeding, permanent hardware frame tracking, and frame quarantine.
+Implements dual-target IOMMU device registry, capability leases, Calls 12..13 DMA and BAR mapping, and synchronous DMA teardown. Implements kernel-mediated PCIe MSI-X and legacy MSI IRQ event bindings (Call 14), ISR signaling, and teardown. Implements IOMMU Second-Level Page Table allocation, mapping, RMRR seeding, permanent hardware frame tracking, and frame quarantine.
 
 ## Internal members
 
@@ -1353,7 +1353,7 @@ private static bool ReleaseDeviceInternalLocked(
 )
 ```
 
-Disables DMA, IRQs, BAR mappings, and SLPT frames for `dev` following strict teardown ordering.
+Disables DMA, IRQs, BAR mappings, and SLPT frames for `dev` following strict synchronous teardown ordering.
 
 | Parameter | Description |
 | --- | --- |

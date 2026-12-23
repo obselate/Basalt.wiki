@@ -4,7 +4,7 @@
 
 **Declared access** `public`
 
-Ring-3 G# BasaltFS v2 filesystem service multiplexing dynamically scaled capability-scoped client sessions over an O(1) Event Port, zero-copy VMO rings, and BLK.\*.
+Ring-3 G# BasaltFS filesystem service multiplexing dynamically scaled capability-scoped client sessions over an O(1) Event Port, zero-copy VMO rings, and BLK.\*.
 
 ## Public members
 
@@ -142,11 +142,11 @@ private static int DispatchFsOp(
 )
 ```
 
-Dispatches one BasaltFS v2 client RPC while strictly enforcing the caller session's subtree root inode, multi-volume routing, and capability rights mask.
+Dispatches one BasaltFS client RPC while strictly enforcing the caller session's subtree root inode, multi-volume routing, and capability rights mask.
 
 | Parameter | Description |
 | --- | --- |
-| `volume` | Mounted root BasaltFS v2 volume manager. |
+| `volume` | Mounted root BasaltFS volume manager. |
 | `mounts` | Active multi-volume mount table for `/volumes/<label>`. |
 | `slot` | Caller client session slot index (0..31). |
 | `clientEp` | Active client endpoint handle table. |
@@ -276,7 +276,7 @@ Reaps every other client session whose peer endpoint is already closed so unmoun
 
 | Parameter | Description |
 | --- | --- |
-| `volume` | Primary BasaltFS v2 volume instance. |
+| `volume` | Primary BasaltFS volume instance. |
 | `mounts` | Mounted secondary volume table. |
 | `callerSlot` | Active client slot currently dispatching FsOpUnmountVolume. |
 | `clientEp` | Active client endpoint table. |

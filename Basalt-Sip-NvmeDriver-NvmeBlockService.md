@@ -70,7 +70,7 @@ Runs the persistent multi-client BLK.NVME block service backed by a supervisor-o
 | `ServiceQueueVmoBytes` | `ulong` | Byte size of the persistent service queue VMO (5 pages: ASQ, ACQ, IOSQ, IOCQ, and 4 KB PRP list page). |
 | `WaitArrayVaddr` | `ulong` | Virtual base address for the 4 KB WaitSetWait handle-array VMO. |
 
-[AcceptClientSession](#acceptclientsession) / [CleanupHardware](#cleanuphardware) / [CloseClientSession](#closeclientsession) / [CloseHardwareOrOverlayClientSession](#closehardwareoroverlayclientsession) / [CloseRamDiskClientSession](#closeramdiskclientsession) / [FallbackToRamDisk](#fallbacktoramdisk) / [HandleClientRequest](#handleclientrequest) / [HandleRamDiskClientRequest](#handleramdiskclientrequest) / [InspectNamespaceWriteSafety](#inspectnamespacewritesafety) / [ReadInspect8Sectors](#readinspect8sectors)
+[AcceptClientSession](#acceptclientsession) / [CheckRangeAllZeroNvme](#checkrangeallzeronvme) / [CleanupHardware](#cleanuphardware) / [CloseClientSession](#closeclientsession) / [CloseHardwareOrOverlayClientSession](#closehardwareoroverlayclientsession) / [CloseRamDiskClientSession](#closeramdiskclientsession) / [FallbackToRamDisk](#fallbacktoramdisk) / [HandleClientRequest](#handleclientrequest) / [HandleRamDiskClientRequest](#handleramdiskclientrequest) / [InspectNamespaceWriteSafety](#inspectnamespacewritesafety) / [ReadInspect8Sectors](#readinspect8sectors)
 
 ### AcceptClientSession
 
@@ -95,6 +95,42 @@ Receives a linearly transferred client session endpoint and ring VMO grant from 
 | `clientIsAdmin` | Active per-client admin authorization flag table. |
 
 **Returns** RpcOk on success, or an explicit negative RPC error code.
+
+### CheckRangeAllZeroNvme
+
+```csharp
+private static bool CheckRangeAllZeroNvme(
+    ulong barVirt,
+    ulong dstrdBytes,
+    ulong ioIrq,
+    ulong startLba,
+    ulong sectorCount,
+    ref uint nextCid,
+    ref uint ioSqTail,
+    ref uint ioCqHead,
+    ref uint ioPhase,
+    ref ulong ioIrqs,
+    out bool outReadOk
+)
+```
+
+Scans &lt;paramref name="sectorCount"/&gt; 512-byte sectors starting at &lt;paramref name="startLba"/&gt; read-only and returns true only if every byte is zero.
+
+| Parameter | Description |
+| --- | --- |
+| `barVirt` | Mapped BAR0 Ring-3 virtual base address. |
+| `dstrdBytes` | NVMe doorbell stride in bytes. |
+| `ioIrq` | Bound I/O interrupt event handle. |
+| `startLba` | Starting physical 512-byte LBA. |
+| `sectorCount` | Number of 512-byte sectors to check. |
+| `nextCid` | Running NVMe command identifier. |
+| `ioSqTail` | Running I/O SQ1 tail index. |
+| `ioCqHead` | Running I/O CQ1 head index. |
+| `ioPhase` | Expected I/O CQ1 phase bit. |
+| `ioIrqs` | Cumulative I/O interrupt count. |
+| `outReadOk` | Receives false if any read failed. |
+
+**Returns** True when all reads succeeded and every byte in the range was zero.
 
 ### CleanupHardware
 
@@ -376,7 +412,6 @@ private static bool InspectNamespaceWriteSafety(
     ulong dstrdBytes,
     ulong ioIrq,
     ulong nsBlocks,
-    ulong serialWord,
     DiskProvisionGuard provGuard,
     ref uint nextCid,
     ref uint ioSqTail,
@@ -396,7 +431,6 @@ Reads NVMe Namespace 1 metadata strictly read-only to populate &lt;paramref name
 | `dstrdBytes` | NVMe doorbell stride in bytes. |
 | `ioIrq` | Bound I/O interrupt event handle. |
 | `nsBlocks` | Total 512-byte sectors reported by Namespace 1. |
-| `serialWord` | First 8 bytes of the NVMe controller serial number. |
 | `provGuard` | Non-destructive GPT provisioning guard populated with foreign, ESP, and BasaltFS extents. |
 | `nextCid` | Running NVMe command identifier. |
 | `ioSqTail` | Running I/O SQ1 tail index. |

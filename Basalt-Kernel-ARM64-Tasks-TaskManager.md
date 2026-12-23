@@ -18,7 +18,7 @@ Manages isolated Ring-3 task address spaces, demand-paged capability handle tabl
 | `MaxCloseRegistrations` | `int` | Dynamic boot-proportional capacity of concurrent task close registrations. |
 | `MaxWorklistRegs` | `int` | Maximum number of child task close registrations queued in a single stack worklist batch. |
 | `MaxHandlesPerTask` | `int` | Maximum number of capability handle slots per task (2^20 = 1,048,576). |
-| `UserCodeVirtAddr` | `ulong` | Fixed Ring-3 virtual address where raw Stage 2 payload code is mapped RX. |
+| `UserCodeVirtAddr` | `ulong` | Fixed Ring-3 virtual address where raw user payload code is mapped RX. |
 | `TrampolineVirtAddr` | `ulong` | Fixed Ring-3 virtual address of the sealed capability syscall trampoline page. |
 | `FlagTeardownInProgress` | `uint` | Teardown flag bit indicating two-phase teardown is currently executing for [`TaskControlBlock.TeardownGeneration`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-TaskControlBlock). |
 | `FlagTeardownFailed` | `uint` | Teardown flag bit recording that a hardware IOMMU invalidation timed out during teardown. |

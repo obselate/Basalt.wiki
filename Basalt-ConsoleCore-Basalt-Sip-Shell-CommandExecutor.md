@@ -4,7 +4,7 @@
 
 **Declared access** `public`
 
-Executes all nine Basalt interactive console nouns (`system`, `service`, `task`, `device`, `volume`, `file`, `window`, `cap`, `pkg`) against live Ring-3 services and Ring-0 telemetry.
+Executes all nine Basalt interactive console nouns (`system`, `service`, `device`, `volume`, `file`, `cap`, `pkg`, `net`, `install`) against live Ring-3 services and Ring-0 telemetry.
 
 ## Public members
 
@@ -18,14 +18,13 @@ Executes all nine Basalt interactive console nouns (`system`, `service`, `task`,
 | `CachedVolumeTotalBlocks` | `ulong` | Last cached volume total 4 KB blocks. |
 | `CachedVolumeUsedBlocks` | `ulong` | Last cached volume used 4 KB blocks. |
 | `ClearRequested` | `bool` | Non-zero when the console requested a full screen clear. |
-| `CompEp` | `ulong` | Connected UI.COMP compositor channel endpoint handle. |
-| `CompRingBase` | `ulong` | Mapped virtual base address of the 4 KB UI.COMP session ring. |
 | `Ctx` | `ShellContext` | Active shell IPC context holding SUP.DIR and FS.ROOT channels. |
 | `CurrentUser` | `byte[]` | Active console account identifier buffer (default `"default"`). |
 | `CurrentUserLen` | `int` | Valid byte length of &lt;see cref="CurrentUser"/&gt;. |
 | `CwdInode` | `uint` | Current working directory inode identifier (1 = root `/`). |
 | `CwdPath` | `byte[]` | Current working directory path ASCII buffer. |
 | `CwdPathLen` | `int` | Valid byte length of &lt;see cref="CwdPath"/&gt;. |
+| `HeldDiskKind` | `uint` | Physical disk kind held untouched when &lt;see cref="IsHeldUnrecognizedVolume"/&gt; is true (1=NVMe, 2=USB-GPT, 4=SATA-AHCI). |
 | `HidEp` | `ulong` | Optional connected HID.IN client channel endpoint handle for live keymap synchronization. |
 | `HidRingBase` | `ulong` | Optional mapped virtual base address of the 4 KB HID.IN session ring. |
 | `HomePath` | `byte[]` | Active user workspace home directory path buffer (default `"/users/default"`). |
@@ -33,23 +32,15 @@ Executes all nine Basalt interactive console nouns (`system`, `service`, `task`,
 | `InteractiveMode` | `uint` | Requested interactive console modal mode (0 = none, 1 = file view pager, 2 = file edit text editor). |
 | `InteractivePath` | `byte[]` | Normalized target file path buffer for interactive pager or editor requests. |
 | `InteractivePathLen` | `int` | Valid byte length of &lt;see cref="InteractivePath"/&gt;. |
-| `OpenWindowRequest` | `uint` | Requested window open target (0 = none, 1 = console, 2 = inspector). |
+| `IsHeldUnrecognizedVolume` | `bool` | True when FS.EXE left an unrecognized physical BasaltFS volume untouched and temporary RAM storage is active. |
 | `TscHz` | `ulong` | Calibrated TSC frequency in Hertz. |
 
-[Constructor](#constructor) / [ControlService](#controlservice) / [ExecuteLine](#executeline) / [PopulateDeviceList](#populatedevicelist) / [PopulateFileList](#populatefilelist) / [PopulateServiceList](#populateservicelist) / [PopulateTaskList](#populatetasklist) / [ReadFileIntoBuffer](#readfileintobuffer) / [RefreshStatusTelemetry](#refreshstatustelemetry) / [RegisterStagedBinary](#registerstagedbinary) / [ResolvePath](#resolvepath) / [ResolvePathUtf8](#resolvepathutf8) / [RunGuestBinary](#runguestbinary) / [SeedDefaultVolumeIfEmpty](#seeddefaultvolumeifempty) / [SetHidSession](#sethidsession) / [WriteBytesFileUtf8](#writebytesfileutf8) / [WriteExistingVmoUtf8](#writeexistingvmoutf8)
+[Constructor](#constructor) / [ControlService](#controlservice) / [ExecuteLine](#executeline) / [PopulateDeviceList](#populatedevicelist) / [PopulateFileList](#populatefilelist) / [PopulateServiceList](#populateservicelist) / [ReadFileIntoBuffer](#readfileintobuffer) / [RefreshStatusTelemetry](#refreshstatustelemetry) / [ResolvePath](#resolvepath) / [ResolvePathUtf8](#resolvepathutf8) / [SeedDefaultVolumeIfEmpty](#seeddefaultvolumeifempty) / [SetHidSession](#sethidsession) / [WriteBytesFileUtf8](#writebytesfileutf8) / [WriteExistingVmoUtf8](#writeexistingvmoutf8)
 
 ### Constructor
 
 ```csharp
-public CommandExecutor(
-    ShellContext ctx,
-    ulong bootInfoBase,
-    ulong compEp,
-    ulong compRingBase,
-    ulong tscHz,
-    ulong picoHostVmo,
-    ulong picoHostBytes
-)
+public CommandExecutor(ShellContext ctx, ulong bootInfoBase, ulong tscHz)
 ```
 
 Initializes the command executor with live IPC channels and system metadata.
@@ -58,11 +49,7 @@ Initializes the command executor with live IPC channels and system metadata.
 | --- | --- |
 | `ctx` | Active shell IPC context. |
 | `bootInfoBase` | Mapped virtual base address of read-only BasaltBootInfo v1. |
-| `compEp` | Connected UI.COMP channel endpoint. |
-| `compRingBase` | Mapped virtual base address of the UI.COMP session ring. |
 | `tscHz` | Platform calibrated TSC frequency in Hertz. |
-| `picoHostVmo` | Read-only PICOHOST.EXE image VMO handle. |
-| `picoHostBytes` | Exact byte length of PICOHOST.EXE. |
 
 ### ControlService
 
@@ -136,18 +123,6 @@ Populates a structured `service list` table directly for both the console and th
 | --- | --- |
 | `result` | Destination table populated with active service rows. |
 
-### PopulateTaskList
-
-```csharp
-public void PopulateTaskList(ConsoleTable result)
-```
-
-Populates a structured `task list` table of tracked user Pico-process tasks after reaping any exited threads.
-
-| Parameter | Description |
-| --- | --- |
-| `result` | Destination table populated with tracked tasks. |
-
 ### ReadFileIntoBuffer
 
 ```csharp
@@ -161,7 +136,7 @@ public bool ReadFileIntoBuffer(
 )
 ```
 
-Reads a BasaltFS v2 file at &lt;paramref name="pathBuf"/&gt; directly into &lt;paramref name="outBuf"/&gt; up to &lt;paramref name="outCap"/&gt; bytes.
+Reads a BasaltFS file at &lt;paramref name="pathBuf"/&gt; directly into &lt;paramref name="outBuf"/&gt; up to &lt;paramref name="outCap"/&gt; bytes.
 
 | Parameter | Description |
 | --- | --- |
@@ -181,20 +156,6 @@ public void RefreshStatusTelemetry()
 ```
 
 Refreshes cached Ring-0 memory and mounted volume telemetry for the desktop top bar.
-
-### RegisterStagedBinary
-
-```csharp
-public void RegisterStagedBinary(int slot, ulong vmo, ulong byteLen)
-```
-
-Registers one staged boot binary VMO so first-boot volume seeding can populate `/apps` and `/lib`.
-
-| Parameter | Description |
-| --- | --- |
-| `slot` | Zero-based staged slot index (0..15). |
-| `vmo` | Read-only VMO handle with RightsGrant. |
-| `byteLen` | Exact image byte length. |
 
 ### ResolvePath
 
@@ -260,35 +221,13 @@ Resolves an arbitrary 1..1024 byte UTF-8 path via server-side FsOpLookupPath in 
 
 **Returns** True when all intermediate directories existed and leaf syntax is valid.
 
-### RunGuestBinary
-
-```csharp
-public void RunGuestBinary(
-    byte[] line,
-    int pathOff,
-    int pathLen,
-    bool waitForExit,
-    ConsoleTable result
-)
-```
-
-Launches a BasaltFS ELF64 or Win64 PE32+ guest binary in an isolated Pico-process sandbox.
-
-| Parameter | Description |
-| --- | --- |
-| `line` | Source command buffer. |
-| `pathOff` | Path token offset. |
-| `pathLen` | Path token length. |
-| `waitForExit` | True to wait for completion and capture guest stdout. |
-| `result` | Output table receiving exit status and stdout. |
-
 ### SeedDefaultVolumeIfEmpty
 
 ```csharp
 public void SeedDefaultVolumeIfEmpty()
 ```
 
-Seeds default workspace welcome note and optional staged foreign demo binaries without adding extra directories to root "/".
+Seeds the default workspace welcome note without adding extra directories to root "/".
 
 ### SetHidSession
 
@@ -317,7 +256,7 @@ public bool WriteBytesFileUtf8(
 )
 ```
 
-Writes a byte slice into BasaltFS v2 under &lt;paramref name="dirInode"/&gt; with a 1..255 byte UTF-8 leaf filename.
+Writes a byte slice into BasaltFS under &lt;paramref name="dirInode"/&gt; with a 1..255 byte UTF-8 leaf filename.
 
 | Parameter | Description |
 | --- | --- |
@@ -344,7 +283,7 @@ public bool WriteExistingVmoUtf8(
 )
 ```
 
-Writes an existing readable VMO into BasaltFS v2 under &lt;paramref name="dirInode"/&gt; with a 1..255 byte UTF-8 leaf filename.
+Writes an existing readable VMO into BasaltFS under &lt;paramref name="dirInode"/&gt; with a 1..255 byte UTF-8 leaf filename.
 
 | Parameter | Description |
 | --- | --- |
@@ -362,8 +301,6 @@ Writes an existing readable VMO into BasaltFS v2 under &lt;paramref name="dirIno
 | Field | Type | Description |
 | --- | --- | --- |
 | `MaxCaps` | `int` | Maximum user-created VMO capabilities tracked by the `cap` noun. |
-| `MaxTasks` | `int` | Maximum concurrent user-launched Pico-process tasks tracked by the interactive console. |
-| `PicoCtrlBase` | `ulong` | Base virtual address for per-task 4 KB PicoHost control VMOs (stride 4 KB, up to 8 concurrent tasks). |
 | `ScratchBase` | `ulong` | Temporary 256 KB scratch mapping base for FS reads, RPC list VMOs, and binary header checks. |
 | `_capActive` | `uint[]` | Tracked user capability active flags. |
 | `_capHandles` | `ulong[]` | Tracked user capability packed kernel handles. |
@@ -371,26 +308,9 @@ Writes an existing readable VMO into BasaltFS v2 under &lt;paramref name="dirIno
 | `_capRights` | `uint[]` | Tracked user capability rights flags (1=ro, 2=rw). |
 | `_capSizes` | `ulong[]` | Tracked user capability byte lengths. |
 | `_nextCapId` | `uint` | Next monotonic user capability identifier. |
-| `_nextTaskId` | `uint` | Next monotonic user task identifier. |
-| `_picoHostBytes` | `ulong` | Exact byte length of PICOHOST.EXE. |
-| `_picoHostVmo` | `ulong` | Read-only PICOHOST.EXE VMO handle for launching user ELF/PE apps. |
-| `_picoReady` | `bool` | True once shared PICOHOST.EXE template VMOs are prepared. |
 | `_pipeScratch` | `ConsoleTable` | Reusable temporary table for pipe execution. |
-| `_stageBytes` | `ulong[]` | Exact byte lengths for each staged image in &lt;see cref="_stageVmos"/&gt;. |
-| `_stageVmos` | `ulong[]` | Staged read-only VMO handles for first-boot `/apps` and `/lib` seeding. |
-| `_taskActive` | `uint[]` | Tracked user task active flags. |
-| `_taskBootEps` | `ulong[]` | Tracked user task bootstrap channel endpoints. |
-| `_taskBootRings` | `ulong[]` | Tracked user task bootstrap channel ring VMOs. |
-| `_taskCtrlVmos` | `ulong[]` | Tracked user task 4 KB control VMOs. |
-| `_taskHandles` | `ulong[]` | Tracked user task kernel Task handles. |
-| `_taskIds` | `uint[]` | Tracked user task identifiers. |
-| `_taskKinds` | `uint[]` | Tracked user task guest kind (1=ELF64, 2=PE32+). |
-| `_taskName0` | `ulong[]` | Tracked user task binary name chunks (first 8 bytes). |
-| `_taskName1` | `ulong[]` | Tracked user task binary name chunks (second 8 bytes). |
-| `_taskPrivVmos` | `ulong[]` | Private writable section VMOs for tracked user tasks (MaxTasks \* 16). |
-| `_taskThreads` | `ulong[]` | Tracked user task kernel Thread handles. |
 
-[AddHelpRow](#addhelprow) / [AddKvBytes](#addkvbytes) / [AddKvHex](#addkvhex) / [AddKvLiteral](#addkvliteral) / [AddKvSlice](#addkvslice) / [AddKvU64](#addkvu64) / [AddKvUtcTimestamp](#addkvutctimestamp) / [AppendInodeTimestamps](#appendinodetimestamps) / [BuildNormalizedTargetPath](#buildnormalizedtargetpath) / [DescribePciClass](#describepciclass) / [EnsurePkgsDirectory](#ensurepkgsdirectory) / [ExecuteCap](#executecap) / [ExecuteDevice](#executedevice) / [ExecuteFile](#executefile) / [ExecuteHelp](#executehelp) / [ExecuteService](#executeservice) / [ExecuteSystem](#executesystem) / [ExecuteTask](#executetask) / [ExecuteVolume](#executevolume) / [ExecuteVolumeList](#executevolumelist) / [ExecuteVolumeMount](#executevolumemount) / [ExecuteVolumeUnmount](#executevolumeunmount) / [ExecuteWindow](#executewindow) / [FindCapSlot](#findcapslot) / [FormatBdf](#formatbdf) / [FormatEntropySources](#formatentropysources) / [LookupChildEntry](#lookupchildentry) / [ReadLeadingRangeVmo](#readleadingrangevmo) / [ReapExitedTasks](#reapexitedtasks) / [SeedStagedFile](#seedstagedfile) / [StopTaskSlot](#stoptaskslot) / [TryOpenWithDeclarativeHandler](#tryopenwithdeclarativehandler) / [UpdateCwdPathString](#updatecwdpathstring) / [WriteBytesFile](#writebytesfile) / [WriteBytesFileRaw](#writebytesfileraw)
+[AddHelpRow](#addhelprow) / [AddKvBytes](#addkvbytes) / [AddKvHex](#addkvhex) / [AddKvLiteral](#addkvliteral) / [AddKvSlice](#addkvslice) / [AddKvU64](#addkvu64) / [AddKvUtcTimestamp](#addkvutctimestamp) / [AppendInodeTimestamps](#appendinodetimestamps) / [BuildNormalizedTargetPath](#buildnormalizedtargetpath) / [DescribePciClass](#describepciclass) / [ExecuteCap](#executecap) / [ExecuteDevice](#executedevice) / [ExecuteFile](#executefile) / [ExecuteHelp](#executehelp) / [ExecuteService](#executeservice) / [ExecuteSystem](#executesystem) / [ExecuteVolume](#executevolume) / [ExecuteVolumeList](#executevolumelist) / [ExecuteVolumeMount](#executevolumemount) / [ExecuteVolumeUnmount](#executevolumeunmount) / [FindCapSlot](#findcapslot) / [FormatBdf](#formatbdf) / [FormatEntropySources](#formatentropysources) / [LookupChildEntry](#lookupchildentry) / [ReadLeadingRangeVmo](#readleadingrangevmo) / [ResolveRuntimeArch](#resolveruntimearch) / [TryOpenWithDeclarativeHandler](#tryopenwithdeclarativehandler) / [UpdateCwdPathString](#updatecwdpathstring) / [WriteBytesFile](#writebytesfile) / [WriteBytesFileRaw](#writebytesfileraw)
 
 ### AddHelpRow
 
@@ -511,7 +431,7 @@ Appends an ISO-8601 UTC timestamp row or "unsynced" when &lt;paramref name="unix
 private void AppendInodeTimestamps(ConsoleTable tbl, uint ino)
 ```
 
-Queries BasaltFS v2 created and modified UTC timestamps for &lt;paramref name="ino"/&gt; and appends rows to &lt;paramref name="tbl"/&gt;.
+Queries BasaltFS created and modified UTC timestamps for &lt;paramref name="ino"/&gt; and appends rows to &lt;paramref name="tbl"/&gt;.
 
 | Parameter | Description |
 | --- | --- |
@@ -553,16 +473,6 @@ Returns a human-readable class label for a 24-bit PCI Class/Subclass/ProgIf code
 | `cls24` | 24-bit PCI class code. |
 
 **Returns** Concise device class string literal.
-
-### EnsurePkgsDirectory
-
-```csharp
-private uint EnsurePkgsDirectory()
-```
-
-Ensures `/pkgs` exists in the BasaltFS root directory and returns its inode ID.
-
-**Returns** Non-zero inode identifier for `/pkgs`, or 0 on failure.
 
 ### ExecuteCap
 
@@ -660,20 +570,6 @@ Executes the `system` noun (`status`, `audit`, `memory`, `cpus`, `reboot`, `halt
 | `st` | Parsed stage. |
 | `result` | Output table. |
 
-### ExecuteTask
-
-```csharp
-private void ExecuteTask(byte[] line, ParsedCommandStage st, ConsoleTable result)
-```
-
-Executes the `task` noun (`list`, `run`, `inspect`, `stop`).
-
-| Parameter | Description |
-| --- | --- |
-| `line` | Input ASCII buffer. |
-| `st` | Parsed stage. |
-| `result` | Output table. |
-
 ### ExecuteVolume
 
 ```csharp
@@ -739,24 +635,6 @@ Executes `volume unmount <label>`, flushing and detaching a mounted volume under
 | `line` | Input command line buffer. |
 | `st` | Parsed command stage. |
 | `result` | Output text or error result. |
-
-### ExecuteWindow
-
-```csharp
-private void ExecuteWindow(
-    byte[] line,
-    ParsedCommandStage st,
-    ConsoleTable result
-)
-```
-
-Executes the `window` noun (`list`, `focus`, `move`, `resize`, `close`, `open`).
-
-| Parameter | Description |
-| --- | --- |
-| `line` | Input ASCII buffer. |
-| `st` | Parsed stage. |
-| `result` | Output table. |
 
 ### FindCapSlot
 
@@ -853,39 +731,15 @@ Reads up to &lt;paramref name="maxBytes"/&gt; from offset 0 of file &lt;paramref
 
 **Returns** True when FsOpReadRange succeeded cleanly.
 
-### ReapExitedTasks
+### ResolveRuntimeArch
 
 ```csharp
-private void ReapExitedTasks()
+private string ResolveRuntimeArch()
 ```
 
-Reaps any background user Pico-tasks whose main thread has already exited.
+Queries Supervisor for the active kernel architecture without retaining any VMO handle.
 
-### SeedStagedFile
-
-```csharp
-private void SeedStagedFile(uint dirInode, string fileName, int stageSlot)
-```
-
-Seeds one staged boot binary into BasaltFS directory &lt;paramref name="dirInode"/&gt;.
-
-| Parameter | Description |
-| --- | --- |
-| `dirInode` | Target parent directory inode. |
-| `fileName` | Filename literal (max 16 chars). |
-| `stageSlot` | Index into &lt;see cref="_stageVmos"/&gt;. |
-
-### StopTaskSlot
-
-```csharp
-private void StopTaskSlot(int slot)
-```
-
-Stops and reclaims all resources for tracked user task &lt;paramref name="slot"/&gt;.
-
-| Parameter | Description |
-| --- | --- |
-| `slot` | Zero-based task slot index. |
+**Returns** Architecture label (`x86_64`, `arm64`, or `unknown`).
 
 ### TryOpenWithDeclarativeHandler
 

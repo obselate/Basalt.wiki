@@ -336,8 +336,6 @@
 | [`StagedKernelBytes`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-UefiSipImageReader#internal-members) | Field | `Basalt.Kernel.Uefi.UefiSipImageReader` | Basalt.Kernel (x64) |
 | [`StagedKernelPhys`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiSipImageReader#internal-members) | Field | `Basalt.Kernel.Uefi.UefiSipImageReader` | Basalt.Kernel (ARM64) |
 | [`StagedKernelPhys`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-UefiSipImageReader#internal-members) | Field | `Basalt.Kernel.Uefi.UefiSipImageReader` | Basalt.Kernel (x64) |
-| [`StageFromBootVolume(void*, EfiSystemTable*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiSipImageReader#stagefrombootvolume) | Method | `Basalt.Kernel.Uefi.UefiSipImageReader` | Basalt.Kernel (ARM64) |
-| [`StageFromBootVolume(void*, EfiSystemTable*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-UefiSipImageReader#stagefrombootvolume) | Method | `Basalt.Kernel.Uefi.UefiSipImageReader` | Basalt.Kernel (x64) |
 | [`StageTag`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Audit-FlightRecorderEntry#internal-members) | Field | `Basalt.Kernel.Audit.FlightRecorderEntry` | Basalt.Kernel (ARM64) |
 | [`StageTag`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Audit-FlightRecorderEntry#internal-members) | Field | `Basalt.Kernel.Audit.FlightRecorderEntry` | Basalt.Kernel (x64) |
 | [`StartBus`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Io-McfgSegmentEntry#internal-members) | Field | `Basalt.Kernel.Io.McfgSegmentEntry` | Basalt.Kernel (ARM64) |

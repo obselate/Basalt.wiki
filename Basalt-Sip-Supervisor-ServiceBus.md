@@ -4,11 +4,11 @@
 
 **Declared access** `public`
 
-Production Ring-3 capability service bus launching, brokering, supervising, respawning, and shutting down NVME.EXE, FS.EXE, and SHELL.EXE.
+Production Ring-3 capability service bus launching, brokering, supervising, respawning, and shutting down Base OS services and CONSOLE.EXE.
 
 ## Public members
 
-[AllocCtrlReqId](#allocctrlreqid) / [BootAndVerifyServices](#bootandverifyservices) / [DrainDirectoryEndpoint](#draindirectoryendpoint) / [ForwardBrokeredClient](#forwardbrokeredclient) / [GetBootInfoVaddr](#getbootinfovaddr) / [GetHardwareCompatMask](#gethardwarecompatmask) / [GetPlatformExtVaddr](#getplatformextvaddr) / [HandleListServices](#handlelistservices) / [HandleSystemControl](#handlesystemcontrol) / [HasPendingFaultForTag](#haspendingfaultfortag) / [IsEntropyReady](#isentropyready) / [IsRootDeviceClaimedByBase](#isrootdeviceclaimedbybase) / [QueryVirtioCapsForBdf](#queryvirtiocapsforbdf) / [RunInteractiveSupervisorLoop](#runinteractivesupervisorloop) / [ShutdownAllServices](#shutdownallservices) / [StartInteractiveDesktopServices](#startinteractivedesktopservices) / [TryConsumeFaultForTag](#tryconsumefaultfortag)
+[AllocCtrlReqId](#allocctrlreqid) / [DrainDirectoryEndpoint](#draindirectoryendpoint) / [ForwardBrokeredClient](#forwardbrokeredclient) / [GetBootInfoVaddr](#getbootinfovaddr) / [GetHardwareCompatMask](#gethardwarecompatmask) / [GetPlatformExtVaddr](#getplatformextvaddr) / [HandleListServices](#handlelistservices) / [HandleSystemControl](#handlesystemcontrol) / [HasPendingFaultForTag](#haspendingfaultfortag) / [IsEntropyReady](#isentropyready) / [IsRootDeviceClaimedByBase](#isrootdeviceclaimedbybase) / [QueryVirtioCapsForBdf](#queryvirtiocapsforbdf) / [RunInteractiveSupervisorLoop](#runinteractivesupervisorloop) / [ShutdownAllServices](#shutdownallservices) / [StartInteractiveDesktopServices](#startinteractivedesktopservices) / [TryConsumeFaultForTag](#tryconsumefaultfortag)
 
 ### AllocCtrlReqId
 
@@ -19,82 +19,6 @@ public static ulong AllocCtrlReqId()
 Allocates the next monotonic control-RPC correlation identifier.
 
 **Returns** Non-zero 64-bit request identifier.
-
-### BootAndVerifyServices
-
-```csharp
-public static bool BootAndVerifyServices(
-    ulong bootInfoVaddr,
-    ulong serviceEp,
-    ulong seed,
-    ulong resultVaddr,
-    out ulong outSvcBusOk,
-    out ulong outFsPersistedOk,
-    out ulong outShellPipesOk,
-    out ulong outGpuVkOk,
-    out ulong outVkCompOk,
-    out ulong outFrameHash,
-    out ulong outPicoElfOk,
-    out ulong outPicoPeOk,
-    out ulong outPicoFrameHash,
-    out ulong outCRustElfOk,
-    out ulong outCWin64PeOk,
-    out ulong outCRustFsOk,
-    out ulong outCRustFrameHash,
-    out ulong outConsoleCOk,
-    out ulong outConsoleRustOk,
-    out ulong outConsoleHash,
-    out ulong outUsbXhciOk,
-    out ulong outNetIpv4Ok,
-    out ulong outIoDigest,
-    out ulong outDynElfCppOk,
-    out ulong outWin64Dx12Ok,
-    out ulong outVendorGpuOk,
-    out ulong outDx12FrameHash,
-    out ulong outScalePacingOk,
-    out ulong outFrameP50Us,
-    out ulong outFrameP99Us,
-    out ulong outFrameP100Us
-)
-```
-
-Boots NVME.EXE, FS.EXE, GPUDRV.EXE, COMP.EXE, and SHELL.EXE via the production service bus, verifies all storage and graphics pipelines, and leaves core services resident.
-
-| Parameter | Description |
-| --- | --- |
-| `bootInfoVaddr` | Mapped virtual base address of BasaltBootInfo v1. |
-| `serviceEp` | Supervisor root kernel service channel endpoint handle. |
-| `seed` | Deterministic 64-bit boot seed. |
-| `resultVaddr` | Root supervisor result telemetry VMO virtual base address for live progress breadcrumbs. |
-| `outSvcBusOk` | Receives 1 when service bus brokering and driver respawns succeeded, or an error diagnostic. |
-| `outFsPersistedOk` | Receives 1 when BasaltFS v2 persisted across NVMe driver respawn, or 0. |
-| `outShellPipesOk` | Receives 1 when all structured G# shell capability pipelines passed, or 0. |
-| `outGpuVkOk` | Receives 1 when GPU.VK virtio-gpu-pci VT-d DMA, timeline semaphores, and respawn succeeded, or an error diagnostic. |
-| `outVkCompOk` | Receives 1 when UI.COMP multi-window composition and GPU crash recovery succeeded, or 0. |
-| `outFrameHash` | Receives the verified 64-bit FNV-1a digest of the composited 640x480 desktop scanout frame. |
-| `outPicoElfOk` | Receives 1 when Wave 3D Linux ELF64 foreign workload checks passed, or an error diagnostic. |
-| `outPicoPeOk` | Receives 1 when Wave 3D Windows PE32+ foreign workload checks passed, or 0. |
-| `outPicoFrameHash` | Receives the verified 64-bit FNV-1a digest of the Wave 3D two-window foreign desktop frame. |
-| `outCRustElfOk` | Receives 1 when Wave 4A off-the-shelf C and Rust ELF64 workloads passed, or an error diagnostic. |
-| `outCWin64PeOk` | Receives 1 when Wave 4A Win64 C + relocated DLL checks passed, or 0. |
-| `outCRustFsOk` | Receives 1 when Wave 4A cold NVMe remount persistence checks passed, or 0. |
-| `outCRustFrameHash` | Receives the verified 64-bit FNV-1a digest of the Wave 4A three-window desktop frame. |
-| `outConsoleCOk` | Receives 1 when unmodified C qoiconv checks passed, or a diagnostic code. |
-| `outConsoleRustOk` | Receives 1 when unmodified multi-threaded Rust brotli checks passed, or a diagnostic code. |
-| `outConsoleHash` | Receives the combined XOR 64-bit FNV-1a digest of console codec outputs. |
-| `outUsbXhciOk` | Receives 1 when Ring-3 USB xHCI HID input and compositor focus checks passed, or a diagnostic code. |
-| `outNetIpv4Ok` | Receives 1 when Ring-3 VirtIO-Net IPv4/ARP/ICMP/UDP/TCP checks passed, or a diagnostic code. |
-| `outIoDigest` | Receives the combined deterministic 64-bit interactive I/O verification digest. |
-| `outDynElfCppOk` | Receives 1 when dynamically linked C++20 ELF64 checks passed, or a diagnostic code. |
-| `outWin64Dx12Ok` | Receives 1 when Win64 multi-DLL and DirectX 12 checks passed, or a diagnostic code. |
-| `outVendorGpuOk` | Receives 1 when bare-metal vendor PCIe GPU hardware VRAM blit scanout parity passed. |
-| `outDx12FrameHash` | Receives the verified 64-bit FNV-1a two-window C++20 and DirectX 12 desktop frame digest. |
-| `outScalePacingOk` | Receives 1 when scaled storage, multi-page NVMe PRP-list DMA, 16-window compositing, and 240-frame pacing passed. |
-| `outFrameP50Us` | Receives median damage-tracked frame presentation latency in microseconds. |
-| `outFrameP99Us` | Receives 99th-percentile damage-tracked frame presentation latency in microseconds. |
-| `outFrameP100Us` | Receives worst-case damage-tracked frame presentation latency in microseconds. |
-
-**Returns** True when all core services, graphics, guest apps, console tools, interactive I/O, dynamic linking, DirectX 12, vendor GPU, and scaling checks succeeded.
 
 ### DrainDirectoryEndpoint
 
@@ -169,7 +93,7 @@ Returns the mapped readable virtual address of the 128-byte BasaltBootPlatformEx
 public static int HandleListServices(ulong callerDirEp, out ulong outCount)
 ```
 
-Writes 32-byte registered service descriptors for BLK.NVME, FS.ROOT, GPU.VK, UI.COMP, SUP.DIR, HID.IN, and NET.IP into a caller-transferred output VMO grant.
+Writes 32-byte registered service descriptors for BLK.NVME, FS.ROOT, SUP.DIR, HID.IN, NET.IP, BLK.USB, BLK.AHCI, and installed package services into a caller-transferred output VMO grant.
 
 | Parameter | Description |
 | --- | --- |
@@ -284,27 +208,29 @@ Runs the permanent tickless interactive supervisor service bus, brokering SUP.DI
 public static void ShutdownAllServices()
 ```
 
-Cleanly shuts down resident COMP.EXE, GPUDRV.EXE, FS.EXE, and NVME.EXE services and releases all ServiceBus VMOs, handles, and DeviceCap leases.
+Cleanly shuts down resident console, package, I/O, FS.EXE, AHCI.EXE, and NVME.EXE services and releases all ServiceBus VMOs, handles, and DeviceCap leases.
 
 ### StartInteractiveDesktopServices
 
 ```csharp
 public static bool StartInteractiveDesktopServices(
     ulong bootInfoVaddr,
+    ulong serviceEp,
     ulong seed,
     ulong resultVaddr
 )
 ```
 
-Boots all Ring-3 I/O, storage, filesystem, Vulkan graphics, compositor, and interactive desktop shell services without automated self-tests and leaves them resident.
+Boots all Ring-3 Base OS I/O, storage, filesystem, and console services and leaves them resident.
 
 | Parameter | Description |
 | --- | --- |
 | `bootInfoVaddr` | Mapped virtual base address of BasaltBootInfo v1. |
+| `serviceEp` | Supervisor root kernel service channel endpoint handle. |
 | `seed` | Deterministic 64-bit boot seed. |
 | `resultVaddr` | Root supervisor result telemetry VMO virtual base address. |
 
-**Returns** True when the interactive desktop shell painted its initial frame and entered live operation.
+**Returns** True when the Base OS console signaled readiness and entered live operation.
 
 ### TryConsumeFaultForTag
 
@@ -335,30 +261,26 @@ Checks whether an unread FaultRecord matching &lt;paramref name="targetTag"/&gt;
 | `FsCtrlRingBase` | `ulong` | Virtual base address for the 4 KB FS control session ring VMO. |
 | `FsDirRingBase` | `ulong` | Virtual base address for the 4 KB FS directory channel ring VMO. |
 | `FsRelocatedBase` | `ulong` | Relocated virtual base address for supervised FS.EXE. |
-| `KeyCompDir` | `ulong` | Event Port correlation key for the COMP.EXE directory endpoint. |
 | `KeyFault` | `ulong` | Event Port correlation key for the Supervisor fault channel. |
 | `KeyFsDir` | `ulong` | Event Port correlation key for the FS.EXE directory endpoint. |
-| `KeyGpuDir` | `ulong` | Event Port correlation key for the GPUDRV.EXE directory endpoint. |
-| `KeyShellBoot` | `ulong` | Event Port correlation key for the shell bootstrap channel endpoint. |
-| `KeyShellDir` | `ulong` | Event Port correlation key for the shell or console directory endpoint. |
-| `KeyShellThread` | `ulong` | Event Port correlation key for the shell primary thread handle. |
+| `KeyShellBoot` | `ulong` | Event Port correlation key for the console bootstrap channel endpoint. |
+| `KeyShellDir` | `ulong` | Event Port correlation key for the console directory endpoint. |
+| `KeyShellThread` | `ulong` | Event Port correlation key for the console primary thread handle. |
 | `NvmeCtrlRingBase` | `ulong` | Virtual base address for the 4 KB NVMe control session ring VMO. |
 | `NvmeRelocatedBase` | `ulong` | Relocated virtual base address for supervised NVME.EXE. |
 | `PortCapacity` | `ulong` | Power-of-two packet capacity of Supervisor's Event Port ring VMO. |
 | `PortRingBase` | `ulong` | Virtual base address for the 8 KB Event Port ring VMO. |
 | `PortRingBytes` | `ulong` | Byte size of Supervisor's Event Port ring VMO (256 packets). |
 | `ShellDirRingBase` | `ulong` | Virtual base address for the 4 KB Shell directory channel ring VMO. |
-| `ShellRelocatedBase` | `ulong` | Relocated virtual base address for SHELL.EXE. |
+| `ShellRelocatedBase` | `ulong` | Relocated virtual base address for CONSOLE.EXE. |
 | `ShellResultBase` | `ulong` | Virtual base address for the 4 KB Shell result VMO. |
 | `TrackedHandlesBase` | `ulong` | Virtual base address for the 4 KB tracked section-VMO handle table (NVMe +0x000, FS +0x100, Shell +0x200). |
 | `WaitSetBase` | `ulong` | Virtual base address for the 4 KB WaitSetWait handle-array VMO. |
 | `_bootInfoVaddr` | `ulong` | Mapped virtual base address of BasaltBootInfo v1 retained for privileged boot-image handoff. |
-| `_boundCompDirEp` | `ulong` | Last compositor directory endpoint bound to &lt;see cref="_portEp"/&gt;. |
 | `_boundFaultEp` | `ulong` | Last fault endpoint bound to &lt;see cref="_portEp"/&gt;. |
 | `_boundFsDirEp` | `ulong` | Last FS directory endpoint bound to &lt;see cref="_portEp"/&gt;. |
-| `_boundGpuDirEp` | `ulong` | Last GPU driver directory endpoint bound to &lt;see cref="_portEp"/&gt;. |
 | `_boundShellBootEp` | `ulong` | Last shell bootstrap endpoint bound to &lt;see cref="_portEp"/&gt;. |
-| `_boundShellDirEp` | `ulong` | Last shell/console directory endpoint bound to &lt;see cref="_portEp"/&gt;. |
+| `_boundShellDirEp` | `ulong` | Last console directory endpoint bound to &lt;see cref="_portEp"/&gt;. |
 | `_boundShellThread` | `ulong` | Last shell thread handle bound to &lt;see cref="_portEp"/&gt;. |
 | `_entropyReady` | `bool` | True when Supervisor's CSPRNG was seeded from validated hardware entropy in BasaltBootPlatformExt. |
 | `_faultEp` | `ulong` | Supervisor fault channel receiving endpoint handle. |
@@ -622,14 +544,14 @@ Initializes Supervisor's CSPRNG and monotonic UTC clock from the BasaltBootPlatf
 private static bool StartFsService(ulong fsImgVmo, ulong fsImgBytes)
 ```
 
-Launches relocated FS.EXE, services its startup BLK.NVME directory connection, and waits until BasaltFS v2 mounts.
+Launches relocated FS.EXE, services its startup BLK.NVME directory connection, and waits until BasaltFS mounts.
 
 | Parameter | Description |
 | --- | --- |
 | `fsImgVmo` | Staged read-only VMO handle for FS.EXE. |
 | `fsImgBytes` | Exact byte length of FS.EXE. |
 
-**Returns** True when FS.EXE mounted BasaltFS v2 and opened its control ring.
+**Returns** True when FS.EXE mounted BasaltFS and opened its control ring.
 
 ### StartNvmeService
 
@@ -651,13 +573,13 @@ private static void SyncEventPortBindings(
 )
 ```
 
-Binds active Supervisor core endpoints and optional shell handles to &lt;see cref="_portEp"/&gt; whenever a handle changed.
+Binds active Supervisor core endpoints and optional console handles to &lt;see cref="_portEp"/&gt; whenever a handle changed.
 
 | Parameter | Description |
 | --- | --- |
-| `shellDirEp` | Active shell/console directory endpoint or 0. |
-| `shellBootEp` | Active shell bootstrap endpoint or 0. |
-| `shellThread` | Active shell primary thread handle or 0. |
+| `shellDirEp` | Active console directory endpoint or 0. |
+| `shellBootEp` | Active console bootstrap endpoint or 0. |
+| `shellThread` | Active console primary thread handle or 0. |
 
 ### TeardownFsResources
 

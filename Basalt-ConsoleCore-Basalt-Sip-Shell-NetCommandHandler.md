@@ -4,7 +4,7 @@
 
 **Declared access** `public`
 
-Executes the Basalt Console `net` noun (`status`, `dhcp`, `dns`, `ping`, `fetch`) against the Ring-3 NET.IP service and BasaltFS v2.
+Executes the Basalt Console `net` noun (`status`, `dhcp`, `dns`, `ping`, `fetch`) against the Ring-3 NET.IP service and BasaltFS.
 
 ## Public members
 
@@ -197,7 +197,7 @@ private static void ExecuteFetch(
 )
 ```
 
-Executes `net fetch <https://host[:port]/path> [out:<path>]` over authenticated TLS 1.3 and optionally saves the body to BasaltFS v2.
+Executes `net fetch <https://host[:port]/path> [out:<path>]` over authenticated TLS 1.3 and optionally saves the body to BasaltFS.
 
 | Parameter | Description |
 | --- | --- |
@@ -312,7 +312,7 @@ private static bool SaveFetchedVmoToFs(
 )
 ```
 
-Saves &lt;paramref name="bodyLen"/&gt; bytes from &lt;paramref name="vmo"/&gt; into a BasaltFS v2 file at &lt;paramref name="pathOff"/&gt;.
+Saves &lt;paramref name="bodyLen"/&gt; bytes from &lt;paramref name="vmo"/&gt; into a BasaltFS file at &lt;paramref name="pathOff"/&gt;.
 
 | Parameter | Description |
 | --- | --- |
@@ -323,4 +323,4 @@ Saves &lt;paramref name="bodyLen"/&gt; bytes from &lt;paramref name="vmo"/&gt; i
 | `vmo` | Root VMO containing the fetched HTTPS response body. |
 | `bodyLen` | Exact response body byte length. |
 
-**Returns** True when BasaltFS v2 committed the file cleanly.
+**Returns** True when BasaltFS committed the file cleanly.

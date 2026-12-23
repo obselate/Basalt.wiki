@@ -50,7 +50,7 @@ Classifies tokens in &lt;paramref name="stage"/&gt; into noun, verb, positional 
 private static int FindOptionColon(byte[] line, int off, int len)
 ```
 
-Finds the delimiter colon index of an alphabetic option key (e.g. `size:64kb`, `text:"hi"`), rejecting PCI BDF tokens (`00:02.0`), URIs (`https://...`), and IPv6 literals (`feaa::1`).
+Finds the delimiter colon index of an alphabetic option key (e.g. `size:64kb`, `text:"hi"`), rejecting PCI BDF tokens (`00:02.0`), URIs (`https://...`), GitHub package refs (`gh:...`, `github:...`), and IPv6 literals (`feaa::1`).
 
 | Parameter | Description |
 | --- | --- |

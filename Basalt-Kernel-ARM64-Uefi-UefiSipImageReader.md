@@ -24,7 +24,7 @@ Dynamically enumerates and stages Ring-3 G# SIPs and foreign guests from \\EFI\\
 | `PrimaryAuthError` | `BootSetAuthResult` | Authentication result recorded for the primary `\EFI\BASALT` slot. |
 | `RecoveryAuthError` | `BootSetAuthResult` | Authentication result recorded for the recovery `\EFI\BASALT.PREV` slot when consulted. |
 
-[GetKernelImagePtr](#getkernelimageptr) / [GetBootCfgPtr](#getbootcfgptr) / [TryGetImage](#trygetimage) / [GetPtrByTag](#getptrbytag) / [GetLengthByTag](#getlengthbytag) / [StageAndAuthenticateBootSet](#stageandauthenticatebootset) / [StageFromBootVolume](#stagefrombootvolume) / [ReclaimStagingFrames](#reclaimstagingframes)
+[GetKernelImagePtr](#getkernelimageptr) / [GetBootCfgPtr](#getbootcfgptr) / [TryGetImage](#trygetimage) / [GetPtrByTag](#getptrbytag) / [GetLengthByTag](#getlengthbytag) / [StageAndAuthenticateBootSet](#stageandauthenticatebootset) / [ReclaimStagingFrames](#reclaimstagingframes)
 
 ### GetKernelImagePtr
 
@@ -117,22 +117,6 @@ Enumerates and authenticates the complete primary `\EFI\BASALT` boot set (fallin
 | `resolvedConfig` | Receives the effective boot configuration from the authenticated slot. |
 
 **Returns** True when a slot passed all required checks and is staged for execution.
-
-### StageFromBootVolume
-
-```csharp
-internal static void StageFromBootVolume(
-    void* imageHandle,
-    EfiSystemTable* systemTable
-)
-```
-
-Legacy wrapper staging the boot volume without caller-provided Secure Boot state.
-
-| Parameter | Description |
-| --- | --- |
-| `imageHandle` | UEFI image handle passed to EfiMain. |
-| `systemTable` | UEFI system table passed to EfiMain. |
 
 ### ReclaimStagingFrames
 

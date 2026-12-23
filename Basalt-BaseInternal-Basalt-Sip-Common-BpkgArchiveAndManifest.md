@@ -4,7 +4,7 @@
 
 **Declared access** `public`
 
-Zero-recursion `.bpkg` v2 archive validator, strict fixed-schema `manifest.json` parser, hybrid cofactored Ed448 + ML-DSA-87 (`BSLTSIG2`) verifier, and local dev bundle packer.
+Zero-recursion `.bpkg` archive validator, strict fixed-schema `manifest.json` parser, hybrid cofactored Ed448 + ML-DSA-87 (`BSLTSIG1`) verifier, and local dev bundle packer.
 
 ## Public members
 
@@ -32,7 +32,7 @@ public static int BuildLocalDevArchive(
 )
 ```
 
-Packs and signs a local developer PE32+ executable into a deterministic Tier-3 `.bpkg` v2 archive in &lt;paramref name="outBaseAddr"/&gt;.
+Packs and signs a local developer PE32+ executable into a deterministic Tier-3 `.bpkg` archive in &lt;paramref name="outBaseAddr"/&gt;.
 
 | Parameter | Description |
 | --- | --- |
@@ -64,7 +64,7 @@ public static void CopySignerHybridPub(
 )
 ```
 
-Copies the 2,649-byte signer hybrid public key (`Ed448[57] \|\| MlDsa87[2592]`) from a validated `.bpkg` v2 archive into &lt;paramref name="dst2649"/&gt;.
+Copies the 2,649-byte signer hybrid public key (`Ed448[57] \|\| MlDsa87[2592]`) from a validated `.bpkg` archive into &lt;paramref name="dst2649"/&gt;.
 
 | Parameter | Description |
 | --- | --- |
@@ -243,7 +243,7 @@ public static int ValidateArchiveAndManifest(
 )
 ```
 
-Validates a mapped `.bpkg` v2 archive's header, paths, non-overlapping bounds, per-file SHAKE256 digests, canonical 64-byte root digest, and `manifest.json`.
+Validates a mapped `.bpkg` archive's header, paths, non-overlapping bounds, per-file SHAKE256 digests, canonical 64-byte root digest, and `manifest.json`.
 
 | Parameter | Description |
 | --- | --- |
@@ -268,7 +268,7 @@ public static int VerifyHybridSignature(
 )
 ```
 
-Verifies BOTH cofactored Ed448 and ML-DSA-87 (`BSLTSIG2`) signatures plus namespace, Tier-1 root delegation/rollback, Tier-2 publisher pinning/rotation, or Tier-3 local-dev key match.
+Verifies BOTH cofactored Ed448 and ML-DSA-87 (`BSLTSIG1`) signatures plus namespace, Tier-1 root delegation/rollback, Tier-2 publisher pinning/rotation, or Tier-3 local-dev key match.
 
 | Parameter | Description |
 | --- | --- |
@@ -442,7 +442,7 @@ private static int BuildPackageSignMessage(
 )
 ```
 
-Builds the canonical 95-byte v2 package signing payload `"Basalt-BPKG-Sig-v2\0" \|\| Tier[4] \|\| Timestamp[8] \|\| PayloadRootHash[64]`.
+Builds the canonical 95-byte package signing payload `"Basalt-BPKG-Sig-v1\0" \|\| Tier[4] \|\| Timestamp[8] \|\| PayloadRootHash[64]`.
 
 | Parameter | Description |
 | --- | --- |

@@ -133,8 +133,8 @@ Releases the 64 KB TLS working VMO during NET.EXE shutdown.
 | `OffHsBuf` | `ulong` | Offset inside WorkVaddr for reassembled server handshake messages (16 KB, disjoint from HttpScratchVaddr at 0xE000). |
 | `OffRecBuf` | `ulong` | Offset inside WorkVaddr for inbound encrypted/plaintext TLS record staging (20 KB). |
 | `OffTxBuf` | `ulong` | Offset inside WorkVaddr for outbound TLS record assembly (20 KB). |
-| `WorkVaddr` | `ulong` | Virtual mapping base for the 64 KB TLS record and handshake staging VMO. |
-| `WorkVmoBytes` | `ulong` | Total byte length of the TLS working VMO (64 KB). |
+| `WorkVaddr` | `ulong` | Virtual mapping base for the 88 KB TLS record, handshake, and HTTP staging VMO. |
+| `WorkVmoBytes` | `ulong` | Total byte length of the TLS working VMO (88 KB, reserving 32 KB at +0xE000 for HttpsClient). |
 | `_appUnreadLen` | `uint` | Remaining unread decrypted application data bytes in OffRecBuf. |
 | `_appUnreadOff` | `uint` | Byte offset of unread decrypted application data remaining in OffRecBuf. |
 | `_cAppTraffic` | `byte[]` | Reusable 32-byte client application traffic secret buffer. |

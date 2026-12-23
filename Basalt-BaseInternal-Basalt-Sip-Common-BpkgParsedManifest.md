@@ -4,7 +4,7 @@
 
 **Declared access** `public`
 
-Parsed metadata and signature header fields extracted from a validated `.bpkg` v2 archive.
+Parsed metadata and signature header fields extracted from a validated `.bpkg` archive.
 
 ## Public members
 

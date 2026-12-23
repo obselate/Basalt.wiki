@@ -44,10 +44,8 @@
 | [`_bootConfig`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-KernelEntry#private-members) | Field | `Basalt.Kernel.KernelEntry` | Basalt.Kernel (x64) |
 | [`_bootInfoVaddr`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#private-members) | Field | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
 | [`_bootRingVmo`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-DetachedAppHost#private-members) | Field | `Basalt.Sip.Supervisor.DetachedAppHost` | Basalt.Sip.Supervisor |
-| [`_boundCompDirEp`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#private-members) | Field | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
 | [`_boundFaultEp`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#private-members) | Field | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
 | [`_boundFsDirEp`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#private-members) | Field | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
-| [`_boundGpuDirEp`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#private-members) | Field | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
 | [`_boundShellBootEp`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#private-members) | Field | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
 | [`_boundShellDirEp`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#private-members) | Field | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
 | [`_boundShellThread`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#private-members) | Field | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
@@ -111,8 +109,6 @@
 | [`BringUpAllAps(byte*, nuint, nuint)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-X86-64-SmpBoot#bringupallaps) | Method | `Basalt.Kernel.Arch.X86_64.SmpBoot` | Basalt.Kernel (x64) |
 | [`BrokerAdminBlockConnection(ulong, ulong, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#brokeradminblockconnection) | Method | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
 | [`BrokerClientConnection(ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-ServiceBus#brokerclientconnection) | Method | `Basalt.Sip.Supervisor.ServiceBus` | Basalt.Sip.Supervisor |
-| [`BrokerRingScratch`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#private-members) | Field | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
-| [`BrokerUnmappedServiceSession(ShellContext, ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#brokerunmappedservicesession) | Method | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
 | [`BucketCount`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-DirectoryTree#private-members) | Field | `Basalt.Sip.Fs.DirectoryTree` | Basalt.Sip.Fs |
 | [`BuildClientHello(ulong, byte[], byte[], byte[], ulong, uint, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Tls13Client#buildclienthello) | Method | `Basalt.Sip.Network.Tls13Client` | Basalt.Sip.Network |
 | [`BuildDnsQuery(ulong, ushort, ulong, uint, ushort)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-DnsResolver#builddnsquery) | Method | `Basalt.Sip.Network.DnsResolver` | Basalt.Sip.Network |

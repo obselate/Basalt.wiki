@@ -14,10 +14,10 @@ Choose an access level, then the first letter of the name. Methods include const
 
 | Declared access | Types | Methods | Properties | Fields | Total |
 | --- | --- | --- | --- | --- | --- |
-| [Public](https://github.com/obselate/Basalt/wiki/Public-API) | 238 | 1,187 | 115 | 1,607 | 3,147 |
+| [Public](https://github.com/obselate/Basalt/wiki/Public-API) | 231 | 1,142 | 115 | 1,325 | 2,813 |
 | [Protected](https://github.com/obselate/Basalt/wiki/Protected-API) | 0 | 7 | 0 | 0 | 7 |
-| [Internal](https://github.com/obselate/Basalt/wiki/Internal-API) | 344 | 1,593 | 85 | 2,349 | 4,371 |
-| [Private](https://github.com/obselate/Basalt/wiki/Private-API) | 4 | 1,515 | 0 | 1,992 | 3,511 |
+| [Internal](https://github.com/obselate/Basalt/wiki/Internal-API) | 344 | 1,593 | 85 | 2,351 | 4,373 |
+| [Private](https://github.com/obselate/Basalt/wiki/Private-API) | 4 | 1,529 | 0 | 1,941 | 3,474 |
 
 Access is shown as declared in the compiled assembly. A public method on an internal type is still limited by its containing type. Each property lists its accessors.
 

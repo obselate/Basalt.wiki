@@ -83,20 +83,12 @@
 | [`_cmpB`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgShaAndEd25519#private-members) | Field | `Basalt.Sip.Common.BpkgShaAndEd25519` | Basalt.BaseInternal |
 | [`_colemakAlpha`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-KeyboardLayouts#private-members) | Field | `Basalt.Sip.Common.KeyboardLayouts` | Basalt.BaseInternal |
 | [`_committed`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltFsWriteStream#private-members) | Field | `Basalt.Sdk.BasaltFsWriteStream` | Basalt.Sdk |
-| [`_compBootRingVmo`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`_compCtrlEp`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`_compCtrlRingVmo`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`_compDirRingVmo`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`_compImgBytes`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`_compImgVmo`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`_compTask`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`_compThread`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
-| [`_compTrackedCount`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
 | [`_constReady`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Curve25519AndEd25519#private-members) | Field | `Basalt.Sip.Network.Curve25519AndEd25519` | Basalt.Sip.Network |
 | [`_count`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-DmaPool#private-members) | Field | `Basalt.Sdk.Driver.DmaPool` | Basalt.Sdk |
 | [`_count`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-WaitLoop#private-members) | Field | `Basalt.Sdk.WaitLoop` | Basalt.Sdk |
 | [`_counter`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-HardwareCsprng#private-members) | Field | `Basalt.Sip.Common.HardwareCsprng` | Basalt.Sdk |
 | [`_cpuMpidrs`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Arch-Arm64-Arm64Acpi#private-members) | Field | `Basalt.Kernel.Arch.Arm64.Arm64Acpi` | Basalt.Kernel (ARM64) |
+| [`_crcTable`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-DiskProvisionGuard#private-members) | Field | `Basalt.Sip.Common.DiskProvisionGuard` | Basalt.BaseInternal |
 | [`_crcTable`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#private-members) | Field | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
 | [`_cRsaExp`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-X509WebPkiVerifier#private-members) | Field | `Basalt.Sip.Network.X509WebPkiVerifier` | Basalt.Sip.Network |
 | [`_cSigAlg`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-X509WebPkiVerifier#private-members) | Field | `Basalt.Sip.Network.X509WebPkiVerifier` | Basalt.Sip.Network |
@@ -138,6 +130,8 @@
 | [`CheckExtensionsForSan(ulong, uint, uint, ulong, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-X509Ed25519Verifier#checkextensionsforsan) | Method | `Basalt.Sip.Network.X509Ed25519Verifier` | Basalt.Sip.Network |
 | [`CheckPeMachine(byte*, nuint, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-BootSetAuthenticator#checkpemachine) | Method | `Basalt.Kernel.Uefi.BootSetAuthenticator` | Basalt.Kernel (ARM64) |
 | [`CheckPeMachine(byte*, nuint, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-BootSetAuthenticator#checkpemachine) | Method | `Basalt.Kernel.Uefi.BootSetAuthenticator` | Basalt.Kernel (x64) |
+| [`CheckRangeAllZeroAhci(ulong, ulong, uint, ulong, ulong, ulong, ulong, out bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-AhciDriver-AhciController#checkrangeallzeroahci) | Method | `Basalt.Sip.AhciDriver.AhciController` | Basalt.Sip.AhciDriver |
+| [`CheckRangeAllZeroNvme(ulong, ulong, ulong, ulong, ulong, ref uint, ref uint, ref uint, ref uint, ref ulong, out bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-NvmeDriver-NvmeBlockService#checkrangeallzeronvme) | Method | `Basalt.Sip.NvmeDriver.NvmeBlockService` | Basalt.Sip.NvmeDriver |
 | [`ClaimSpecificBitWithSelfCow(ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-AllocationGroupAllocator#claimspecificbitwithselfcow) | Method | `Basalt.Sip.Fs.AllocationGroupAllocator` | Basalt.Sip.Fs |
 | [`ClampScalar(byte[], byte[])`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-Ed448#clampscalar) | Method | `Basalt.Sip.Common.Ed448` | Basalt.BaseInternal |
 | [`ClassifyPciNic(ushort, ushort, ulong, ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-IoServiceHost#classifypcinic) | Method | `Basalt.Sip.Supervisor.IoServiceHost` | Basalt.Sip.Supervisor |
@@ -210,13 +204,10 @@
 | [`CompareLimbs(uint*, uint*)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-BootSetAuthenticator#comparelimbs) | Method | `Basalt.Kernel.Uefi.BootSetAuthenticator` | Basalt.Kernel (x64) |
 | [`CompareLimbs(uint[], uint[])`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-PeAuthenticodeVerifier#comparelimbs) | Method | `Basalt.Sip.Common.PeAuthenticodeVerifier` | Basalt.BaseInternal |
 | [`CompareRows(ConsoleTable, int, int, int)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PipeEvaluator#comparerows) | Method | `Basalt.Sip.Shell.PipeEvaluator` | Basalt.ConsoleCore |
-| [`CompCtrlRingBase`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
 | [`CompleteOutboundHandshake(int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-TcpConnection#completeoutboundhandshake) | Method | `Basalt.Sip.Network.TcpConnection` | Basalt.Sip.Network |
 | [`CompleteSatisfiedWaiters()`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbInputProgram#completesatisfiedwaiters) | Method | `Basalt.Sip.UsbInput.UsbInputProgram` | Basalt.Sip.UsbInput |
 | [`CompleteTargetRegistrationsLocked(uint, uint, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-TaskManager#completetargetregistrationslocked) | Method | `Basalt.Kernel.Tasks.TaskManager` | Basalt.Kernel (ARM64) |
 | [`CompleteTargetRegistrationsLocked(uint, uint, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-TaskManager#completetargetregistrationslocked) | Method | `Basalt.Kernel.Tasks.TaskManager` | Basalt.Kernel (x64) |
-| [`CompQueryRingBase`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#private-members) | Field | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
-| [`CompRelocatedBase`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-GraphicsServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.GraphicsServiceHost` | Basalt.Sip.Supervisor |
 | [`Compress256Array(uint[], byte[], int)`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgShaAndEd25519#compress256array) | Method | `Basalt.Sip.Common.BpkgShaAndEd25519` | Basalt.BaseInternal |
 | [`Compress256Loaded(uint[])`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgShaAndEd25519#compress256loaded) | Method | `Basalt.Sip.Common.BpkgShaAndEd25519` | Basalt.BaseInternal |
 | [`Compress256Mem(uint[], ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-BpkgShaAndEd25519#compress256mem) | Method | `Basalt.Sip.Common.BpkgShaAndEd25519` | Basalt.BaseInternal |

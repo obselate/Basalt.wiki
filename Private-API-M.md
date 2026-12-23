@@ -67,15 +67,16 @@
 | [`MatchesOidSignedData(ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-PeAuthenticodeVerifier#matchesoidsigneddata) | Method | `Basalt.Sip.Common.PeAuthenticodeVerifier` | Basalt.BaseInternal |
 | [`MatchesOidSpcIndirectData(ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-PeAuthenticodeVerifier#matchesoidspcindirectdata) | Method | `Basalt.Sip.Common.PeAuthenticodeVerifier` | Basalt.BaseInternal |
 | [`MatchesPrefixAt(ulong, uint, string)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-VolumeMountTable#matchesprefixat) | Method | `Basalt.Sip.Fs.VolumeMountTable` | Basalt.Sip.Fs |
+| [`MatchesSlotKernelBytes(Fat32EspProvisioner, uint, string, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-InstallCommandHandler#matchesslotkernelbytes) | Method | `Basalt.Sip.Shell.InstallCommandHandler` | Basalt.ConsoleCore |
 | [`MatchLiteralPrefix(string, byte[], int, int, byte[], int)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandCompleter#matchliteralprefix) | Method | `Basalt.Sip.Shell.CommandCompleter` | Basalt.ConsoleCore |
 | [`MatchOptionForCommand(byte[], int, int, int, int, int, int, byte[], int)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandCompleter#matchoptionforcommand) | Method | `Basalt.Sip.Shell.CommandCompleter` | Basalt.ConsoleCore |
 | [`MatchPipeVerb(byte[], int, int, byte[], int)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandCompleter#matchpipeverb) | Method | `Basalt.Sip.Shell.CommandCompleter` | Basalt.ConsoleCore |
-| [`MatchPrimaryNoun(byte[], int, int, bool, byte[], int)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandCompleter#matchprimarynoun) | Method | `Basalt.Sip.Shell.CommandCompleter` | Basalt.ConsoleCore |
+| [`MatchPrimaryNoun(byte[], int, int, byte[], int)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandCompleter#matchprimarynoun) | Method | `Basalt.Sip.Shell.CommandCompleter` | Basalt.ConsoleCore |
 | [`MatchSanGeneralNames(ulong, uint, uint, ulong, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-X509Ed25519Verifier#matchsangeneralnames) | Method | `Basalt.Sip.Network.X509Ed25519Verifier` | Basalt.Sip.Network |
 | [`MatchSanGeneralNames(ulong, uint, uint, ulong, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-X509WebPkiVerifier#matchsangeneralnames) | Method | `Basalt.Sip.Network.X509WebPkiVerifier` | Basalt.Sip.Network |
 | [`MatchSipManifestLine(byte*, int, out int)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-BootSetAuthenticator#matchsipmanifestline) | Method | `Basalt.Kernel.Uefi.BootSetAuthenticator` | Basalt.Kernel (ARM64) |
 | [`MatchSipManifestLine(byte*, int, out int)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-BootSetAuthenticator#matchsipmanifestline) | Method | `Basalt.Kernel.Uefi.BootSetAuthenticator` | Basalt.Kernel (x64) |
-| [`MatchVerbForNoun(byte[], int, int, int, int, bool, byte[], int)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandCompleter#matchverbfornoun) | Method | `Basalt.Sip.Shell.CommandCompleter` | Basalt.ConsoleCore |
+| [`MatchVerbForNoun(byte[], int, int, int, int, byte[], int)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandCompleter#matchverbfornoun) | Method | `Basalt.Sip.Shell.CommandCompleter` | Basalt.ConsoleCore |
 | [`MaxBackwardJumpSec`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-SntpClient#private-members) | Field | `Basalt.Sip.Network.SntpClient` | Basalt.Sip.Network |
 | [`MaxBars`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-PcieDevice#private-members) | Field | `Basalt.Sdk.Driver.PcieDevice` | Basalt.Sdk |
 | [`MaxBootImageBytes`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-InstallCommandHandler#private-members) | Field | `Basalt.Sip.Shell.InstallCommandHandler` | Basalt.ConsoleCore |
@@ -109,6 +110,7 @@
 | [`MaxLeasedDevsPerSvc`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-PackageServiceHost#private-members) | Field | `Basalt.Sip.Supervisor.PackageServiceHost` | Basalt.Sip.Supervisor |
 | [`MaxLineEntries`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsolePagerEditor#private-members) | Field | `Basalt.Sip.Shell.ConsolePagerEditor` | Basalt.ConsoleCore |
 | [`MaxLocalPackBytes`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PkgCommandHandler#private-members) | Field | `Basalt.Sip.Shell.PkgCommandHandler` | Basalt.ConsoleCore |
+| [`MaxLocationBytes`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-HttpsClient#private-members) | Field | `Basalt.Sip.Network.HttpsClient` | Basalt.Sip.Network |
 | [`MaxNodes`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-Fat32MountedVolume#private-members) | Field | `Basalt.Sip.Fs.Fat32MountedVolume` | Basalt.Sip.Fs |
 | [`MaxPagesPerBuffer`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-AhciDriver-AhciDriverProgram#private-members) | Field | `Basalt.Sip.AhciDriver.AhciDriverProgram` | Basalt.Sip.AhciDriver |
 | [`MaxPagesPerBuffer`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-NvmeDriver-NvmeBlockService#private-members) | Field | `Basalt.Sip.NvmeDriver.NvmeBlockService` | Basalt.Sip.NvmeDriver |
@@ -118,6 +120,7 @@
 | [`MaxPendingFaults`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Arch-Arm64-SmmuV3Hardware#private-members) | Field | `Basalt.Kernel.Arch.Arm64.SmmuV3Hardware` | Basalt.Kernel (ARM64) |
 | [`MaxPendingFaults`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-X86-64-IommuHardware#private-members) | Field | `Basalt.Kernel.Arch.X86_64.IommuHardware` | Basalt.Kernel (x64) |
 | [`MaxPipes`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-XhciController#private-members) | Field | `Basalt.Sip.UsbInput.XhciController` | Basalt.Sip.UsbInput |
+| [`MaxRedirectPathBytes`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-HttpsClient#private-members) | Field | `Basalt.Sip.Network.HttpsClient` | Basalt.Sip.Network |
 | [`MaxRedirects`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-HttpsClient#private-members) | Field | `Basalt.Sip.Network.HttpsClient` | Basalt.Sip.Network |
 | [`MaxRequestsPerTurn`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltServiceHost#private-members) | Field | `Basalt.Sdk.BasaltServiceHost` | Basalt.Sdk |
 | [`MaxRmrrPagesPerRegion`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Io-IommuDomainStore#private-members) | Field | `Basalt.Kernel.Io.IommuDomainStore` | Basalt.Kernel (ARM64) |
@@ -134,7 +137,6 @@
 | [`MaxSerialLogBytes`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-RootBootHandoff#private-members) | Field | `Basalt.Kernel.Tasks.RootBootHandoff` | Basalt.Kernel (x64) |
 | [`MaxSlots`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-XhciController#private-members) | Field | `Basalt.Sip.UsbInput.XhciController` | Basalt.Sip.UsbInput |
 | [`MaxStreamChunkBytes`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#private-members) | Field | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
-| [`MaxTasks`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandExecutor#private-members) | Field | `Basalt.Sip.Shell.CommandExecutor` | Basalt.ConsoleCore |
 | [`MaxTransferBytes`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-FsDriverHost#private-members) | Field | `Basalt.Sdk.Driver.FsDriverHost` | Basalt.Sdk |
 | [`MaxTransferChunkBlocks4K`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#private-members) | Field | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
 | [`MaxTxPollSpins`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-X86-64-SerialCom1#private-members) | Field | `Basalt.Kernel.Arch.X86_64.SerialCom1` | Basalt.Kernel (x64) |
@@ -158,7 +160,7 @@
 | [`MountExistingFat32Esp()`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#mountexistingfat32esp) | Method | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
 | [`MountListDstBase`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-VolumeMountTable#private-members) | Field | `Basalt.Sip.Fs.VolumeMountTable` | Basalt.Sip.Fs |
 | [`MountListSrcBase`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-VolumeMountTable#private-members) | Field | `Basalt.Sip.Fs.VolumeMountTable` | Basalt.Sip.Fs |
-| [`MountOrFormatInternal(bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#mountorformatinternal) | Method | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
+| [`MountOrFormatInternal(uint, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#mountorformatinternal) | Method | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
 | [`MountProbeBase`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-VolumeMountTable#private-members) | Field | `Basalt.Sip.Fs.VolumeMountTable` | Basalt.Sip.Fs |
 | [`MountScratchBase`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-VolumeMountTable#private-members) | Field | `Basalt.Sip.Fs.VolumeMountTable` | Basalt.Sip.Fs |
 | [`MsrApicBase`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Arch-X86-64-LocalApic#private-members) | Field | `Basalt.Kernel.Arch.X86_64.LocalApic` | Basalt.Kernel (x64) |

@@ -131,7 +131,7 @@ public void MountExisting(
 )
 ```
 
-Loads existing allocator geometry from a validated mounted BasaltFS v2 superblock.
+Loads existing allocator geometry from a validated mounted BasaltFS superblock.
 
 | Parameter | Description |
 | --- | --- |

@@ -4,7 +4,7 @@
 
 **Declared access** `public`
 
-Shared constant-time Ring-3 cryptographic primitives (FIPS 202 SHAKE128/SHAKE256, algebraic constant-time AES-128, and read-only CPU-feature-dispatched register zeroization).
+Shared constant-time Ring-3 cryptographic primitives (FIPS 202 SHAKE128/SHAKE256, algebraic constant-time AES-128, and read-only CPU-feature-dispatched register zeroization). Keccak-f\[1600\] follows tiny_sha3 (MIT). See THIRD-PARTY-NOTICES.txt.
 
 ## Public members
 

@@ -86,7 +86,6 @@ public static bool InspectPartitionSafety(
     ulong hbaIrq,
     ulong tscHz,
     ulong totalSectors,
-    ulong serialWord,
     DiskProvisionGuard provGuard,
     out ulong outPartBaseLba,
     out ulong outVisibleBlocks,
@@ -94,7 +93,7 @@ public static bool InspectPartitionSafety(
 )
 ```
 
-Scans the SATA drive read-only to populate &lt;paramref name="provGuard"/&gt; and locate a whole-disk BasaltFS v2 volume, dedicated BasaltFS GPT partition, or QEMU test-serial authorization.
+Scans the SATA drive read-only to populate &lt;paramref name="provGuard"/&gt; and locate a whole-disk BasaltFS volume or dedicated BasaltFS GPT partition.
 
 | Parameter | Description |
 | --- | --- |
@@ -104,7 +103,6 @@ Scans the SATA drive read-only to populate &lt;paramref name="provGuard"/&gt; an
 | `hbaIrq` | Bound IrqEvent handle. |
 | `tscHz` | Calibrated platform TSC frequency in Hz. |
 | `totalSectors` | Total 512-byte sectors reported by ATA IDENTIFY. |
-| `serialWord` | Unswapped 8-byte ASCII serial prefix. |
 | `provGuard` | Non-destructive GPT provisioning guard populated with foreign, ESP, and BasaltFS extents. |
 | `outPartBaseLba` | Receives authorized starting 512-byte sector LBA. |
 | `outVisibleBlocks` | Receives authorized 512-byte sector count. |
@@ -192,6 +190,36 @@ Issues ATA FLUSH CACHE EXT (0xEA) to commit volatile drive write-cache contents 
 | `CmdTableOffset` | `ulong` | Byte offset inside the workspace VMO for Slot 0 Command Table (CFIS + 128-entry PRDT). |
 | `FisOffset` | `ulong` | Byte offset inside the workspace VMO for the 256-byte Received FIS area. |
 | `ScratchOffset` | `ulong` | Byte offset inside the workspace VMO for the 4 KB IDENTIFY and GPT sector scratch buffer. |
+
+### CheckRangeAllZeroAhci
+
+```csharp
+private static bool CheckRangeAllZeroAhci(
+    ulong abarVirt,
+    ulong portBase,
+    uint portBit,
+    ulong hbaIrq,
+    ulong tscHz,
+    ulong startLba,
+    ulong sectorCount,
+    out bool outReadOk
+)
+```
+
+Scans &lt;paramref name="sectorCount"/&gt; 512-byte sectors starting at &lt;paramref name="startLba"/&gt; read-only over AHCI and returns true only if every byte is zero.
+
+| Parameter | Description |
+| --- | --- |
+| `abarVirt` | Mapped ABAR virtual base address. |
+| `portBase` | Mapped active port register base address. |
+| `portBit` | Single-bit port mask for HBA.IS acknowledgement. |
+| `hbaIrq` | Bound IrqEvent handle. |
+| `tscHz` | Calibrated platform TSC frequency in Hz. |
+| `startLba` | Starting 512-byte physical sector LBA. |
+| `sectorCount` | Number of 512-byte sectors to check. |
+| `outReadOk` | Receives false if any DMA read failed. |
+
+**Returns** True when all reads succeeded and every byte in the range was zero.
 
 ### IssueSlot0Command
 

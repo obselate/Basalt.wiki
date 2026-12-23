@@ -8,54 +8,29 @@
 | --- | --- | --- | --- |
 | [`Object`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Object) | Type | `System.Object` | Basalt.ZeroCore |
 | [`Object()`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Object#constructor) | Constructor | `System.Object` | Basalt.ZeroCore |
-| [`ObjectKindId`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ShellObject#public-members) | Field | `Basalt.Sip.Shell.ShellObject` | Basalt.ConsoleCore |
 | [`ObsoleteAttribute`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-ObsoleteAttribute) | Type | `System.ObsoleteAttribute` | Basalt.ZeroCore |
 | [`ObsoleteAttribute()`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-ObsoleteAttribute#constructor) | Constructor | `System.ObsoleteAttribute` | Basalt.ZeroCore |
 | [`ObsoleteAttribute(string)`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-ObsoleteAttribute#constructor-2) | Constructor | `System.ObsoleteAttribute` | Basalt.ZeroCore |
 | [`ObsoleteAttribute(string, bool)`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-ObsoleteAttribute#constructor-3) | Constructor | `System.ObsoleteAttribute` | Basalt.ZeroCore |
 | [`OffArgc`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-KindAppStdio#public-members) | Field | `Basalt.Sip.Common.KindAppStdio` | Basalt.Sdk |
-| [`OffArgc`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
 | [`OffArgsLen`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-KindAppStdio#public-members) | Field | `Basalt.Sip.Common.KindAppStdio` | Basalt.Sdk |
-| [`OffArgvBlob`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
 | [`OffBootUtcSec`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-KindAppStdio#public-members) | Field | `Basalt.Sip.Common.KindAppStdio` | Basalt.Sdk |
 | [`OffBootUtcTsc`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-KindAppStdio#public-members) | Field | `Basalt.Sip.Common.KindAppStdio` | Basalt.Sdk |
 | [`OffBulkInRing`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbMassStorage#public-members) | Field | `Basalt.Sip.UsbInput.UsbMassStorage` | Basalt.Sip.UsbInput |
 | [`OffBulkOutRing`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbMassStorage#public-members) | Field | `Basalt.Sip.UsbInput.UsbMassStorage` | Basalt.Sip.UsbInput |
-| [`OffDigestHi`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`OffDigestLo`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
 | [`OffExitCode`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-KindAppStdio#public-members) | Field | `Basalt.Sip.Common.KindAppStdio` | Basalt.Sdk |
 | [`OffGrantedCaps`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-KindAppStdio#public-members) | Field | `Basalt.Sip.Common.KindAppStdio` | Basalt.Sdk |
-| [`OffGuestExitCode`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`OffGuestImageBytes`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`OffGuestKind`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`OffMagic`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
 | [`OffNetInRing`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbEthernetAdapter#public-members) | Field | `Basalt.Sip.UsbInput.UsbEthernetAdapter` | Basalt.Sip.UsbInput |
 | [`OffNetOutRing`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbEthernetAdapter#public-members) | Field | `Basalt.Sip.UsbInput.UsbEthernetAdapter` | Basalt.Sip.UsbInput |
 | [`OffNetRxBuf`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbEthernetAdapter#public-members) | Field | `Basalt.Sip.UsbInput.UsbEthernetAdapter` | Basalt.Sip.UsbInput |
 | [`OffNetTxBuf`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-UsbInput-UsbEthernetAdapter#public-members) | Field | `Basalt.Sip.UsbInput.UsbEthernetAdapter` | Basalt.Sip.UsbInput |
 | [`OffPlatformExt`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-KindAppStdio#public-members) | Field | `Basalt.Sip.Common.KindAppStdio` | Basalt.Sdk |
-| [`OffPresentedFrames`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`OffQuitGate`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`OffReflectedSyscalls`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`OffScopedFsRootInode`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
 | [`OffsetToStringData`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-RuntimeHelpers#public-members) | Property | `System.Runtime.CompilerServices.RuntimeHelpers` | Basalt.ZeroCore |
-| [`OffSpawnedThreads`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`OffStatus`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
 | [`OffStatusFlags`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-KindAppStdio#public-members) | Field | `Basalt.Sip.Common.KindAppStdio` | Basalt.Sdk |
 | [`OffStdinLen`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-KindAppStdio#public-members) | Field | `Basalt.Sip.Common.KindAppStdio` | Basalt.Sdk |
-| [`OffStdoutBlob`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
 | [`OffStdoutLen`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-KindAppStdio#public-members) | Field | `Basalt.Sip.Common.KindAppStdio` | Basalt.Sdk |
-| [`OffStdoutLen`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`OffTitle0`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`OffTitle1`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`OffTraversalDenied`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
 | [`OffTscHz`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-KindAppStdio#public-members) | Field | `Basalt.Sip.Common.KindAppStdio` | Basalt.Sdk |
-| [`OffTscHz`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
 | [`OffUtcFlags`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-KindAppStdio#public-members) | Field | `Basalt.Sip.Common.KindAppStdio` | Basalt.Sdk |
-| [`OffWinWH`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`OffWinXY`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`OffWinZOrder`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
-| [`OffWrittenFiles`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-PicoLauncherProtocol#public-members) | Field | `Basalt.Sip.Common.PicoLauncherProtocol` | Basalt.Sdk |
 | [`Ok`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Capabilities-KernelStatus#public-members) | Field | `Basalt.Kernel.Capabilities.KernelStatus` | Basalt.Kernel (ARM64) |
 | [`Ok`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Capabilities-KernelStatus#public-members) | Field | `Basalt.Kernel.Capabilities.KernelStatus` | Basalt.Kernel (x64) |
 | [`Ok`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-BootSetAuthResult#public-members) | Field | `Basalt.Kernel.Uefi.BootSetAuthResult` | Basalt.Kernel (ARM64) |
@@ -88,7 +63,6 @@
 | [`OpenReadStream(string, out BasaltFsReadStream)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltFs#openreadstream) | Method | `Basalt.Sdk.BasaltFs` | Basalt.Sdk |
 | [`OpenStream(int, uint, uint, ulong, uint, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-FsWriteStreamTable#openstream) | Method | `Basalt.Sip.Fs.FsWriteStreamTable` | Basalt.Sip.Fs |
 | [`OpenStream(int, uint, ulong, ulong, ushort, ulong, uint, ulong, uint, byte[], uint, out uint, out ulong, out ushort, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-HttpsClient#openstream) | Method | `Basalt.Sip.Network.HttpsClient` | Basalt.Sip.Network |
-| [`OpenWindowRequest`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-CommandExecutor#public-members) | Field | `Basalt.Sip.Shell.CommandExecutor` | Basalt.ConsoleCore |
 | [`OpenWriteStream(int, uint, uint, ulong, ulong, ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#openwritestream) | Method | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
 | [`OpenWriteStream(uint, string, out BasaltFsWriteStream, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltFs#openwritestream) | Method | `Basalt.Sdk.BasaltFs` | Basalt.Sdk |
 | [`OptionCount`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ParsedCommandStage#public-members) | Field | `Basalt.Sip.Shell.ParsedCommandStage` | Basalt.ConsoleCore |

@@ -18,6 +18,8 @@
 | [`_hdrTmp`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Console-ConsoleProgram#private-members) | Field | `Basalt.Sip.Console.ConsoleProgram` | Basalt.Sip.Console |
 | [`_hdrTmp`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-ConsolePagerEditor#private-members) | Field | `Basalt.Sip.Shell.ConsolePagerEditor` | Basalt.ConsoleCore |
 | [`_heapLock`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Runtime-SipLocalHeap#private-members) | Field | `Basalt.Sip.Runtime.SipLocalHeap` | Basalt.Sip.Runtime |
+| [`_heldBackendTag`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#private-members) | Field | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
+| [`_heldUnrecognizedDisk`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#private-members) | Field | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
 | [`_histBuf`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Console-ConsoleProgram#private-members) | Field | `Basalt.Sip.Console.ConsoleProgram` | Basalt.Sip.Console |
 | [`_histCount`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Console-ConsoleProgram#private-members) | Field | `Basalt.Sip.Console.ConsoleProgram` | Basalt.Sip.Console |
 | [`_histCursor`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Console-ConsoleProgram#private-members) | Field | `Basalt.Sip.Console.ConsoleProgram` | Basalt.Sip.Console |
@@ -101,6 +103,8 @@
 | [`HashTombstone`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-MetadataBlockCache#private-members) | Field | `Basalt.Sip.Fs.MetadataBlockCache` | Basalt.Sip.Fs |
 | [`HasValidCallerStackAndGuard(ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Tasks-ThreadManager#hasvalidcallerstackandguard) | Method | `Basalt.Kernel.Tasks.ThreadManager` | Basalt.Kernel (ARM64) |
 | [`HasValidCallerStackAndGuard(ulong, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Tasks-ThreadManager#hasvalidcallerstackandguard) | Method | `Basalt.Kernel.Tasks.ThreadManager` | Basalt.Kernel (x64) |
+| [`HeldRamFallbackBytes`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#private-members) | Field | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
+| [`HeldRamPrimaryBytes`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#private-members) | Field | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
 | [`HexDigit(uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Uefi-UefiBootVariables#hexdigit) | Method | `Basalt.Kernel.Uefi.UefiBootVariables` | Basalt.Kernel (ARM64) |
 | [`HexDigit(uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Uefi-UefiBootVariables#hexdigit) | Method | `Basalt.Kernel.Uefi.UefiBootVariables` | Basalt.Kernel (x64) |
 | [`HexNib(byte)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-WebPkiEcdsaAndRsa#hexnib) | Method | `Basalt.Sip.Network.WebPkiEcdsaAndRsa` | Basalt.Sip.Network |

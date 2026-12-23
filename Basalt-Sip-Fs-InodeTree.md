@@ -133,7 +133,7 @@ Checks whether &lt;paramref name="targetInode"/&gt; lies within the directory su
 public void MountExisting(ulong rootBlk, ulong nextInodeId, ulong liveInodeCount)
 ```
 
-Loads existing inode tree state from a validated mounted BasaltFS v2 superblock.
+Loads existing inode tree state from a validated mounted BasaltFS superblock.
 
 | Parameter | Description |
 | --- | --- |

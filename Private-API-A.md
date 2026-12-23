@@ -173,6 +173,7 @@
 | [`AppendDec(byte*, ref int, int, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Audit-FlightRecorder#appenddec) | Method | `Basalt.Kernel.Audit.FlightRecorder` | Basalt.Kernel (x64) |
 | [`AppendDec(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-RootSystemConsole#appenddec) | Method | `Basalt.Sip.Supervisor.RootSystemConsole` | Basalt.Sip.Supervisor |
 | [`AppendDirectoryEntry(uint, string, byte, uint, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-Fat32EspProvisioner#appenddirectoryentry) | Method | `Basalt.Sip.Shell.Fat32EspProvisioner` | Basalt.ConsoleCore |
+| [`AppendDiskSerial(byte[], ref int, int, ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-InstallCommandHandler#appenddiskserial) | Method | `Basalt.Sip.Shell.InstallCommandHandler` | Basalt.ConsoleCore |
 | [`AppendHandshakeRecord(ref uint, ref uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Network-Tls13Client#appendhandshakerecord) | Method | `Basalt.Sip.Network.Tls13Client` | Basalt.Sip.Network |
 | [`AppendHex32(byte*, ref int, int, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-ARM64-Audit-FlightRecorder#appendhex32) | Method | `Basalt.Kernel.Audit.FlightRecorder` | Basalt.Kernel (ARM64) |
 | [`AppendHex32(byte*, ref int, int, uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Kernel-x64-Audit-FlightRecorder#appendhex32) | Method | `Basalt.Kernel.Audit.FlightRecorder` | Basalt.Kernel (x64) |

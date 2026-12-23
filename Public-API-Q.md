@@ -7,12 +7,10 @@
 | Name | Kind | Type | Assembly |
 | --- | --- | --- | --- |
 | [`Q`](https://github.com/obselate/Basalt/wiki/Basalt-BaseInternal-Basalt-Sip-Common-MlDsa87#public-members) | Field | `Basalt.Sip.Common.MlDsa87` | Basalt.BaseInternal |
-| [`QemuNvmeSerialMagic`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-SipServiceProtocol#public-members) | Field | `Basalt.Sip.Common.SipServiceProtocol` | Basalt.Sdk |
 | [`QrCodeV4`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-QrCodeV4) | Type | `Basalt.ZeroCore.QrCodeV4` | Basalt.ZeroCore |
 | [`QrMatrix33`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-QrMatrix33) | Type | `Basalt.ZeroCore.QrMatrix33` | Basalt.ZeroCore |
 | [`QueryBackend(out ulong, out ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#querybackend) | Method | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |
 | [`QueryBars(ServiceSession)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-PcieDevice#querybars) | Method | `Basalt.Sdk.Driver.PcieDevice` | Basalt.Sdk |
-| [`QueryCompositorForeignFrame(ShellContext, ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-PicoProcessLauncher#querycompositorforeignframe) | Method | `Basalt.Sip.Shell.PicoProcessLauncher` | Basalt.ConsoleCore |
 | [`QueryGeometry()`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-IBlockDeviceBackend#querygeometry) | Method | `Basalt.Sdk.Driver.IBlockDeviceBackend` | Basalt.Sdk |
 | [`QueryStatus(out BasaltNetStatus)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltNet#querystatus) | Method | `Basalt.Sdk.BasaltNet` | Basalt.Sdk |
 | [`QueryTimestamps(uint, uint, out ulong, out ulong, out ulong, out ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-BasaltFsVolume#querytimestamps) | Method | `Basalt.Sip.Fs.BasaltFsVolume` | Basalt.Sip.Fs |

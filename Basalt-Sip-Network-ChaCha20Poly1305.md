@@ -4,7 +4,7 @@
 
 **Declared access** `public`
 
-Pure-G# RFC 8439 ChaCha20-Poly1305 AEAD implementation using constant-time 26-bit radix Poly1305 arithmetic.
+RFC 8439 ChaCha20-Poly1305 AEAD implementation using constant-time 26-bit radix Poly1305 arithmetic. Poly1305 follows poly1305-donna (public domain). See THIRD-PARTY-NOTICES.txt.
 
 ## Public members
 

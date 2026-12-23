@@ -159,15 +159,17 @@ Reads the next decoded response body chunk (up to &lt;paramref name="maxBytes"/&
 
 | Field | Type | Description |
 | --- | --- | --- |
-| `HttpScratchVaddr` | `ulong` | Virtual base address inside Tls13Client's working window reserved for post-handshake HTTP request, header, and prefetch staging (8 KB). |
-| `MaxHeaderBytes` | `uint` | Maximum HTTP response header bytes parsed before rejecting a malformed response. |
+| `HttpScratchVaddr` | `ulong` | Virtual base address inside Tls13Client's working window reserved for post-handshake HTTP request, header, and prefetch staging (32 KB). |
+| `MaxHeaderBytes` | `uint` | Maximum HTTP response header bytes parsed before rejecting a malformed response (16 KB). |
+| `MaxLocationBytes` | `uint` | Maximum HTTP Location header value length in bytes (scheme, host, port, and 8 KB path). |
+| `MaxRedirectPathBytes` | `uint` | Maximum HTTP redirect request-target path length in bytes (8 KB, meeting RFC 9110 Section 4.1 8,000-octet recommendation). |
 | `MaxRedirects` | `uint` | Maximum number of HTTP 301/302/307/308 redirects followed per request before returning RpcErrTooManyRedirects. |
-| `OffPrefetch` | `ulong` | Offset inside &lt;see cref="HttpScratchVaddr"/&gt; for prefetched response body bytes (4 KB). |
-| `PrefetchCap` | `uint` | Byte capacity of the prefetched response body staging buffer. |
+| `OffPrefetch` | `ulong` | Offset inside &lt;see cref="HttpScratchVaddr"/&gt; for prefetched response body bytes (16 KB). |
+| `PrefetchCap` | `uint` | Byte capacity of the prefetched response body staging buffer (matches MaxHeaderBytes so zero body bytes are truncated). |
 | `_chunkNeedCrlf` | `bool` | True when a chunk's trailing CRLF must be consumed before reading the next chunk header. |
 | `_chunkRem` | `uint` | Remaining data bytes in the current HTTP chunked block. |
 | `_curHost` | `byte[]` | Active host staging array (preserved across redirect handshakes). |
-| `_curPath` | `byte[]` | Active path staging array (preserved across redirect handshakes). |
+| `_curPath` | `byte[]` | Active path staging array (preserved across redirect handshakes, 8 KB per RFC 9110 Section 4.1). |
 | `_locBuf` | `byte[]` | Parsed Location header value staging array. |
 | `_nextStreamId` | `ulong` | Monotonic stream identifier generator. |
 | `_prefetchLen` | `uint` | Current unread byte count inside the prefetch buffer at &lt;see cref="OffPrefetch"/&gt;. |

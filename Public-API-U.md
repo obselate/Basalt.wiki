@@ -37,13 +37,6 @@
 | [`Unmap()`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-VmoBuffer#unmap) | Method | `Basalt.Sdk.VmoBuffer` | Basalt.Sdk |
 | [`UnpackHidWheelX(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-InputNetworkProtocol#unpackhidwheelx) | Method | `Basalt.Sip.Common.InputNetworkProtocol` | Basalt.Sdk |
 | [`UnpackHidWheelY(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-InputNetworkProtocol#unpackhidwheely) | Method | `Basalt.Sip.Common.InputNetworkProtocol` | Basalt.Sdk |
-| [`UnpackHighU32(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#unpackhighu32) | Method | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`UnpackLowU32(ulong)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#unpacklowu32) | Method | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`UnpackWindowMetaFlags(uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#unpackwindowmetaflags) | Method | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`UnpackWindowParent(uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#unpackwindowparent) | Method | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`UnpackWindowPin(uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#unpackwindowpin) | Method | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`UnpackWindowState(uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#unpackwindowstate) | Method | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
-| [`UnpackWindowWorkspace(uint)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-VulkanCapsuleProtocol#unpackwindowworkspace) | Method | `Basalt.Sip.Common.VulkanCapsuleProtocol` | Basalt.Sdk |
 | [`Unpin(int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Fs-MetadataBlockCache#unpin) | Method | `Basalt.Sip.Fs.MetadataBlockCache` | Basalt.Sip.Fs |
 | [`Unsafe`](https://github.com/obselate/Basalt/wiki/Basalt-ZeroCore-System-Runtime-CompilerServices-Unsafe) | Type | `System.Runtime.CompilerServices.Unsafe` | Basalt.ZeroCore |
 | [`Update(byte[], int, int)`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Sha256Hasher#update-2) | Method | `Basalt.Sdk.Sha256Hasher` | Basalt.Sdk |
@@ -74,7 +67,6 @@
 | [`UsbRestartCount`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-IoServiceHost#public-members) | Field | `Basalt.Sip.Supervisor.IoServiceHost` | Basalt.Sip.Supervisor |
 | [`UsbSessions`](https://github.com/obselate/Basalt/wiki/Basalt-Sip-Supervisor-IoServiceHost#public-members) | Field | `Basalt.Sip.Supervisor.IoServiceHost` | Basalt.Sip.Supervisor |
 | [`UsedBlocks`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Driver-FilesystemVolumeInfo#public-members) | Field | `Basalt.Sdk.Driver.FilesystemVolumeInfo` | Basalt.Sdk |
-| [`UsedBlocks4K`](https://github.com/obselate/Basalt/wiki/Basalt-ConsoleCore-Basalt-Sip-Shell-VolumeStatObject#public-members) | Field | `Basalt.Sip.Shell.VolumeStatObject` | Basalt.ConsoleCore |
 | [`UserKey`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Abi-EventPortPacket#public-members) | Field | `Basalt.Sdk.Abi.EventPortPacket` | Basalt.Sdk.Abi |
 | [`UtcSourceFlags`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-BasaltServiceHost#public-members) | Property | `Basalt.Sdk.BasaltServiceHost` | Basalt.Sdk |
 | [`UtcWallClock`](https://github.com/obselate/Basalt/wiki/Basalt-Sdk-Basalt-Sip-Common-UtcWallClock) | Type | `Basalt.Sip.Common.UtcWallClock` | Basalt.Sdk |
